@@ -1,0 +1,290 @@
+{
+ "_opis": "Ručne odluke za proizvode izdvojene u prvom krugu (korisnik 30.11.2026: godište 2026, objavi sve što nedostaje).",
+ "atv": {
+  "_opis": "Novi ATV: godište 2026 (korisnik), km 0, kubikaža/mjenjač/hlađenje iz opisa na kenopromet.ba",
+  "61223": {
+   "ccm": "373",
+   "transmisija": "Automatik",
+   "hladjenje": "Vodeno",
+   "izvor": "opis: 373 ccm, automatski CVT, vodeno hlađenje"
+  },
+  "60887": {
+   "ccm": "1000",
+   "transmisija": "Automatik",
+   "izvor": "naslov 1000 cc, opis: automatski CVT"
+  },
+  "60903": {
+   "ccm": "1000",
+   "transmisija": "Automatik",
+   "izvor": "naslov 1000 cc, opis: automatski CVT"
+  },
+  "61178": {
+   "ccm": "125",
+   "transmisija": "Automatik",
+   "hladjenje": "Zračno",
+   "izvor": "opis: 125 ccm, mjenjač 1+1 (naprijed/nazad, bez kvačila) - PROVJERITI"
+  },
+  "61164": {
+   "ccm": "125",
+   "transmisija": "Automatik",
+   "hladjenje": "Zračno",
+   "izvor": "opis: 125 ccm, mjenjač 1+1 (naprijed/nazad, bez kvačila) - PROVJERITI"
+  }
+ },
+ "kategorija": {
+  "_opis": "woo id -> [OLX kategorija, {atribut: vrijednost}]; ključ može biti i id varijante. Gume/zračnice za bicikl idu u 977 Gume za bicikle (veličina 18 nema na PIK-u -> Ostalo). 44570 BAR D1: opis kaže COB diode -> LED.",
+  "29387": [
+   942,
+   {
+    "2794": "Ostalo"
+   }
+  ],
+  "25359": [
+   942,
+   {
+    "2794": "Ostalo"
+   }
+  ],
+  "25346": [
+   942,
+   {
+    "2794": "Ostalo"
+   }
+  ],
+  "14915": [
+   942,
+   {
+    "2794": "Ostalo"
+   }
+  ],
+  "11999": [
+   942,
+   {
+    "2794": "Ostalo"
+   }
+  ],
+  "2849": [
+   942,
+   {
+    "2794": "Ostalo"
+   }
+  ],
+  "2847": [
+   942,
+   {
+    "2794": "Ostalo"
+   }
+  ],
+  "2832": [
+   942,
+   {
+    "2794": "Ostalo"
+   }
+  ],
+  "2819": [
+   942,
+   {
+    "2794": "Ostalo"
+   }
+  ],
+  "36221": [
+   947,
+   {}
+  ],
+  "10682": [
+   947,
+   {}
+  ],
+  "2822": [
+   947,
+   {}
+  ],
+  "2829": [
+   947,
+   {}
+  ],
+  "2827": [
+   947,
+   {}
+  ],
+  "2814": [
+   947,
+   {}
+  ],
+  "2812": [
+   947,
+   {}
+  ],
+  "2809": [
+   947,
+   {}
+  ],
+  "2804": [
+   947,
+   {}
+  ],
+  "2800": [
+   947,
+   {}
+  ],
+  "2798": [
+   947,
+   {}
+  ],
+  "28174": [
+   1453,
+   {
+    "2149": "Ostalo"
+   }
+  ],
+  "28170": [
+   1453,
+   {
+    "2149": "Ostalo"
+   }
+  ],
+  "27642": [
+   1453,
+   {
+    "2149": "Ostalo"
+   }
+  ],
+  "14905": [
+   1453,
+   {
+    "2149": "Ostalo"
+   }
+  ],
+  "14877": [
+   1453,
+   {
+    "2149": "Ostalo"
+   }
+  ],
+  "61229": [
+   977,
+   {
+    "1915": "12",
+    "3204": "Vanjska"
+   }
+  ],
+  "11179": [
+   977,
+   {
+    "1915": "14",
+    "3204": "Vanjska"
+   }
+  ],
+  "11180": [
+   977,
+   {
+    "1915": "16",
+    "3204": "Vanjska"
+   }
+  ],
+  "11181": [
+   977,
+   {
+    "1915": "Ostalo",
+    "3204": "Vanjska"
+   }
+  ],
+  "11182": [
+   977,
+   {
+    "1915": "20",
+    "3204": "Vanjska"
+   }
+  ],
+  "11183": [
+   977,
+   {
+    "1915": "24",
+    "3204": "Vanjska"
+   }
+  ],
+  "11184": [
+   977,
+   {
+    "1915": "26",
+    "3204": "Vanjska"
+   }
+  ],
+  "11185": [
+   977,
+   {
+    "1915": "28",
+    "3204": "Vanjska"
+   }
+  ],
+  "11168": [
+   977,
+   {
+    "1915": "12",
+    "3204": "Unutrašnja"
+   }
+  ],
+  "11169": [
+   977,
+   {
+    "1915": "14",
+    "3204": "Unutrašnja"
+   }
+  ],
+  "11170": [
+   977,
+   {
+    "1915": "16",
+    "3204": "Unutrašnja"
+   }
+  ],
+  "11171": [
+   977,
+   {
+    "1915": "Ostalo",
+    "3204": "Unutrašnja"
+   }
+  ],
+  "11172": [
+   977,
+   {
+    "1915": "20",
+    "3204": "Unutrašnja"
+   }
+  ],
+  "11173": [
+   977,
+   {
+    "1915": "24",
+    "3204": "Unutrašnja"
+   }
+  ],
+  "11174": [
+   977,
+   {
+    "1915": "26",
+    "3204": "Unutrašnja"
+   }
+  ],
+  "11175": [
+   977,
+   {
+    "1915": "28",
+    "3204": "Unutrašnja"
+   }
+  ],
+  "55247": [
+   977,
+   {
+    "1915": "29",
+    "3204": "Unutrašnja"
+   }
+  ],
+  "44570": [
+   1453,
+   {
+    "2149": "LED"
+   }
+  ]
+ }
+}

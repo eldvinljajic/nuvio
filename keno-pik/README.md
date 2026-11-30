@@ -10,3 +10,9 @@ Token se ne čuva ovdje. Ubacuje ga proxy okruženja „Keno Promet PIK sync“ 
 - `run.sh` vrti krugove i na dnevnom limitu (350) čeka sat pa nastavlja.
 
 Pokretanje iz ove mape: `python3 -I fetch_keno.py . && python3 -I build_plan.py . && python3 -I publish.py . --live --only <woo id> --max 1` (test), pa `bash run.sh`.
+
+## Stanje 30.11.2026
+- Objavljeno i provjereno (`active`): 217 oglasa (`objavljeno.csv`). Varijabilni proizvodi su objavljeni kao jedan oglas po varijanti, sa SKU `KP-<id varijante>`.
+- `odluke.json` sadrži ručne odluke: ATV godište 2026 po odluci korisnika, km 0, mjenjač i kubikaža iz opisa; kategorije za proizvode bez jasne vrste; gume za bicikl.
+- `hold` u dnevniku (27, `za-pregled.csv`): PIK ne dozvoljava shopu kategorije ATV (2457) i Gume za bicikle (977). Kad PIK omogući te kategorije, treba ukloniti `hold` zapise i pokrenuti `run.sh`.
+- `build_plan.py` ponovo piše `za-pregled.csv` samo sa izdvojenim iz plana. Hold lista je u `ledger.jsonl`.
