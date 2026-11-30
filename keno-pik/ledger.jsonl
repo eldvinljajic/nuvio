@@ -6,3 +6,653 @@
 {"t": "2026-11-30T15:15:52", "woo": 54054, "event": "image_ok", "listing": 81768821, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/Cetka-dupla-za-pranje-autas.jpeg"}
 {"t": "2026-11-30T15:15:52", "woo": 54054, "event": "publish_response", "listing": 81768821, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
 {"t": "2026-11-30T15:15:53", "woo": 54054, "event": "published_verified", "listing": 81768821}
+{"t": "2026-11-30T15:17:04", "woo": 55273, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2350, "city_id": 8, "country_id": 49, "attributes": [{"id": 7886, "value": "Set Prednja i Rikverc"}], "title": "Auto kamera V10 Plus prednja + zadnja", "description": "(1167 znakova)", "price": 115.0, "sku_number": "KP-55273"}}
+{"t": "2026-11-30T15:17:05", "woo": 55273, "event": "create_ok", "listing": 81768852}
+{"t": "2026-11-30T15:17:07", "woo": 55273, "event": "image_ok", "listing": 81768852, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/H05a8f6890da4443a8472f82d897fa937I.jpg"}
+{"t": "2026-11-30T15:17:07", "woo": 55273, "event": "publish_response", "listing": 81768852, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:17:08", "woo": 55273, "event": "published_verified", "listing": 81768852}
+{"t": "2026-11-30T15:17:08", "woo": 55270, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2350, "city_id": 8, "country_id": 49, "attributes": [{"id": 7886, "value": "Set Prednja i Rikverc"}], "title": "Auto kamera V10 prednja + zadnja", "description": "(1115 znakova)", "price": 89.0, "sku_number": "KP-55270"}}
+{"t": "2026-11-30T15:17:10", "woo": 55270, "event": "create_ok", "listing": 81768854}
+{"t": "2026-11-30T15:17:11", "woo": 55270, "event": "image_ok", "listing": 81768854, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/Hbe35f93a0f5b435cb80856655d778e7cW.jpg"}
+{"t": "2026-11-30T15:17:12", "woo": 55270, "event": "publish_response", "listing": 81768854, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:17:13", "woo": 55270, "event": "published_verified", "listing": 81768854}
+{"t": "2026-11-30T15:17:13", "woo": 55267, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2350, "city_id": 8, "country_id": 49, "attributes": [{"id": 7886, "value": "Set Prednja i Rikverc"}], "title": "Auto kamera GT600 prednja + zadnja", "description": "(933 znakova)", "price": 45.0, "sku_number": "KP-55267"}}
+{"t": "2026-11-30T15:17:14", "woo": 55267, "event": "create_ok", "listing": 81768858}
+{"t": "2026-11-30T15:17:16", "woo": 55267, "event": "image_ok", "listing": 81768858, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/yPs7tXp7vRvJC4Astphk.jpg"}
+{"t": "2026-11-30T15:17:16", "woo": 55267, "event": "publish_response", "listing": 81768858, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:17:17", "woo": 55267, "event": "published_verified", "listing": 81768858}
+{"t": "2026-11-30T15:17:17", "woo": 55264, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2350, "city_id": 8, "country_id": 49, "attributes": [{"id": 7886, "value": "Prednja"}], "title": "Auto kamera T901", "description": "(139 znakova)", "price": 49.0, "sku_number": "KP-55264"}}
+{"t": "2026-11-30T15:17:18", "woo": 55264, "event": "create_ok", "listing": 81768860}
+{"t": "2026-11-30T15:17:20", "woo": 55264, "event": "image_ok", "listing": 81768860, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/1644357405_max.jpg"}
+{"t": "2026-11-30T15:17:21", "woo": 55264, "event": "publish_response", "listing": 81768860, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:17:21", "woo": 55264, "event": "published_verified", "listing": 81768860}
+{"t": "2026-11-30T15:17:21", "woo": 54046, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1749, "city_id": 8, "country_id": 49, "attributes": [{"id": 2754, "value": "Ostalo"}], "title": "Auto grijalica PowerPlus", "description": "(736 znakova)", "price": 29.0, "sku_number": "KP-54046"}}
+{"t": "2026-11-30T15:17:23", "woo": 54046, "event": "create_ok", "listing": 81768864}
+{"t": "2026-11-30T15:17:25", "woo": 54046, "event": "image_ok", "listing": 81768864, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/Auto-grijalica-PowerPlus.jpeg"}
+{"t": "2026-11-30T15:17:26", "woo": 54046, "event": "image_ok", "listing": 81768864, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/Auto-grijalica-PowerPlus-a.jpeg"}
+{"t": "2026-11-30T15:17:27", "woo": 54046, "event": "image_ok", "listing": 81768864, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/Auto-grijalica-PowerPlus-cd.jpeg"}
+{"t": "2026-11-30T15:17:28", "woo": 54046, "event": "image_ok", "listing": 81768864, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/Auto-grijalica-PowerPlus-f.jpeg"}
+{"t": "2026-11-30T15:17:29", "woo": 54046, "event": "image_ok", "listing": 81768864, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/Auto-grijalica-PowerPlus-nm.jpeg"}
+{"t": "2026-11-30T15:17:31", "woo": 54046, "event": "image_ok", "listing": 81768864, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/Auto-grijalica-PowerPlus-s.jpeg"}
+{"t": "2026-11-30T15:17:31", "woo": 54046, "event": "publish_response", "listing": 81768864, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:17:32", "woo": 54046, "event": "published_verified", "listing": 81768864}
+{"t": "2026-11-30T15:17:32", "woo": 54028, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 947, "city_id": 8, "country_id": 49, "attributes": [], "title": "Držač zaštite protiv sunca za prozor 2/1", "description": "(810 znakova)", "price": 2.5, "sku_number": "KP-54028"}}
+{"t": "2026-11-30T15:17:33", "woo": 54028, "event": "create_ok", "listing": 81768867}
+{"t": "2026-11-30T15:17:35", "woo": 54028, "event": "image_ok", "listing": 81768867, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/Drzac-zastite-protiv-sunca-za-prozor.jpeg"}
+{"t": "2026-11-30T15:17:36", "woo": 54028, "event": "image_ok", "listing": 81768867, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/Drzac-zastite-protiv-sunca-za-prozor-nm.jpeg"}
+{"t": "2026-11-30T15:17:37", "woo": 54028, "event": "image_ok", "listing": 81768867, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/Drzac-zastite-protiv-sunca-za-prozor-sa.jpeg"}
+{"t": "2026-11-30T15:17:39", "woo": 54028, "event": "image_ok", "listing": 81768867, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/Drzac-zastite-protiv-sunca-za-prozor-xc.jpeg"}
+{"t": "2026-11-30T15:17:39", "woo": 54028, "event": "publish_response", "listing": 81768867, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:17:40", "woo": 54028, "event": "published_verified", "listing": 81768867}
+{"t": "2026-11-30T15:17:40", "woo": 53576, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 947, "city_id": 8, "country_id": 49, "attributes": [], "title": "Električni grijač hrane - prenosiva torba za zagrijavanje obroka", "description": "(847 znakova)", "price": 45.0, "sku_number": "KP-53576"}}
+{"t": "2026-11-30T15:17:41", "woo": 53576, "event": "create_ok", "listing": 81768873}
+{"t": "2026-11-30T15:17:43", "woo": 53576, "event": "image_ok", "listing": 81768873, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/Elektricni-grijac-hrane.jpg"}
+{"t": "2026-11-30T15:17:44", "woo": 53576, "event": "image_ok", "listing": 81768873, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/Elektricni-grijac-hrane-1.jpg"}
+{"t": "2026-11-30T15:17:45", "woo": 53576, "event": "image_ok", "listing": 81768873, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/Elektricni-grijac-hrane-2.jpg"}
+{"t": "2026-11-30T15:17:46", "woo": 53576, "event": "image_ok", "listing": 81768873, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/Elektricni-grijac-hrane-3.jpg"}
+{"t": "2026-11-30T15:17:47", "woo": 53576, "event": "publish_response", "listing": 81768873, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:17:48", "woo": 53576, "event": "published_verified", "listing": 81768873}
+{"t": "2026-11-30T15:17:48", "woo": 53271, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1615, "city_id": 8, "country_id": 49, "attributes": [], "title": "Ručna podna pumpa Tolsentools", "description": "(435 znakova)", "price": 18.0, "sku_number": "KP-53271"}}
+{"t": "2026-11-30T15:17:49", "woo": 53271, "event": "create_ok", "listing": 81768875}
+{"t": "2026-11-30T15:17:50", "woo": 53271, "event": "image_ok", "listing": 81768875, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/BICYCLE-FLOOR-PUMP.jpg"}
+{"t": "2026-11-30T15:17:51", "woo": 53271, "event": "publish_response", "listing": 81768875, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:17:53", "woo": 53271, "event": "published_verified", "listing": 81768875}
+{"t": "2026-11-30T15:17:53", "woo": 50714, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1615, "city_id": 8, "country_id": 49, "attributes": [], "title": "Pumpa ručna sa manometrom Tolsentools", "description": "(231 znakova)", "price": 23.0, "sku_number": "KP-50714"}}
+{"t": "2026-11-30T15:17:54", "woo": 50714, "event": "create_ok", "listing": 81768878}
+{"t": "2026-11-30T15:17:55", "woo": 50714, "event": "image_ok", "listing": 81768878, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/BICYCLE-FLOOR-PUMP-WITH-GUAGE.jpg"}
+{"t": "2026-11-30T15:17:56", "woo": 50714, "event": "publish_response", "listing": 81768878, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:17:57", "woo": 50714, "event": "published_verified", "listing": 81768878}
+{"t": "2026-11-30T15:17:57", "woo": 50169, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1448, "city_id": 8, "country_id": 49, "attributes": [{"id": 2844, "value": "Goriva"}], "title": "Pumpa baterijska za pretakanje Professional", "description": "(485 znakova)", "price": 99.0, "sku_number": "KP-50169"}}
+{"t": "2026-11-30T15:17:58", "woo": 50169, "event": "create_ok", "listing": 81768880}
+{"t": "2026-11-30T15:18:00", "woo": 50169, "event": "image_ok", "listing": 81768880, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/Pumpa-baterijska-za-pretakanje-Professional-sdf-scaled-1.jpg"}
+{"t": "2026-11-30T15:18:02", "woo": 50169, "event": "image_ok", "listing": 81768880, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/Pumpa-baterijska-za-pretakanje-Professional-plus-scaled-1.jpg"}
+{"t": "2026-11-30T15:18:04", "woo": 50169, "event": "image_ok", "listing": 81768880, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/Pumpa-baterijska-za-pretakanje-Professional-s.jpg"}
+{"t": "2026-11-30T15:18:06", "woo": 50169, "event": "image_ok", "listing": 81768880, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/Pumpa-baterijska-za-pretakanje-Professional-sad-scaled-1.jpg"}
+{"t": "2026-11-30T15:18:07", "woo": 50169, "event": "publish_response", "listing": 81768880, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:18:08", "woo": 50169, "event": "published_verified", "listing": 81768880}
+{"t": "2026-11-30T15:18:08", "woo": 49849, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2462, "city_id": 8, "country_id": 49, "attributes": [], "title": "Kišobran za auto Silver", "description": "(366 znakova)", "price": 13.0, "sku_number": "KP-49849"}}
+{"t": "2026-11-30T15:18:09", "woo": 49849, "event": "create_rejected", "http": 422, "response": {"error": {"type": "validation_failed", "status": 422, "message": "Podaci koje ste poslali nisu potpuni ili su u neispravnom formatu.", "errors": {"category_id": "kategorija ne zahtjeva prisutno polje attributes"}}}}
+{"t": "2026-11-30T15:18:09", "woo": 49192, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 947, "city_id": 8, "country_id": 49, "attributes": [], "title": "Set mazalica 110/1", "description": "(38 znakova)", "price": 19.9, "sku_number": "KP-49192"}}
+{"t": "2026-11-30T15:18:10", "woo": 49192, "event": "create_ok", "listing": 81768885}
+{"t": "2026-11-30T15:18:11", "woo": 49192, "event": "image_ok", "listing": 81768885, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/Set-mazalica-110-1.jpg"}
+{"t": "2026-11-30T15:18:12", "woo": 49192, "event": "publish_response", "listing": 81768885, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:18:13", "woo": 49192, "event": "published_verified", "listing": 81768885}
+{"t": "2026-11-30T15:18:13", "woo": 49187, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 947, "city_id": 8, "country_id": 49, "attributes": [], "title": "Mini hladnjak za auto 12L sa displejom", "description": "(1399 znakova)", "price": 169.0, "sku_number": "KP-49187"}}
+{"t": "2026-11-30T15:18:14", "woo": 49187, "event": "create_ok", "listing": 81768888}
+{"t": "2026-11-30T15:18:16", "woo": 49187, "event": "image_ok", "listing": 81768888, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/Mini-hladnjak-12L-sa-displejom.jpg"}
+{"t": "2026-11-30T15:18:18", "woo": 49187, "event": "image_ok", "listing": 81768888, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/Mini-hladnjak-12L-sa-displejom-Nmshop.jpg"}
+{"t": "2026-11-30T15:18:19", "woo": 49187, "event": "image_ok", "listing": 81768888, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/Mini-hladnjak-12L-sa-displejom-s.jpg"}
+{"t": "2026-11-30T15:18:20", "woo": 49187, "event": "publish_response", "listing": 81768888, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:18:20", "woo": 49187, "event": "published_verified", "listing": 81768888}
+{"t": "2026-11-30T15:18:20", "woo": 49181, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 947, "city_id": 8, "country_id": 49, "attributes": [], "title": "Mini hladnjak za auto 12L", "description": "(311 znakova)", "price": 149.0, "sku_number": "KP-49181"}}
+{"t": "2026-11-30T15:18:22", "woo": 49181, "event": "create_ok", "listing": 81768892}
+{"t": "2026-11-30T15:18:23", "woo": 49181, "event": "image_ok", "listing": 81768892, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/Mini-hladnjak-12L-Nmshop.jpg"}
+{"t": "2026-11-30T15:18:24", "woo": 49181, "event": "image_ok", "listing": 81768892, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/Mini-hladnjak-12L-Nmshop-ba.jpg"}
+{"t": "2026-11-30T15:18:26", "woo": 49181, "event": "image_ok", "listing": 81768892, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/Mini-hladnjak-12L-s.jpg"}
+{"t": "2026-11-30T15:18:27", "woo": 49181, "event": "image_ok", "listing": 81768892, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/Mini-hladnjak-12L.jpg"}
+{"t": "2026-11-30T15:18:27", "woo": 49181, "event": "publish_response", "listing": 81768892, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:18:28", "woo": 49181, "event": "published_verified", "listing": 81768892}
+{"t": "2026-11-30T15:18:28", "woo": 47576, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1615, "city_id": 8, "country_id": 49, "attributes": [], "title": "Kompresor za duvanje guma sa displejom", "description": "(703 znakova)", "price": 35.0, "sku_number": "KP-47576"}}
+{"t": "2026-11-30T15:18:29", "woo": 47576, "event": "create_ok", "listing": 81768896}
+{"t": "2026-11-30T15:18:31", "woo": 47576, "event": "image_ok", "listing": 81768896, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/61nLzIsjeOL._AC_SL1020_.jpg"}
+{"t": "2026-11-30T15:18:32", "woo": 47576, "event": "image_ok", "listing": 81768896, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/51U32EjSj2L._AC_SL1020_.jpg"}
+{"t": "2026-11-30T15:18:33", "woo": 47576, "event": "publish_response", "listing": 81768896, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:18:34", "woo": 47576, "event": "published_verified", "listing": 81768896}
+{"t": "2026-11-30T15:18:34", "woo": 47570, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1615, "city_id": 8, "country_id": 49, "attributes": [], "title": "Aku kompresor za duvanje guma sa dvije baterije", "description": "(688 znakova)", "price": 45.0, "sku_number": "KP-47570"}}
+{"t": "2026-11-30T15:18:35", "woo": 47570, "event": "create_ok", "listing": 81768897}
+{"t": "2026-11-30T15:18:36", "woo": 47570, "event": "image_ok", "listing": 81768897, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/400x400_63f62ce80541f.jpg"}
+{"t": "2026-11-30T15:18:38", "woo": 47570, "event": "image_ok", "listing": 81768897, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/800x800_63f62ce9aa126.jpg"}
+{"t": "2026-11-30T15:18:39", "woo": 47570, "event": "image_ok", "listing": 81768897, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/800x800_63f62ce85ea3a.jpg"}
+{"t": "2026-11-30T15:18:39", "woo": 47570, "event": "publish_response", "listing": 81768897, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:18:40", "woo": 47570, "event": "published_verified", "listing": 81768897}
+{"t": "2026-11-30T15:18:40", "woo": 47515, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1599, "city_id": 8, "country_id": 49, "attributes": [], "title": "Punjač akumulatora Lio Plus", "description": "(658 znakova)", "price": 35.0, "sku_number": "KP-47515"}}
+{"t": "2026-11-30T15:18:42", "woo": 47515, "event": "create_ok", "listing": 81768900}
+{"t": "2026-11-30T15:18:43", "woo": 47515, "event": "image_ok", "listing": 81768900, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/Punjac-akumulatora-Lio-Plus.jpg"}
+{"t": "2026-11-30T15:18:45", "woo": 47515, "event": "image_ok", "listing": 81768900, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/6141ziEcBQL._AC_SL1500_.jpg"}
+{"t": "2026-11-30T15:18:45", "woo": 47515, "event": "publish_response", "listing": 81768900, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:18:46", "woo": 47515, "event": "published_verified", "listing": 81768900}
+{"t": "2026-11-30T15:18:46", "woo": 44558, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1453, "city_id": 8, "country_id": 49, "attributes": [{"id": 2149, "value": "LED"}], "title": "Radno svjetlo 36LED 6D 48W", "description": "(26 znakova)", "price": 7.0, "sku_number": "KP-44558"}}
+{"t": "2026-11-30T15:18:47", "woo": 44558, "event": "create_ok", "listing": 81768903}
+{"t": "2026-11-30T15:18:49", "woo": 44558, "event": "image_ok", "listing": 81768903, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/LAMPA-ROBOCZA-HALOGEN-64-LED-192W-9-80V-IP68-2SZT.jpeg"}
+{"t": "2026-11-30T15:18:49", "woo": 44558, "event": "publish_response", "listing": 81768903, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:18:50", "woo": 44558, "event": "published_verified", "listing": 81768903}
+{"t": "2026-11-30T15:18:50", "woo": 43752, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 947, "city_id": 8, "country_id": 49, "attributes": [], "title": "Naljepnice za auto tepih trake 5x5 cm 20 kom", "description": "(44 znakova)", "price": 7.0, "sku_number": "KP-43752"}}
+{"t": "2026-11-30T15:18:52", "woo": 43752, "event": "create_ok", "listing": 81768905}
+{"t": "2026-11-30T15:18:53", "woo": 43752, "event": "image_ok", "listing": 81768905, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/S95c0eae53cd34e94b7f68004f9b9c31eJ.jpg_640x640Q90.webp"}
+{"t": "2026-11-30T15:18:54", "woo": 43752, "event": "publish_response", "listing": 81768905, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:18:55", "woo": 43752, "event": "published_verified", "listing": 81768905}
+{"t": "2026-11-30T15:18:55", "woo": 43748, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2028, "city_id": 8, "country_id": 49, "attributes": [{"id": 4730, "value": "Sjedište"}], "title": "Podmetači za sjedište auta od memorijske pjene", "description": "(475 znakova)", "price": 11.0, "sku_number": "KP-43748"}}
+{"t": "2026-11-30T15:18:56", "woo": 43748, "event": "create_ok", "listing": 81768909}
+{"t": "2026-11-30T15:18:58", "woo": 43748, "event": "image_ok", "listing": 81768909, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/preuzmi-2024-05-31T125330.144.jpg"}
+{"t": "2026-11-30T15:18:58", "woo": 43748, "event": "publish_response", "listing": 81768909, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:18:59", "woo": 43748, "event": "published_verified", "listing": 81768909}
+{"t": "2026-11-30T15:18:59", "woo": 41421, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 947, "city_id": 8, "country_id": 49, "attributes": [], "title": "Poklopac za kantu za vađenje masti", "description": "(668 znakova)", "price": 9.5, "sku_number": "KP-41421"}}
+{"t": "2026-11-30T15:19:00", "woo": 41421, "event": "create_ok", "listing": 81768911}
+{"t": "2026-11-30T15:19:02", "woo": 41421, "event": "image_ok", "listing": 81768911, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/Poklopac-za-vadenje-masti.jpg"}
+{"t": "2026-11-30T15:19:04", "woo": 41421, "event": "image_ok", "listing": 81768911, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/preuzmi-2024-02-29T154951.997.jpg"}
+{"t": "2026-11-30T15:19:05", "woo": 41421, "event": "image_ok", "listing": 81768911, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/preuzmi-2024-02-29T154952.160.jpg"}
+{"t": "2026-11-30T15:19:06", "woo": 41421, "event": "image_ok", "listing": 81768911, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/vadenje-tovatne-masti.jpg"}
+{"t": "2026-11-30T15:19:06", "woo": 41421, "event": "publish_response", "listing": 81768911, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:19:07", "woo": 41421, "event": "published_verified", "listing": 81768911}
+{"t": "2026-11-30T15:19:07", "woo": 41372, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2462, "city_id": 8, "country_id": 49, "attributes": [], "title": "Kišobran za auto - zaštita od sunca", "description": "(672 znakova)", "price": 11.0, "sku_number": "KP-41372"}}
+{"t": "2026-11-30T15:19:08", "woo": 41372, "event": "create_rejected", "http": 422, "response": {"error": {"type": "validation_failed", "status": 422, "message": "Podaci koje ste poslali nisu potpuni ili su u neispravnom formatu.", "errors": {"category_id": "kategorija ne zahtjeva prisutno polje attributes"}}}}
+{"t": "2026-11-30T15:19:08", "woo": 39921, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1599, "city_id": 8, "country_id": 49, "attributes": [], "title": "Punjač akumulatora BooStart Tolsen 12/24V", "description": "(1373 znakova)", "price": 125.0, "sku_number": "KP-39921"}}
+{"t": "2026-11-30T15:19:10", "woo": 39921, "event": "create_ok", "listing": 81768917}
+{"t": "2026-11-30T15:19:11", "woo": 39921, "event": "image_ok", "listing": 81768917, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/punjac-akumulatora.webp"}
+{"t": "2026-11-30T15:19:12", "woo": 39921, "event": "image_ok", "listing": 81768917, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/punjac-akumulatora-boo.webp"}
+{"t": "2026-11-30T15:19:13", "woo": 39921, "event": "publish_response", "listing": 81768917, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:19:14", "woo": 39921, "event": "published_verified", "listing": 81768917}
+{"t": "2026-11-30T15:19:14", "woo": 38496, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2462, "city_id": 8, "country_id": 49, "attributes": [], "title": "Pokrivač za vjetrobransko staklo 2 sloja", "description": "(455 znakova)", "price": 9.9, "sku_number": "KP-38496"}}
+{"t": "2026-11-30T15:19:15", "woo": 38496, "event": "create_rejected", "http": 422, "response": {"error": {"type": "validation_failed", "status": 422, "message": "Podaci koje ste poslali nisu potpuni ili su u neispravnom formatu.", "errors": {"category_id": "kategorija ne zahtjeva prisutno polje attributes"}}}}
+{"t": "2026-11-30T15:19:15", "woo": 38486, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2462, "city_id": 8, "country_id": 49, "attributes": [], "title": "Pokrivač za vjetrobransko staklo 3 sloja", "description": "(223 znakova)", "price": 13.0, "sku_number": "KP-38486"}}
+{"t": "2026-11-30T15:19:16", "woo": 38486, "event": "create_rejected", "http": 422, "response": {"error": {"type": "validation_failed", "status": 422, "message": "Podaci koje ste poslali nisu potpuni ili su u neispravnom formatu.", "errors": {"category_id": "kategorija ne zahtjeva prisutno polje attributes"}}}}
+{"t": "2026-11-30T15:19:16", "woo": 38477, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1749, "city_id": 8, "country_id": 49, "attributes": [{"id": 2754, "value": "Ostalo"}], "title": "Auto grijalica Premium 2u1", "description": "(415 znakova)", "price": 23.0, "sku_number": "KP-38477"}}
+{"t": "2026-11-30T15:19:17", "woo": 38477, "event": "create_ok", "listing": 81768919}
+{"t": "2026-11-30T15:19:19", "woo": 38477, "event": "image_ok", "listing": 81768919, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/preuzmi-1.jpg"}
+{"t": "2026-11-30T15:19:20", "woo": 38477, "event": "image_ok", "listing": 81768919, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/preuzmi-3.jpg"}
+{"t": "2026-11-30T15:19:21", "woo": 38477, "event": "image_ok", "listing": 81768919, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/preuzmi-4.jpg"}
+{"t": "2026-11-30T15:19:22", "woo": 38477, "event": "image_ok", "listing": 81768919, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/preuzmi-5.jpg"}
+{"t": "2026-11-30T15:19:23", "woo": 38477, "event": "image_ok", "listing": 81768919, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/preuzmi-2.jpg"}
+{"t": "2026-11-30T15:19:24", "woo": 38477, "event": "publish_response", "listing": 81768919, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:19:25", "woo": 38477, "event": "published_verified", "listing": 81768919}
+{"t": "2026-11-30T15:19:25", "woo": 37612, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1749, "city_id": 8, "country_id": 49, "attributes": [{"id": 2754, "value": "Za sjedište"}], "title": "Grijač sjedala za auto bež", "description": "(324 znakova)", "price": 19.9, "sku_number": "KP-37612"}}
+{"t": "2026-11-30T15:19:26", "woo": 37612, "event": "create_ok", "listing": 81768922}
+{"t": "2026-11-30T15:19:28", "woo": 37612, "event": "image_ok", "listing": 81768922, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/H10d962ff7f294ed396744cee3309be48L.jpg"}
+{"t": "2026-11-30T15:19:28", "woo": 37612, "event": "publish_response", "listing": 81768922, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:19:29", "woo": 37612, "event": "published_verified", "listing": 81768922}
+{"t": "2026-11-30T15:19:29", "woo": 37609, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1749, "city_id": 8, "country_id": 49, "attributes": [{"id": 2754, "value": "Za sjedište"}], "title": "Grijač sjedala za auto sivi", "description": "(325 znakova)", "price": 19.9, "sku_number": "KP-37609"}}
+{"t": "2026-11-30T15:19:31", "woo": 37609, "event": "create_ok", "listing": 81768924}
+{"t": "2026-11-30T15:19:32", "woo": 37609, "event": "image_ok", "listing": 81768924, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/CMS0192H.jpg"}
+{"t": "2026-11-30T15:19:33", "woo": 37609, "event": "publish_response", "listing": 81768924, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:19:34", "woo": 37609, "event": "published_verified", "listing": 81768924}
+{"t": "2026-11-30T15:19:34", "woo": 36768, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 947, "city_id": 8, "country_id": 49, "attributes": [], "title": "Mini GPS Lokator GF22 - GPS Tracker za Vozila, Djecu i Starije", "description": "(2932 znakova)", "price": 59.0, "sku_number": "KP-36768"}}
+{"t": "2026-11-30T15:19:35", "woo": 36768, "event": "create_ok", "listing": 81768925}
+{"t": "2026-11-30T15:19:36", "woo": 36768, "event": "image_ok", "listing": 81768925, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/5-25.jpg"}
+{"t": "2026-11-30T15:19:38", "woo": 36768, "event": "image_ok", "listing": 81768925, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/1-25.jpg"}
+{"t": "2026-11-30T15:19:39", "woo": 36768, "event": "image_ok", "listing": 81768925, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/2-21.jpg"}
+{"t": "2026-11-30T15:19:40", "woo": 36768, "event": "image_ok", "listing": 81768925, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/3-25.jpg"}
+{"t": "2026-11-30T15:19:41", "woo": 36768, "event": "image_ok", "listing": 81768925, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/4-21.jpg"}
+{"t": "2026-11-30T15:19:42", "woo": 36768, "event": "image_ok", "listing": 81768925, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/6-21.jpg"}
+{"t": "2026-11-30T15:19:43", "woo": 36768, "event": "publish_response", "listing": 81768925, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:19:44", "woo": 36768, "event": "published_verified", "listing": 81768925}
+{"t": "2026-11-30T15:19:44", "woo": 36225, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 947, "city_id": 8, "country_id": 49, "attributes": [], "title": "Lijevak sa produžetkom za kanister", "description": "(264 znakova)", "price": 3.0, "sku_number": "KP-36225"}}
+{"t": "2026-11-30T15:19:45", "woo": 36225, "event": "create_ok", "listing": 81768930}
+{"t": "2026-11-30T15:19:46", "woo": 36225, "event": "image_ok", "listing": 81768930, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/Lijevak-flexi.jpg"}
+{"t": "2026-11-30T15:19:47", "woo": 36225, "event": "publish_response", "listing": 81768930, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:19:48", "woo": 36225, "event": "published_verified", "listing": 81768930}
+{"t": "2026-11-30T15:19:48", "woo": 36170, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1453, "city_id": 8, "country_id": 49, "attributes": [{"id": 2149, "value": "LED"}], "title": "Led traka za interijer vozila RGB set 14u1", "description": "(42 znakova)", "price": 125.0, "sku_number": "KP-36170"}}
+{"t": "2026-11-30T15:19:49", "woo": 36170, "event": "create_ok", "listing": 81768932}
+{"t": "2026-11-30T15:19:51", "woo": 36170, "event": "image_ok", "listing": 81768932, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/10-14-in-1-RGB-LED-Atmosphere-Car-Interior-Ambient-Light-8M-Fiber-Optic-Strip-Light.webp"}
+{"t": "2026-11-30T15:19:51", "woo": 36170, "event": "publish_response", "listing": 81768932, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:19:52", "woo": 36170, "event": "published_verified", "listing": 81768932}
+{"t": "2026-11-30T15:19:52", "woo": 36167, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1453, "city_id": 8, "country_id": 49, "attributes": [{"id": 2149, "value": "LED"}], "title": "Led traka za interijer vozila RGB set 6u1", "description": "(1315 znakova)", "price": 45.0, "sku_number": "KP-36167"}}
+{"t": "2026-11-30T15:19:54", "woo": 36167, "event": "create_ok", "listing": 81768934}
+{"t": "2026-11-30T15:19:56", "woo": 36167, "event": "image_ok", "listing": 81768934, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/led-osvjetljenje-za-auto-laser-6u1.jpg"}
+{"t": "2026-11-30T15:19:56", "woo": 36167, "event": "publish_response", "listing": 81768934, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:19:57", "woo": 36167, "event": "published_verified", "listing": 81768934}
+{"t": "2026-11-30T15:19:57", "woo": 32486, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 942, "city_id": 8, "country_id": 49, "attributes": [{"id": 2794, "value": "Pranje"}], "title": "Visokotlačni perač FXForce 1700W", "description": "(909 znakova)", "price": 219.0, "sku_number": "KP-32486"}}
+{"t": "2026-11-30T15:19:58", "woo": 32486, "event": "create_ok", "listing": 81768935}
+{"t": "2026-11-30T15:20:00", "woo": 32486, "event": "image_ok", "listing": 81768935, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/79589.jpg"}
+{"t": "2026-11-30T15:20:01", "woo": 32486, "event": "publish_response", "listing": 81768935, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:20:02", "woo": 32486, "event": "published_verified", "listing": 81768935}
+{"t": "2026-11-30T15:20:02", "woo": 32481, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 942, "city_id": 8, "country_id": 49, "attributes": [{"id": 2794, "value": "Pranje"}], "title": "Visokotlačni perač FXForce 1400W", "description": "(913 znakova)", "price": 179.0, "sku_number": "KP-32481"}}
+{"t": "2026-11-30T15:20:03", "woo": 32481, "event": "create_ok", "listing": 81768938}
+{"t": "2026-11-30T15:20:04", "woo": 32481, "event": "image_ok", "listing": 81768938, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/79588.jpg"}
+{"t": "2026-11-30T15:20:05", "woo": 32481, "event": "publish_response", "listing": 81768938, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:20:06", "woo": 32481, "event": "published_verified", "listing": 81768938}
+{"t": "2026-11-30T15:20:06", "woo": 32404, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2028, "city_id": 8, "country_id": 49, "attributes": [{"id": 4730, "value": "Sjedište"}], "title": "Univerzalne presvlake za kombi / kamion 2+1", "description": "(43 znakova)", "price": 39.0, "sku_number": "KP-32404"}}
+{"t": "2026-11-30T15:20:07", "woo": 32404, "event": "create_ok", "listing": 81768943}
+{"t": "2026-11-30T15:20:09", "woo": 32404, "event": "image_ok", "listing": 81768943, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/univerzalnepresvlake.webp"}
+{"t": "2026-11-30T15:20:10", "woo": 32404, "event": "image_ok", "listing": 81768943, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/87303cd1-a97b-47d6-88f3-23014476229a.jpeg"}
+{"t": "2026-11-30T15:20:10", "woo": 32404, "event": "publish_response", "listing": 81768943, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:20:12", "woo": 32404, "event": "published_verified", "listing": 81768943}
+{"t": "2026-11-30T15:20:12", "woo": 32033, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2350, "city_id": 8, "country_id": 49, "attributes": [{"id": 7886, "value": "Set Prednja i Rikverc"}], "title": "Retrovizor auto kamera S300 prednja + zadnja", "description": "(141 znakova)", "price": 69.0, "sku_number": "KP-32033"}}
+{"t": "2026-11-30T15:20:13", "woo": 32033, "event": "create_ok", "listing": 81768946}
+{"t": "2026-11-30T15:20:14", "woo": 32033, "event": "image_ok", "listing": 81768946, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/Ha5c199c469014420b88a07f170fd07f9O.jpg_960x960.webp"}
+{"t": "2026-11-30T15:20:15", "woo": 32033, "event": "publish_response", "listing": 81768946, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:20:16", "woo": 32033, "event": "published_verified", "listing": 81768946}
+{"t": "2026-11-30T15:20:16", "woo": 32030, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2350, "city_id": 8, "country_id": 49, "attributes": [{"id": 7886, "value": "Prednja"}], "title": "Auto kamera GT910", "description": "(139 znakova)", "price": 65.0, "sku_number": "KP-32030"}}
+{"t": "2026-11-30T15:20:17", "woo": 32030, "event": "create_ok", "listing": 81768948}
+{"t": "2026-11-30T15:20:19", "woo": 32030, "event": "image_ok", "listing": 81768948, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/H27bf2a3d1c4e4d74be83c7d00be3ad52k.webp"}
+{"t": "2026-11-30T15:20:20", "woo": 32030, "event": "publish_response", "listing": 81768948, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:20:21", "woo": 32030, "event": "published_verified", "listing": 81768948}
+{"t": "2026-11-30T15:20:21", "woo": 32027, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2350, "city_id": 8, "country_id": 49, "attributes": [{"id": 7886, "value": "Prednja"}], "title": "Auto kamera V1", "description": "(139 znakova)", "price": 49.0, "sku_number": "KP-32027"}}
+{"t": "2026-11-30T15:20:22", "woo": 32027, "event": "create_ok", "listing": 81768950}
+{"t": "2026-11-30T15:20:23", "woo": 32027, "event": "image_ok", "listing": 81768950, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/H625d2e3e6f6344388af8bc89e6cc42f5X.jpg_960x960.webp"}
+{"t": "2026-11-30T15:20:24", "woo": 32027, "event": "publish_response", "listing": 81768950, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:20:25", "woo": 32027, "event": "published_verified", "listing": 81768950}
+{"t": "2026-11-30T15:20:25", "woo": 31690, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 947, "city_id": 8, "country_id": 49, "attributes": [], "title": "Difuzer - osvježivač za auto", "description": "(567 znakova)", "price": 15.0, "sku_number": "KP-31690"}}
+{"t": "2026-11-30T15:20:26", "woo": 31690, "event": "create_ok", "listing": 81768952}
+{"t": "2026-11-30T15:20:28", "woo": 31690, "event": "image_ok", "listing": 81768952, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/car-humidifier-air-purifier-freshener.webp"}
+{"t": "2026-11-30T15:20:28", "woo": 31690, "event": "publish_response", "listing": 81768952, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:20:29", "woo": 31690, "event": "published_verified", "listing": 81768952}
+{"t": "2026-11-30T15:20:29", "woo": 31653, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 947, "city_id": 8, "country_id": 49, "attributes": [], "title": "Ljepilo za kabel", "description": "(1481 znakova)", "price": 8.0, "sku_number": "KP-31653"}}
+{"t": "2026-11-30T15:20:31", "woo": 31653, "event": "create_ok", "listing": 81768954}
+{"t": "2026-11-30T15:20:32", "woo": 31653, "event": "image_ok", "listing": 81768954, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/50ml-Liquid-Insulating-Adhesive-Waterproof-Electronic-Sealant-Anti-UV-No-Corrosion-Fast-Dry-Insulating-Glue-For.jpg"}
+{"t": "2026-11-30T15:20:33", "woo": 31653, "event": "image_ok", "listing": 81768954, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/See1a5547ba414bcbb85943f1c4cd2efcb.jpg"}
+{"t": "2026-11-30T15:20:34", "woo": 31653, "event": "image_ok", "listing": 81768954, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/sponke3-600x600-1.jpg"}
+{"t": "2026-11-30T15:20:35", "woo": 31653, "event": "publish_response", "listing": 81768954, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:20:36", "woo": 31653, "event": "published_verified", "listing": 81768954}
+{"t": "2026-11-30T15:20:36", "woo": 31642, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 947, "city_id": 8, "country_id": 49, "attributes": [], "title": "Električna posuda za hranu 220V - 12V", "description": "(805 znakova)", "price": 39.0, "sku_number": "KP-31642"}}
+{"t": "2026-11-30T15:20:37", "woo": 31642, "event": "create_ok", "listing": 81768958}
+{"t": "2026-11-30T15:20:39", "woo": 31642, "event": "image_ok", "listing": 81768958, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/40a4d2ad30ce30659a506129e2a09913.jpg"}
+{"t": "2026-11-30T15:20:39", "woo": 31642, "event": "publish_response", "listing": 81768958, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:20:40", "woo": 31642, "event": "published_verified", "listing": 81768958}
+{"t": "2026-11-30T15:20:40", "woo": 31499, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 947, "city_id": 8, "country_id": 49, "attributes": [], "title": "Set za pričvrćivanje univerzalnih kopči 650/1 + odvijač", "description": "(475 znakova)", "price": 23.0, "sku_number": "KP-31499"}}
+{"t": "2026-11-30T15:20:42", "woo": 31499, "event": "create_ok", "listing": 81768960}
+{"t": "2026-11-30T15:20:43", "woo": 31499, "event": "image_ok", "listing": 81768960, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/gh5.jpg"}
+{"t": "2026-11-30T15:20:44", "woo": 31499, "event": "publish_response", "listing": 81768960, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:20:45", "woo": 31499, "event": "published_verified", "listing": 81768960}
+{"t": "2026-11-30T15:20:45", "woo": 31488, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 947, "city_id": 8, "country_id": 49, "attributes": [], "title": "Set osigurača 300/1 zinc", "description": "(24 znakova)", "price": 25.0, "sku_number": "KP-31488"}}
+{"t": "2026-11-30T15:20:46", "woo": 31488, "event": "create_ok", "listing": 81768962}
+{"t": "2026-11-30T15:20:48", "woo": 31488, "event": "image_ok", "listing": 81768962, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/s-l1600aaa.jpg"}
+{"t": "2026-11-30T15:20:48", "woo": 31488, "event": "publish_response", "listing": 81768962, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:20:49", "woo": 31488, "event": "published_verified", "listing": 81768962}
+{"t": "2026-11-30T15:20:49", "woo": 31439, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1599, "city_id": 8, "country_id": 49, "attributes": [], "title": "Punjač akumulatora Mega 12V", "description": "(27 znakova)", "price": 25.0, "sku_number": "KP-31439"}}
+{"t": "2026-11-30T15:20:51", "woo": 31439, "event": "create_ok", "listing": 81768964}
+{"t": "2026-11-30T15:20:52", "woo": 31439, "event": "image_ok", "listing": 81768964, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/preuzmi-44.jpg"}
+{"t": "2026-11-30T15:20:53", "woo": 31439, "event": "image_ok", "listing": 81768964, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/preuzmi-16.jpg"}
+{"t": "2026-11-30T15:20:55", "woo": 31439, "event": "image_ok", "listing": 81768964, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/preuzmi-20.jpg"}
+{"t": "2026-11-30T15:20:56", "woo": 31439, "event": "image_ok", "listing": 81768964, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/preuzmi-36.jpg"}
+{"t": "2026-11-30T15:20:57", "woo": 31439, "event": "image_ok", "listing": 81768964, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/preuzmi-41.jpg"}
+{"t": "2026-11-30T15:20:58", "woo": 31439, "event": "image_ok", "listing": 81768964, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/preuzmi-46.jpg"}
+{"t": "2026-11-30T15:20:58", "woo": 31439, "event": "publish_response", "listing": 81768964, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:20:59", "woo": 31439, "event": "published_verified", "listing": 81768964}
+{"t": "2026-11-30T15:20:59", "woo": 31433, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1448, "city_id": 8, "country_id": 49, "attributes": [{"id": 2844, "value": "Goriva"}], "title": "Pumpa ručna sa 2 crijeva 2m", "description": "(27 znakova)", "price": 7.0, "sku_number": "KP-31433"}}
+{"t": "2026-11-30T15:21:01", "woo": 31433, "event": "create_ok", "listing": 81768969}
+{"t": "2026-11-30T15:21:02", "woo": 31433, "event": "image_ok", "listing": 81768969, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/51IEi8DlzZL.jpg"}
+{"t": "2026-11-30T15:21:03", "woo": 31433, "event": "publish_response", "listing": 81768969, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:21:04", "woo": 31433, "event": "published_verified", "listing": 81768969}
+{"t": "2026-11-30T15:21:04", "woo": 31419, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1599, "city_id": 8, "country_id": 49, "attributes": [], "title": "Punjač akumulatora 12V 2A Lio", "description": "(29 znakova)", "price": 15.0, "sku_number": "KP-31419"}}
+{"t": "2026-11-30T15:21:05", "woo": 31419, "event": "create_ok", "listing": 81768971}
+{"t": "2026-11-30T15:21:07", "woo": 31419, "event": "image_ok", "listing": 81768971, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/Motorcycle-Charger-12V-2A-Smart-Auto-Car-Lead-Acid-Battery-Charger-DC-13-8V-2A-For.jpg"}
+{"t": "2026-11-30T15:21:07", "woo": 31419, "event": "publish_response", "listing": 81768971, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:21:08", "woo": 31419, "event": "published_verified", "listing": 81768971}
+{"t": "2026-11-30T15:21:08", "woo": 29443, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1448, "city_id": 8, "country_id": 49, "attributes": [{"id": 2844, "value": "Goriva"}], "title": "Pumpa za pretakanje goriva / ulja 12V Premium", "description": "(352 znakova)", "price": 39.0, "sku_number": "KP-29443"}}
+{"t": "2026-11-30T15:21:10", "woo": 29443, "event": "create_ok", "listing": 81768973}
+{"t": "2026-11-30T15:21:11", "woo": 29443, "event": "image_ok", "listing": 81768973, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/Oil-Change-Pump-Oil-extractor-Electric-Convenient-Portable-12V-DC-for-Car-Vehicle-MF999.jpg"}
+{"t": "2026-11-30T15:21:12", "woo": 29443, "event": "publish_response", "listing": 81768973, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:21:13", "woo": 29443, "event": "published_verified", "listing": 81768973}
+{"t": "2026-11-30T15:21:13", "woo": 29372, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1749, "city_id": 8, "country_id": 49, "attributes": [{"id": 2754, "value": "Za sjedište"}], "title": "Rashlađivač sjedala za auto", "description": "(27 znakova)", "price": 65.0, "sku_number": "KP-29372"}}
+{"t": "2026-11-30T15:21:14", "woo": 29372, "event": "create_ok", "listing": 81768977}
+{"t": "2026-11-30T15:21:16", "woo": 29372, "event": "image_ok", "listing": 81768977, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/Fundas-de-coj-n-para-asiento-de-coche-8-ventiladores-integrados-3-velocidades-12V-enfriador.jpg"}
+{"t": "2026-11-30T15:21:16", "woo": 29372, "event": "publish_response", "listing": 81768977, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:21:17", "woo": 29372, "event": "published_verified", "listing": 81768977}
+{"t": "2026-11-30T15:21:17", "woo": 29340, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 942, "city_id": 8, "country_id": 49, "attributes": [{"id": 2794, "value": "Poliranje"}], "title": "Četke za poliranje i čišćenje 19 komada", "description": "(39 znakova)", "price": 13.0, "sku_number": "KP-29340"}}
+{"t": "2026-11-30T15:21:19", "woo": 29340, "event": "create_ok", "listing": 81768980}
+{"t": "2026-11-30T15:21:20", "woo": 29340, "event": "image_ok", "listing": 81768980, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/19Pcs-Polishing-Sponge-Pads-3-Car-Buffing-Waxing-Foam-Set-For-Car-Polisher-Pads-Wheel-M10.jpg_Q90.webp"}
+{"t": "2026-11-30T15:21:21", "woo": 29340, "event": "publish_response", "listing": 81768980, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:21:22", "woo": 29340, "event": "published_verified", "listing": 81768980}
+{"t": "2026-11-30T15:21:22", "woo": 29333, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 947, "city_id": 8, "country_id": 49, "attributes": [], "title": "Visokotlačna spojnica za mazalicu", "description": "(1162 znakova)", "price": 29.0, "sku_number": "KP-29333"}}
+{"t": "2026-11-30T15:21:23", "woo": 29333, "event": "create_ok", "listing": 81768983}
+{"t": "2026-11-30T15:21:25", "woo": 29333, "event": "image_ok", "listing": 81768983, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/High-Pressure-Grease-Gun-Coupler-Coupling-End-Fitting-M6-M8-M10-Grease-Mouth-Adapter-Connector-Lock.jpg_Q90.webp"}
+{"t": "2026-11-30T15:21:26", "woo": 29333, "event": "image_ok", "listing": 81768983, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/Hd8a9b5c905394b7cb8b403a09f24d5cdS.jpg"}
+{"t": "2026-11-30T15:21:26", "woo": 29333, "event": "publish_response", "listing": 81768983, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:21:27", "woo": 29333, "event": "published_verified", "listing": 81768983}
+{"t": "2026-11-30T15:21:27", "woo": 29216, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 947, "city_id": 8, "country_id": 49, "attributes": [], "title": "Metalne vezice 4.6x500 mm", "description": "(1127 znakova)", "price": 22.0, "sku_number": "KP-29216"}}
+{"t": "2026-11-30T15:21:28", "woo": 29216, "event": "create_ok", "listing": 81768986}
+{"t": "2026-11-30T15:21:30", "woo": 29216, "event": "image_ok", "listing": 81768986, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/metalne-vezice.jpeg"}
+{"t": "2026-11-30T15:21:31", "woo": 29216, "event": "image_ok", "listing": 81768986, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/h469a22521aca48b680152903eca38ecej.jpg"}
+{"t": "2026-11-30T15:21:32", "woo": 29216, "event": "publish_response", "listing": 81768986, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:21:33", "woo": 29216, "event": "published_verified", "listing": 81768986}
+{"t": "2026-11-30T15:21:33", "woo": 29212, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 947, "city_id": 8, "country_id": 49, "attributes": [], "title": "Metalne vezice 4.6x350 mm", "description": "(1127 znakova)", "price": 16.0, "sku_number": "KP-29212"}}
+{"t": "2026-11-30T15:21:34", "woo": 29212, "event": "create_ok", "listing": 81768988}
+{"t": "2026-11-30T15:21:36", "woo": 29212, "event": "image_ok", "listing": 81768988, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/metalne-vezice.jpeg"}
+{"t": "2026-11-30T15:21:37", "woo": 29212, "event": "image_ok", "listing": 81768988, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/h469a22521aca48b680152903eca38ecej.jpg"}
+{"t": "2026-11-30T15:21:38", "woo": 29212, "event": "publish_response", "listing": 81768988, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:21:39", "woo": 29212, "event": "published_verified", "listing": 81768988}
+{"t": "2026-11-30T15:21:39", "woo": 29207, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1615, "city_id": 8, "country_id": 49, "attributes": [], "title": "Crijevo za zračnu pumpu", "description": "(23 znakova)", "price": 3.0, "sku_number": "KP-29207"}}
+{"t": "2026-11-30T15:21:40", "woo": 29207, "event": "create_ok", "listing": 81768990}
+{"t": "2026-11-30T15:21:41", "woo": 29207, "event": "image_ok", "listing": 81768990, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/d86de54529e492cf7b886e744a30738f.jpg"}
+{"t": "2026-11-30T15:21:42", "woo": 29207, "event": "publish_response", "listing": 81768990, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:21:43", "woo": 29207, "event": "published_verified", "listing": 81768990}
+{"t": "2026-11-30T15:21:43", "woo": 28186, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1453, "city_id": 8, "country_id": 49, "attributes": [{"id": 2149, "value": "LED"}], "title": "Radno svjetlo 59LED 192W W+Y", "description": "(28 znakova)", "price": 25.0, "sku_number": "KP-28186"}}
+{"t": "2026-11-30T15:21:44", "woo": 28186, "event": "create_ok", "listing": 81768992}
+{"t": "2026-11-30T15:21:46", "woo": 28186, "event": "image_ok", "listing": 81768992, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/271532827_1071488527029507_6724588643085603510_n.png"}
+{"t": "2026-11-30T15:21:47", "woo": 28186, "event": "image_ok", "listing": 81768992, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/271582976_313710694103021_339532513220670819_n.png"}
+{"t": "2026-11-30T15:21:47", "woo": 28186, "event": "publish_response", "listing": 81768992, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:21:48", "woo": 28186, "event": "published_verified", "listing": 81768992}
+{"t": "2026-11-30T15:21:48", "woo": 28180, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1453, "city_id": 8, "country_id": 49, "attributes": [{"id": 2149, "value": "LED"}], "title": "Radno svjetlo 42LED 126W okruglo W+Y", "description": "(36 znakova)", "price": 23.0, "sku_number": "KP-28180"}}
+{"t": "2026-11-30T15:21:50", "woo": 28180, "event": "create_ok", "listing": 81768996}
+{"t": "2026-11-30T15:21:51", "woo": 28180, "event": "image_ok", "listing": 81768996, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/Radno-svjetlo.webp"}
+{"t": "2026-11-30T15:21:52", "woo": 28180, "event": "publish_response", "listing": 81768996, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:21:53", "woo": 28180, "event": "published_verified", "listing": 81768996}
+{"t": "2026-11-30T15:21:53", "woo": 28182, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1453, "city_id": 8, "country_id": 49, "attributes": [{"id": 2149, "value": "LED"}], "title": "Radno svjetlo 42LED 126W četvrtasti", "description": "(35 znakova)", "price": 17.0, "sku_number": "KP-28182"}}
+{"t": "2026-11-30T15:21:54", "woo": 28182, "event": "create_ok", "listing": 81768999}
+{"t": "2026-11-30T15:21:56", "woo": 28182, "event": "image_ok", "listing": 81768999, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/71LenqgfpL._AC_SL1001_-1.jpg"}
+{"t": "2026-11-30T15:21:56", "woo": 28182, "event": "publish_response", "listing": 81768999, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:21:57", "woo": 28182, "event": "published_verified", "listing": 81768999}
+{"t": "2026-11-30T15:21:57", "woo": 28165, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1453, "city_id": 8, "country_id": 49, "attributes": [{"id": 2149, "value": "LED"}], "title": "Radno svjetlo 42LED 126W W+Y", "description": "(28 znakova)", "price": 23.0, "sku_number": "KP-28165"}}
+{"t": "2026-11-30T15:21:58", "woo": 28165, "event": "create_ok", "listing": 81769001}
+{"t": "2026-11-30T15:22:00", "woo": 28165, "event": "image_ok", "listing": 81769001, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/271741809_654918329150501_2038057977046406594_n.png"}
+{"t": "2026-11-30T15:22:01", "woo": 28165, "event": "image_ok", "listing": 81769001, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/270821009_475713594070884_7870648468994534920_n.png"}
+{"t": "2026-11-30T15:22:03", "woo": 28165, "event": "image_ok", "listing": 81769001, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/271654388_944141886232127_5308356100454544667_n.png"}
+{"t": "2026-11-30T15:22:03", "woo": 28165, "event": "publish_response", "listing": 81769001, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:22:04", "woo": 28165, "event": "published_verified", "listing": 81769001}
+{"t": "2026-11-30T15:22:04", "woo": 28161, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1453, "city_id": 8, "country_id": 49, "attributes": [{"id": 2149, "value": "LED"}], "title": "Radno svjetlo 16LED 48W W+Y okruglo", "description": "(35 znakova)", "price": 19.0, "sku_number": "KP-28161"}}
+{"t": "2026-11-30T15:22:05", "woo": 28161, "event": "create_ok", "listing": 81769007}
+{"t": "2026-11-30T15:22:07", "woo": 28161, "event": "image_ok", "listing": 81769007, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/Dxz-LED-Tractor-Lights-4inch-Round-16LED-Work-Light-12V-with-Signal-Light-4X4-Tractor-Headlight-Spotlight-for-Truck-ATV-ATV.jpg"}
+{"t": "2026-11-30T15:22:08", "woo": 28161, "event": "image_ok", "listing": 81769007, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/270493499_640949737101628_1787154816863156672_n.png"}
+{"t": "2026-11-30T15:22:09", "woo": 28161, "event": "publish_response", "listing": 81769007, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:22:10", "woo": 28161, "event": "published_verified", "listing": 81769007}
+{"t": "2026-11-30T15:22:10", "woo": 28055, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 947, "city_id": 8, "country_id": 49, "attributes": [], "title": "Mini hladnjak / frižider za automobil 8L", "description": "(935 znakova)", "price": 79.0, "sku_number": "KP-28055"}}
+{"t": "2026-11-30T15:22:11", "woo": 28055, "event": "create_ok", "listing": 81769011}
+{"t": "2026-11-30T15:22:13", "woo": 28055, "event": "image_ok", "listing": 81769011, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/Hfbfb66add2b042f88803ecf19ec9c08ea.webp"}
+{"t": "2026-11-30T15:22:13", "woo": 28055, "event": "publish_response", "listing": 81769011, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:22:14", "woo": 28055, "event": "published_verified", "listing": 81769011}
+{"t": "2026-11-30T15:22:14", "woo": 28010, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1453, "city_id": 8, "country_id": 49, "attributes": [{"id": 2149, "value": "LED"}], "title": "Auto žarulja LED C6 H11 - par", "description": "(1061 znakova)", "price": 9.9, "sku_number": "KP-28010"}}
+{"t": "2026-11-30T15:22:15", "woo": 28010, "event": "create_ok", "listing": 81769014}
+{"t": "2026-11-30T15:22:17", "woo": 28010, "event": "image_ok", "listing": 81769014, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/01-1000x1000-1.jpg"}
+{"t": "2026-11-30T15:22:17", "woo": 28010, "event": "publish_response", "listing": 81769014, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:22:18", "woo": 28010, "event": "published_verified", "listing": 81769014}
+{"t": "2026-11-30T15:22:18", "woo": 28007, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1453, "city_id": 8, "country_id": 49, "attributes": [{"id": 2149, "value": "LED"}], "title": "Auto žarulja LED C6 H1 - par", "description": "(1061 znakova)", "price": 9.9, "sku_number": "KP-28007"}}
+{"t": "2026-11-30T15:22:20", "woo": 28007, "event": "create_ok", "listing": 81769017}
+{"t": "2026-11-30T15:22:21", "woo": 28007, "event": "image_ok", "listing": 81769017, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/146407744_736058773936699_4247639701731637128_n.jpg"}
+{"t": "2026-11-30T15:22:22", "woo": 28007, "event": "publish_response", "listing": 81769017, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:22:23", "woo": 28007, "event": "published_verified", "listing": 81769017}
+{"t": "2026-11-30T15:22:23", "woo": 27877, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1453, "city_id": 8, "country_id": 49, "attributes": [{"id": 2149, "value": "LED"}], "title": "LED traka za interijer vozila RGB set 5u1 - 6m", "description": "(951 znakova)", "price": 35.0, "sku_number": "KP-27877"}}
+{"t": "2026-11-30T15:22:24", "woo": 27877, "event": "create_ok", "listing": 81769019}
+{"t": "2026-11-30T15:22:26", "woo": 27877, "event": "image_ok", "listing": 81769019, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/6M-Multi-color-EL-Car-Interior-Strip-Light-Bluetooth-Phone-Control-Atmosphere-Light-12V-14-1000x1000-1.jpg"}
+{"t": "2026-11-30T15:22:26", "woo": 27877, "event": "publish_response", "listing": 81769019, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:22:27", "woo": 27877, "event": "published_verified", "listing": 81769019}
+{"t": "2026-11-30T15:22:27", "woo": 27782, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 947, "city_id": 8, "country_id": 49, "attributes": [], "title": "Univerzalni produžni ključ", "description": "(852 znakova)", "price": 19.9, "sku_number": "KP-27782"}}
+{"t": "2026-11-30T15:22:29", "woo": 27782, "event": "create_ok", "listing": 81769021}
+{"t": "2026-11-30T15:22:30", "woo": 27782, "event": "image_ok", "listing": 81769021, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ZK30-Universal-Extension-Wrench-Adjustable-Spanner-Automotive-Tools-Ratchet-Wrench-for-Vehicle-Auto-Replacement-Parts-Hand_800x.jpg"}
+{"t": "2026-11-30T15:22:32", "woo": 27782, "event": "image_ok", "listing": 81769021, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/71kgJj1FwBL.jpg"}
+{"t": "2026-11-30T15:22:33", "woo": 27782, "event": "image_ok", "listing": 81769021, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/71tmOyIi7YL._AC_SL1000_.jpg"}
+{"t": "2026-11-30T15:22:33", "woo": 27782, "event": "publish_response", "listing": 81769021, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:22:34", "woo": 27782, "event": "published_verified", "listing": 81769021}
+{"t": "2026-11-30T15:22:34", "woo": 26752, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 947, "city_id": 8, "country_id": 49, "attributes": [], "title": "Ključ za filter ulja podešavajući", "description": "(847 znakova)", "price": 16.0, "sku_number": "KP-26752"}}
+{"t": "2026-11-30T15:22:35", "woo": 26752, "event": "create_ok", "listing": 81769025}
+{"t": "2026-11-30T15:22:38", "woo": 26752, "event": "image_ok", "listing": 81769025, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/Kljuc-za-filter-ulja-scaled-1.jpg"}
+{"t": "2026-11-30T15:22:38", "woo": 26752, "event": "publish_response", "listing": 81769025, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:22:39", "woo": 26752, "event": "published_verified", "listing": 81769025}
+{"t": "2026-11-30T15:22:39", "woo": 26738, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 947, "city_id": 8, "country_id": 49, "attributes": [], "title": "Dizalica ručna lančana 2T", "description": "(717 znakova)", "price": 149.0, "sku_number": "KP-26738"}}
+{"t": "2026-11-30T15:22:40", "woo": 26738, "event": "create_ok", "listing": 81769029}
+{"t": "2026-11-30T15:22:43", "woo": 26738, "event": "image_ok", "listing": 81769029, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/Dizalica-lancana-rucna-scaled-1.jpg"}
+{"t": "2026-11-30T15:22:43", "woo": 26738, "event": "publish_response", "listing": 81769029, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:22:44", "woo": 26738, "event": "published_verified", "listing": 81769029}
+{"t": "2026-11-30T15:22:44", "woo": 25567, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 947, "city_id": 8, "country_id": 49, "attributes": [], "title": "Kleme 2/1", "description": "(20 znakova)", "price": 4.0, "sku_number": "KP-25567"}}
+{"t": "2026-11-30T15:22:45", "woo": 25567, "event": "create_ok", "listing": 81769032}
+{"t": "2026-11-30T15:22:47", "woo": 25567, "event": "image_ok", "listing": 81769032, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/072-t.png"}
+{"t": "2026-11-30T15:22:48", "woo": 25567, "event": "publish_response", "listing": 81769032, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:22:49", "woo": 25567, "event": "published_verified", "listing": 81769032}
+{"t": "2026-11-30T15:22:49", "woo": 25564, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 947, "city_id": 8, "country_id": 49, "attributes": [], "title": "Metalne vezice 250mm x 4,6mm", "description": "(1233 znakova)", "price": 13.0, "sku_number": "KP-25564"}}
+{"t": "2026-11-30T15:22:50", "woo": 25564, "event": "create_ok", "listing": 81769034}
+{"t": "2026-11-30T15:22:51", "woo": 25564, "event": "image_ok", "listing": 81769034, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/storagemedialibrary41245-1-m205-b7e386b4a88a7aa4d6bf981e95b25eef.jpeg"}
+{"t": "2026-11-30T15:22:52", "woo": 25564, "event": "publish_response", "listing": 81769034, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:22:53", "woo": 25564, "event": "published_verified", "listing": 81769034}
+{"t": "2026-11-30T15:22:53", "woo": 25490, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 947, "city_id": 8, "country_id": 49, "attributes": [], "title": "Razdjelnik za auto upaljač", "description": "(26 znakova)", "price": 4.5, "sku_number": "KP-25490"}}
+{"t": "2026-11-30T15:22:54", "woo": 25490, "event": "create_ok", "listing": 81769036}
+{"t": "2026-11-30T15:22:56", "woo": 25490, "event": "image_ok", "listing": 81769036, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/razdjelnik-auto-upaljac-slika-79302635.jpg"}
+{"t": "2026-11-30T15:22:56", "woo": 25490, "event": "publish_response", "listing": 81769036, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:22:57", "woo": 25490, "event": "published_verified", "listing": 81769036}
+{"t": "2026-11-30T15:22:57", "woo": 25274, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1749, "city_id": 8, "country_id": 49, "attributes": [{"id": 2754, "value": "Za sjedište"}], "title": "Grijač i masažer sjedala za auto / kancelariju", "description": "(163 znakova)", "price": 39.0, "sku_number": "KP-25274"}}
+{"t": "2026-11-30T15:22:59", "woo": 25274, "event": "create_ok", "listing": 81769037}
+{"t": "2026-11-30T15:23:00", "woo": 25274, "event": "image_ok", "listing": 81769037, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/fc56a864-b9e9-4861-8299-433283c65ace.jpg"}
+{"t": "2026-11-30T15:23:02", "woo": 25274, "event": "image_ok", "listing": 81769037, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ChatGPT-Image-11.-ruj-2025.-15_04_58.png"}
+{"t": "2026-11-30T15:23:02", "woo": 25274, "event": "publish_response", "listing": 81769037, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:23:03", "woo": 25274, "event": "published_verified", "listing": 81769037}
+{"t": "2026-11-30T15:23:03", "woo": 25266, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 947, "city_id": 8, "country_id": 49, "attributes": [], "title": "Mazalica ručna NM", "description": "(1172 znakova)", "price": 19.0, "sku_number": "KP-25266"}}
+{"t": "2026-11-30T15:23:04", "woo": 25266, "event": "create_ok", "listing": 81769038}
+{"t": "2026-11-30T15:23:06", "woo": 25266, "event": "image_ok", "listing": 81769038, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/153938-1.jpg"}
+{"t": "2026-11-30T15:23:07", "woo": 25266, "event": "publish_response", "listing": 81769038, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:23:08", "woo": 25266, "event": "published_verified", "listing": 81769038}
+{"t": "2026-11-30T15:23:08", "woo": 25261, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2462, "city_id": 8, "country_id": 49, "attributes": [], "title": "Pokrivač za vjetrobransko staklo Magic", "description": "(1351 znakova)", "price": 18.0, "sku_number": "KP-25261"}}
+{"t": "2026-11-30T15:23:09", "woo": 25261, "event": "create_rejected", "http": 422, "response": {"error": {"type": "validation_failed", "status": 422, "message": "Podaci koje ste poslali nisu potpuni ili su u neispravnom formatu.", "errors": {"category_id": "kategorija ne zahtjeva prisutno polje attributes"}}}}
+{"t": "2026-11-30T15:23:09", "woo": 25255, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2462, "city_id": 8, "country_id": 49, "attributes": [], "title": "Pokrivač za vjetrobransko staklo Premium", "description": "(650 znakova)", "price": 19.0, "sku_number": "KP-25255"}}
+{"t": "2026-11-30T15:23:10", "woo": 25255, "event": "create_rejected", "http": 422, "response": {"error": {"type": "validation_failed", "status": 422, "message": "Podaci koje ste poslali nisu potpuni ili su u neispravnom formatu.", "errors": {"category_id": "kategorija ne zahtjeva prisutno polje attributes"}}}}
+{"t": "2026-11-30T15:23:10", "woo": 25663, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1599, "city_id": 8, "country_id": 49, "attributes": [], "title": "Punjač akumulatora 6-12V 8Ah", "description": "(28 znakova)", "price": 17.0, "sku_number": "KP-25663"}}
+{"t": "2026-11-30T15:23:11", "woo": 25663, "event": "create_ok", "listing": 81769041}
+{"t": "2026-11-30T15:23:13", "woo": 25663, "event": "image_ok", "listing": 81769041, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/Punjac-akumulatora-scaled-1.jpg"}
+{"t": "2026-11-30T15:23:14", "woo": 25663, "event": "publish_response", "listing": 81769041, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:23:15", "woo": 25663, "event": "published_verified", "listing": 81769041}
+{"t": "2026-11-30T15:23:15", "woo": 17823, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 947, "city_id": 8, "country_id": 49, "attributes": [], "title": "Nadzorna mini kamera WiFi, dnevno-noćno snimanje", "description": "(2158 znakova)", "price": 29.0, "sku_number": "KP-17823"}}
+{"t": "2026-11-30T15:23:16", "woo": 17823, "event": "create_ok", "listing": 81769045}
+{"t": "2026-11-30T15:23:17", "woo": 17823, "event": "image_ok", "listing": 81769045, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ac013c5b-958b-4ec5-a0d0-e31db5cb703b.6b89adb447a04c1da1dc7021d322371a.jpeg"}
+{"t": "2026-11-30T15:23:19", "woo": 17823, "event": "image_ok", "listing": 81769045, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/storagemedialibrary23275-01-maaa43-c7628fc8f43badca5e3000d483c2ea76.jpeg"}
+{"t": "2026-11-30T15:23:20", "woo": 17823, "event": "image_ok", "listing": 81769045, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/SNOSECURE-Smart-Home-1080P-MINI-WIFI-Cloud-Storage-IP-Camera-Wireless-Small-CCTV-Night-Vision-Motion-4-510x510-2.jpg"}
+{"t": "2026-11-30T15:23:20", "woo": 17823, "event": "publish_response", "listing": 81769045, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:23:21", "woo": 17823, "event": "published_verified", "listing": 81769045}
+{"t": "2026-11-30T15:23:21", "woo": 17813, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 947, "city_id": 8, "country_id": 49, "attributes": [], "title": "Bežični ventilator za auto Baseus", "description": "(676 znakova)", "price": 39.0, "sku_number": "KP-17813"}}
+{"t": "2026-11-30T15:23:23", "woo": 17813, "event": "create_ok", "listing": 81769046}
+{"t": "2026-11-30T15:23:24", "woo": 17813, "event": "image_ok", "listing": 81769046, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/Baseus-Magnetic-Car-Air-Cooling-Fan-360-Rotation-Back-Seat-Cooler-Fan-With-1000mAh-Battery.jpg"}
+{"t": "2026-11-30T15:23:25", "woo": 17813, "event": "publish_response", "listing": 81769046, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:23:26", "woo": 17813, "event": "published_verified", "listing": 81769046}
+{"t": "2026-11-30T15:23:26", "woo": 17774, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1453, "city_id": 8, "country_id": 49, "attributes": [{"id": 2149, "value": "LED"}], "title": "Radno svjetlo MEGA 16 LED 48W", "description": "(29 znakova)", "price": 11.0, "sku_number": "KP-17774"}}
+{"t": "2026-11-30T15:23:27", "woo": 17774, "event": "create_ok", "listing": 81769047}
+{"t": "2026-11-30T15:23:29", "woo": 17774, "event": "image_ok", "listing": 81769047, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/48-w-600x600-1.jpg"}
+{"t": "2026-11-30T15:23:29", "woo": 17774, "event": "publish_response", "listing": 81769047, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:23:30", "woo": 17774, "event": "published_verified", "listing": 81769047}
+{"t": "2026-11-30T15:23:30", "woo": 17772, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1453, "city_id": 8, "country_id": 49, "attributes": [{"id": 2149, "value": "LED"}], "title": "Radno svjetlo LED COB 87 W", "description": "(26 znakova)", "price": 12.0, "sku_number": "KP-17772"}}
+{"t": "2026-11-30T15:23:31", "woo": 17772, "event": "create_ok", "listing": 81769048}
+{"t": "2026-11-30T15:23:33", "woo": 17772, "event": "image_ok", "listing": 81769048, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/1.png"}
+{"t": "2026-11-30T15:23:34", "woo": 17772, "event": "publish_response", "listing": 81769048, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:23:35", "woo": 17772, "event": "published_verified", "listing": 81769048}
+{"t": "2026-11-30T15:23:35", "woo": 17753, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 942, "city_id": 8, "country_id": 49, "attributes": [{"id": 2794, "value": "Pranje"}], "title": "Prijenosna pumpa za vodu za pranje automobila", "description": "(525 znakova)", "price": 49.0, "sku_number": "KP-17753"}}
+{"t": "2026-11-30T15:23:36", "woo": 17753, "event": "create_ok", "listing": 81769051}
+{"t": "2026-11-30T15:23:38", "woo": 17753, "event": "image_ok", "listing": 81769051, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/HTB1O5AkQpXXXXaRXXXXq6xXFXXXP.jpg"}
+{"t": "2026-11-30T15:23:39", "woo": 17753, "event": "image_ok", "listing": 81769051, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/HTB1acseQpXXXXasXpXXq6xXFXXXp.jpg"}
+{"t": "2026-11-30T15:23:40", "woo": 17753, "event": "image_ok", "listing": 81769051, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/HTB1RpCSOFXXXXXrapXXq6xXFXXXM.jpg"}
+{"t": "2026-11-30T15:23:41", "woo": 17753, "event": "image_ok", "listing": 81769051, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/HTB1Baf_QpXXXXcrXpXXq6xXFXXXM.jpg"}
+{"t": "2026-11-30T15:23:42", "woo": 17753, "event": "image_ok", "listing": 81769051, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/s-l400.jpg"}
+{"t": "2026-11-30T15:23:42", "woo": 17753, "event": "publish_response", "listing": 81769051, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:23:43", "woo": 17753, "event": "published_verified", "listing": 81769051}
+{"t": "2026-11-30T15:23:43", "woo": 14918, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1453, "city_id": 8, "country_id": 49, "attributes": [{"id": 2149, "value": "LED"}], "title": "Auto žarulja LED C6 H7 - par", "description": "(1061 znakova)", "price": 9.9, "sku_number": "KP-14918"}}
+{"t": "2026-11-30T15:23:45", "woo": 14918, "event": "create_ok", "listing": 81769054}
+{"t": "2026-11-30T15:23:46", "woo": 14918, "event": "image_ok", "listing": 81769054, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/57567771-1-pdpxl.jpeg"}
+{"t": "2026-11-30T15:23:47", "woo": 14918, "event": "publish_response", "listing": 81769054, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:23:48", "woo": 14918, "event": "published_verified", "listing": 81769054}
+{"t": "2026-11-30T15:23:48", "woo": 14917, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1453, "city_id": 8, "country_id": 49, "attributes": [{"id": 2149, "value": "LED"}], "title": "Auto žarulja LED C6 H4 - par", "description": "(1061 znakova)", "price": 13.0, "sku_number": "KP-14917"}}
+{"t": "2026-11-30T15:23:49", "woo": 14917, "event": "create_ok", "listing": 81769057}
+{"t": "2026-11-30T15:23:50", "woo": 14917, "event": "image_ok", "listing": 81769057, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/57567771-1-pdpxl.jpeg"}
+{"t": "2026-11-30T15:23:51", "woo": 14917, "event": "publish_response", "listing": 81769057, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:23:52", "woo": 14917, "event": "published_verified", "listing": 81769057}
+{"t": "2026-11-30T15:23:52", "woo": 14913, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 947, "city_id": 8, "country_id": 49, "attributes": [], "title": "Utičnica 7-polna pvc NM", "description": "(23 znakova)", "price": 4.9, "sku_number": "KP-14913"}}
+{"t": "2026-11-30T15:23:53", "woo": 14913, "event": "create_ok", "listing": 81769059}
+{"t": "2026-11-30T15:23:55", "woo": 14913, "event": "image_ok", "listing": 81769059, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/01258a.jpg"}
+{"t": "2026-11-30T15:23:56", "woo": 14913, "event": "publish_response", "listing": 81769059, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:23:57", "woo": 14913, "event": "published_verified", "listing": 81769059}
+{"t": "2026-11-30T15:23:57", "woo": 14911, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 947, "city_id": 8, "country_id": 49, "attributes": [], "title": "Utikač 7-polni pvc NM", "description": "(21 znakova)", "price": 3.9, "sku_number": "KP-14911"}}
+{"t": "2026-11-30T15:23:58", "woo": 14911, "event": "create_ok", "listing": 81769061}
+{"t": "2026-11-30T15:23:59", "woo": 14911, "event": "image_ok", "listing": 81769061, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/image.jpg"}
+{"t": "2026-11-30T15:24:00", "woo": 14911, "event": "publish_response", "listing": 81769061, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:24:01", "woo": 14911, "event": "published_verified", "listing": 81769061}
+{"t": "2026-11-30T15:24:01", "woo": 14909, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 947, "city_id": 8, "country_id": 49, "attributes": [], "title": "Utičnica 7-polna metalna NM", "description": "(27 znakova)", "price": 7.5, "sku_number": "KP-14909"}}
+{"t": "2026-11-30T15:24:04", "woo": 14909, "event": "create_ok", "listing": 81769063}
+{"t": "2026-11-30T15:24:05", "woo": 14909, "event": "image_ok", "listing": 81769063, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/18_857109.jpg"}
+{"t": "2026-11-30T15:24:06", "woo": 14909, "event": "publish_response", "listing": 81769063, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:24:07", "woo": 14909, "event": "published_verified", "listing": 81769063}
+{"t": "2026-11-30T15:24:07", "woo": 14907, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 947, "city_id": 8, "country_id": 49, "attributes": [], "title": "Utikač 7-polni metalni NM", "description": "(25 znakova)", "price": 4.9, "sku_number": "KP-14907"}}
+{"t": "2026-11-30T15:24:08", "woo": 14907, "event": "create_ok", "listing": 81769066}
+{"t": "2026-11-30T15:24:09", "woo": 14907, "event": "image_ok", "listing": 81769066, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/SP73.jpg"}
+{"t": "2026-11-30T15:24:10", "woo": 14907, "event": "publish_response", "listing": 81769066, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:24:11", "woo": 14907, "event": "published_verified", "listing": 81769066}
+{"t": "2026-11-30T15:24:11", "woo": 14903, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1749, "city_id": 8, "country_id": 49, "attributes": [{"id": 2754, "value": "Za sjedište"}], "title": "Grijač sjedala za auto", "description": "(1012 znakova)", "price": 19.9, "sku_number": "KP-14903"}}
+{"t": "2026-11-30T15:24:12", "woo": 14903, "event": "create_ok", "listing": 81769068}
+{"t": "2026-11-30T15:24:14", "woo": 14903, "event": "image_ok", "listing": 81769068, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ChatGPT-Image-11.-ruj-2025.-15_14_04.png"}
+{"t": "2026-11-30T15:24:15", "woo": 14903, "event": "image_ok", "listing": 81769068, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/3-6_KPHSP.jpg"}
+{"t": "2026-11-30T15:24:16", "woo": 14903, "event": "publish_response", "listing": 81769068, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:24:17", "woo": 14903, "event": "published_verified", "listing": 81769068}
+{"t": "2026-11-30T15:24:17", "woo": 14900, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 947, "city_id": 8, "country_id": 49, "attributes": [], "title": "Ispitivač antifriza NM", "description": "(157 znakova)", "price": 4.5, "sku_number": "KP-14900"}}
+{"t": "2026-11-30T15:24:18", "woo": 14900, "event": "create_ok", "listing": 81769071}
+{"t": "2026-11-30T15:24:20", "woo": 14900, "event": "image_ok", "listing": 81769071, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/alto-4-1.jpg"}
+{"t": "2026-11-30T15:24:20", "woo": 14900, "event": "publish_response", "listing": 81769071, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:24:21", "woo": 14900, "event": "published_verified", "listing": 81769071}
+{"t": "2026-11-30T15:24:21", "woo": 14898, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1599, "city_id": 8, "country_id": 49, "attributes": [], "title": "Punjač akumulatora NM", "description": "(211 znakova)", "price": 49.0, "sku_number": "KP-14898"}}
+{"t": "2026-11-30T15:24:23", "woo": 14898, "event": "create_ok", "listing": 81769072}
+{"t": "2026-11-30T15:24:24", "woo": 14898, "event": "image_ok", "listing": 81769072, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/3667-8a-12v-compact-portable-car-van-vehicle-battery-charger-starter-06.jpg"}
+{"t": "2026-11-30T15:24:25", "woo": 14898, "event": "publish_response", "listing": 81769072, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:24:26", "woo": 14898, "event": "published_verified", "listing": 81769072}
+{"t": "2026-11-30T15:24:26", "woo": 14896, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1448, "city_id": 8, "country_id": 49, "attributes": [{"id": 2844, "value": "Goriva"}], "title": "Pumpa za pretakanje goriva pvc", "description": "(30 znakova)", "price": 2.5, "sku_number": "KP-14896"}}
+{"t": "2026-11-30T15:24:27", "woo": 14896, "event": "create_ok", "listing": 81769074}
+{"t": "2026-11-30T15:24:29", "woo": 14896, "event": "image_ok", "listing": 81769074, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/201537.jpg"}
+{"t": "2026-11-30T15:24:29", "woo": 14896, "event": "publish_response", "listing": 81769074, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:24:30", "woo": 14896, "event": "published_verified", "listing": 81769074}
+{"t": "2026-11-30T15:24:30", "woo": 14888, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 942, "city_id": 8, "country_id": 49, "attributes": [{"id": 2794, "value": "Krpa"}], "title": "Jelenska krpa za auto 66x43 cm", "description": "(112 znakova)", "price": 7.5, "sku_number": "KP-14888"}}
+{"t": "2026-11-30T15:24:32", "woo": 14888, "event": "create_ok", "listing": 81769076}
+{"t": "2026-11-30T15:24:33", "woo": 14888, "event": "image_ok", "listing": 81769076, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/e0e39c795cc0b74bca860990add60d80.jpg"}
+{"t": "2026-11-30T15:24:34", "woo": 14888, "event": "publish_response", "listing": 81769076, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:24:35", "woo": 14888, "event": "published_verified", "listing": 81769076}
+{"t": "2026-11-30T15:24:35", "woo": 14663, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 947, "city_id": 8, "country_id": 49, "attributes": [], "title": "Štitnik od sunca zadnja stakla", "description": "(596 znakova)", "price": 9.9, "sku_number": "KP-14663"}}
+{"t": "2026-11-30T15:24:36", "woo": 14663, "event": "create_ok", "listing": 81769079}
+{"t": "2026-11-30T15:24:37", "woo": 14663, "event": "image_ok", "listing": 81769079, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/stitnik.jpg"}
+{"t": "2026-11-30T15:24:39", "woo": 14663, "event": "image_ok", "listing": 81769079, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/f8fd5031-35d9-4aad-8b42-9cd391e62a53.jpg"}
+{"t": "2026-11-30T15:24:40", "woo": 14663, "event": "image_ok", "listing": 81769079, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/stitnik-od-sunca-za-zadnja-stakla-univerzalno-2-komada-bf4eb2235a5b01ddde1a4efe59d9e9fd.jpeg"}
+{"t": "2026-11-30T15:24:41", "woo": 14663, "event": "image_ok", "listing": 81769079, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/stitnik-od-sunca-za-zadnja-stakla-univerzalno-2-komada-b12de3f19c4ac40fbde6ffca094014fb.jpeg"}
+{"t": "2026-11-30T15:24:42", "woo": 14663, "event": "image_ok", "listing": 81769079, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/stitnik-od-sunca-za-zadnja-stakla-univerzalno-2-komada-90cdac4d0362c9eb5683c7e6c743a47b.jpeg"}
+{"t": "2026-11-30T15:24:43", "woo": 14663, "event": "image_ok", "listing": 81769079, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/7.jpg"}
+{"t": "2026-11-30T15:24:44", "woo": 14663, "event": "image_ok", "listing": 81769079, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/8.jpg"}
+{"t": "2026-11-30T15:24:45", "woo": 14663, "event": "publish_response", "listing": 81769079, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:24:46", "woo": 14663, "event": "published_verified", "listing": 81769079}
+{"t": "2026-11-30T15:24:46", "woo": 12153, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1453, "city_id": 8, "country_id": 49, "attributes": [{"id": 2149, "value": "LED"}], "title": "Radno svjetlo bar 48 led 144 w", "description": "(30 znakova)", "price": 35.0, "sku_number": "KP-12153"}}
+{"t": "2026-11-30T15:24:47", "woo": 12153, "event": "create_ok", "listing": 81769083}
+{"t": "2026-11-30T15:24:49", "woo": 12153, "event": "image_ok", "listing": 81769083, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/48-led-144-w-1.jpg"}
+{"t": "2026-11-30T15:24:49", "woo": 12153, "event": "publish_response", "listing": 81769083, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:24:50", "woo": 12153, "event": "published_verified", "listing": 81769083}
+{"t": "2026-11-30T15:24:50", "woo": 12148, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1453, "city_id": 8, "country_id": 49, "attributes": [{"id": 2149, "value": "LED"}], "title": "Radno svjetlo 9 LED 27 W", "description": "(24 znakova)", "price": 9.5, "sku_number": "KP-12148"}}
+{"t": "2026-11-30T15:24:51", "woo": 12148, "event": "create_ok", "listing": 81769087}
+{"t": "2026-11-30T15:24:53", "woo": 12148, "event": "image_ok", "listing": 81769087, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/27-W.jpg"}
+{"t": "2026-11-30T15:24:54", "woo": 12148, "event": "publish_response", "listing": 81769087, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:24:55", "woo": 12148, "event": "published_verified", "listing": 81769087}
+{"t": "2026-11-30T15:24:55", "woo": 12146, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1453, "city_id": 8, "country_id": 49, "attributes": [{"id": 2149, "value": "LED"}], "title": "Radno svjetlo 14 LED 42 W", "description": "(25 znakova)", "price": 6.0, "sku_number": "KP-12146"}}
+{"t": "2026-11-30T15:24:56", "woo": 12146, "event": "create_ok", "listing": 81769090}
+{"t": "2026-11-30T15:24:57", "woo": 12146, "event": "image_ok", "listing": 81769090, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/42W.jpg"}
+{"t": "2026-11-30T15:24:58", "woo": 12146, "event": "publish_response", "listing": 81769090, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:24:59", "woo": 12146, "event": "published_verified", "listing": 81769090}
+{"t": "2026-11-30T15:24:59", "woo": 12144, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1453, "city_id": 8, "country_id": 49, "attributes": [{"id": 2149, "value": "LED"}], "title": "Radno svjetlo 16 LED 48 W", "description": "(25 znakova)", "price": 6.0, "sku_number": "KP-12144"}}
+{"t": "2026-11-30T15:25:00", "woo": 12144, "event": "create_ok", "listing": 81769091}
+{"t": "2026-11-30T15:25:02", "woo": 12144, "event": "image_ok", "listing": 81769091, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/48-w.jpg"}
+{"t": "2026-11-30T15:25:03", "woo": 12144, "event": "publish_response", "listing": 81769091, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:25:03", "woo": 12144, "event": "published_verified", "listing": 81769091}
+{"t": "2026-11-30T15:25:03", "woo": 10370, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 947, "city_id": 8, "country_id": 49, "attributes": [], "title": "Ultrazvučni rastjerivač za auto", "description": "(891 znakova)", "price": 25.0, "sku_number": "KP-10370"}}
+{"t": "2026-11-30T15:25:05", "woo": 10370, "event": "create_ok", "listing": 81769093}
+{"t": "2026-11-30T15:25:06", "woo": 10370, "event": "image_ok", "listing": 81769093, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ultrazvucni-rastjerivac-za-auto.jpg"}
+{"t": "2026-11-30T15:25:07", "woo": 10370, "event": "image_ok", "listing": 81769093, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ultrazvucni-rastjerivac-za-auto-1.jpg"}
+{"t": "2026-11-30T15:25:08", "woo": 10370, "event": "publish_response", "listing": 81769093, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:25:09", "woo": 10370, "event": "published_verified", "listing": 81769093}
+{"t": "2026-11-30T15:25:09", "woo": 10183, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 947, "city_id": 8, "country_id": 49, "attributes": [], "title": "Visokotlačni perač Tolsen FX1400", "description": "(967 znakova)", "price": 149.0, "sku_number": "KP-10183"}}
+{"t": "2026-11-30T15:25:10", "woo": 10183, "event": "create_ok", "listing": 81769095}
+{"t": "2026-11-30T15:25:12", "woo": 10183, "event": "image_ok", "listing": 81769095, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/visokotlacni-perac-Tolsen-1.jpg"}
+{"t": "2026-11-30T15:25:12", "woo": 10183, "event": "publish_response", "listing": 81769095, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:25:13", "woo": 10183, "event": "published_verified", "listing": 81769095}
+{"t": "2026-11-30T15:25:13", "woo": 2858, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1615, "city_id": 8, "country_id": 49, "attributes": [], "title": "Ručni aku kompresor AIR HAWK", "description": "(1442 znakova)", "price": 59.0, "sku_number": "KP-2858"}}
+{"t": "2026-11-30T15:25:15", "woo": 2858, "event": "create_ok", "listing": 81769099}
+{"t": "2026-11-30T15:25:16", "woo": 2858, "event": "image_ok", "listing": 81769099, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/rucni-kompresor.jpeg"}
+{"t": "2026-11-30T15:25:17", "woo": 2858, "event": "publish_response", "listing": 81769099, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:25:18", "woo": 2858, "event": "published_verified", "listing": 81769099}
+{"t": "2026-11-30T15:25:18", "woo": 2842, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1599, "city_id": 8, "country_id": 49, "attributes": [], "title": "Kablovi za startovanje", "description": "(22 znakova)", "price": 13.0, "sku_number": "KP-2842"}}
+{"t": "2026-11-30T15:25:19", "woo": 2842, "event": "create_ok", "listing": 81769100}
+{"t": "2026-11-30T15:25:20", "woo": 2842, "event": "image_ok", "listing": 81769100, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/kablovi-za-startovanje.jpg"}
+{"t": "2026-11-30T15:25:21", "woo": 2842, "event": "publish_response", "listing": 81769100, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:25:22", "woo": 2842, "event": "published_verified", "listing": 81769100}
+{"t": "2026-11-30T15:25:22", "woo": 2840, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 947, "city_id": 8, "country_id": 49, "attributes": [], "title": "Univerzalni ključevi Snap n Grip", "description": "(1199 znakova)", "price": 9.0, "sku_number": "KP-2840"}}
+{"t": "2026-11-30T15:25:23", "woo": 2840, "event": "create_ok", "listing": 81769104}
+{"t": "2026-11-30T15:25:25", "woo": 2840, "event": "image_ok", "listing": 81769104, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/Univerzalni-kljucevi-snap-grip-.jpg"}
+{"t": "2026-11-30T15:25:26", "woo": 2840, "event": "image_ok", "listing": 81769104, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/univerzalni-kljucevi-snapn-grip.jpg"}
+{"t": "2026-11-30T15:25:27", "woo": 2840, "event": "image_ok", "listing": 81769104, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/Univerzalni-kljucevi-snap-n-grip.jpg"}
+{"t": "2026-11-30T15:25:28", "woo": 2840, "event": "publish_response", "listing": 81769104, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:25:29", "woo": 2840, "event": "published_verified", "listing": 81769104}
+{"t": "2026-11-30T15:25:29", "woo": 1374, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 947, "city_id": 8, "country_id": 49, "attributes": [], "title": "Dizalica hidraulična krokodil", "description": "(636 znakova)", "price": 159.0, "sku_number": "KP-1374"}}
+{"t": "2026-11-30T15:25:30", "woo": 1374, "event": "create_ok", "listing": 81769106}
+{"t": "2026-11-30T15:25:31", "woo": 1374, "event": "image_ok", "listing": 81769106, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/dizalica-hidraulicna-krokodil.jpg"}
+{"t": "2026-11-30T15:25:32", "woo": 1374, "event": "publish_response", "listing": 81769106, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:25:33", "woo": 1374, "event": "published_verified", "listing": 81769106}
+{"t": "2026-11-30T15:25:33", "woo": 1372, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 947, "city_id": 8, "country_id": 49, "attributes": [], "title": "Podupirač RX- L dizalica", "description": "(406 znakova)", "price": 79.0, "sku_number": "KP-1372"}}
+{"t": "2026-11-30T15:25:34", "woo": 1372, "event": "create_ok", "listing": 81769109}
+{"t": "2026-11-30T15:25:36", "woo": 1372, "event": "image_ok", "listing": 81769109, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/podupirac-rx-l-dizalica.jpg"}
+{"t": "2026-11-30T15:25:36", "woo": 1372, "event": "publish_response", "listing": 81769109, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:25:37", "woo": 1372, "event": "published_verified", "listing": 81769109}
+{"t": "2026-11-30T15:25:37", "woo": 1370, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 947, "city_id": 8, "country_id": 49, "attributes": [], "title": "Lijevak s fleksibilnim nastavkom", "description": "(386 znakova)", "price": 3.0, "sku_number": "KP-1370"}}
+{"t": "2026-11-30T15:25:39", "woo": 1370, "event": "create_ok", "listing": 81769111}
+{"t": "2026-11-30T15:25:40", "woo": 1370, "event": "image_ok", "listing": 81769111, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/lijevak-s-fleksibilnim-nastavkom.jpg"}
+{"t": "2026-11-30T15:25:41", "woo": 1370, "event": "publish_response", "listing": 81769111, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:25:42", "woo": 1370, "event": "published_verified", "listing": 81769111}
+{"t": "2026-11-30T15:25:42", "woo": 1368, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 947, "city_id": 8, "country_id": 49, "attributes": [], "title": "Crijevo za mazalicu", "description": "(406 znakova)", "price": 2.5, "sku_number": "KP-1368"}}
+{"t": "2026-11-30T15:25:43", "woo": 1368, "event": "create_ok", "listing": 81769113}
+{"t": "2026-11-30T15:25:44", "woo": 1368, "event": "image_ok", "listing": 81769113, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/crijevo-za-mazalicu.jpg"}
+{"t": "2026-11-30T15:25:45", "woo": 1368, "event": "publish_response", "listing": 81769113, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:25:46", "woo": 1368, "event": "published_verified", "listing": 81769113}
+{"t": "2026-11-30T15:25:46", "woo": 1251, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1615, "city_id": 8, "country_id": 49, "attributes": [], "title": "Pumpa ručna sa manometrom", "description": "(25 znakova)", "price": 22.0, "sku_number": "KP-1251"}}
+{"t": "2026-11-30T15:25:47", "woo": 1251, "event": "create_ok", "listing": 81769114}
+{"t": "2026-11-30T15:25:49", "woo": 1251, "event": "image_ok", "listing": 81769114, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/pumpa-rucna-sa-manometrom.jpg"}
+{"t": "2026-11-30T15:25:50", "woo": 1251, "event": "publish_response", "listing": 81769114, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:25:51", "woo": 1251, "event": "published_verified", "listing": 81769114}
+{"t": "2026-11-30T15:25:51", "woo": 1249, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 947, "city_id": 8, "country_id": 49, "attributes": [], "title": "Pumpa nožna 2 cilindra", "description": "(22 znakova)", "price": 12.0, "sku_number": "KP-1249"}}
+{"t": "2026-11-30T15:25:52", "woo": 1249, "event": "create_ok", "listing": 81769117}
+{"t": "2026-11-30T15:25:53", "woo": 1249, "event": "image_ok", "listing": 81769117, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/pumpa-nozna-2-cilindra.jpg"}
+{"t": "2026-11-30T15:25:54", "woo": 1249, "event": "publish_response", "listing": 81769117, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:25:55", "woo": 1249, "event": "published_verified", "listing": 81769117}
+{"t": "2026-11-30T15:25:55", "woo": 1247, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1615, "city_id": 8, "country_id": 49, "attributes": [], "title": "Pumpa nožna 1 cilindar", "description": "(22 znakova)", "price": 8.0, "sku_number": "KP-1247"}}
+{"t": "2026-11-30T15:25:56", "woo": 1247, "event": "create_ok", "listing": 81769119}
+{"t": "2026-11-30T15:25:58", "woo": 1247, "event": "image_ok", "listing": 81769119, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/pumpa-nozna-1-cilindar.jpg"}
+{"t": "2026-11-30T15:25:58", "woo": 1247, "event": "publish_response", "listing": 81769119, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:25:59", "woo": 1247, "event": "published_verified", "listing": 81769119}
+{"t": "2026-11-30T15:25:59", "woo": 1229, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1599, "city_id": 8, "country_id": 49, "attributes": [], "title": "Kablovi za paljenje 220A", "description": "(249 znakova)", "price": 29.9, "sku_number": "KP-1229"}}
+{"t": "2026-11-30T15:26:01", "woo": 1229, "event": "create_ok", "listing": 81769120}
+{"t": "2026-11-30T15:26:02", "woo": 1229, "event": "image_ok", "listing": 81769120, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/kablovi-za-palenje-220-a.jpg"}
+{"t": "2026-11-30T15:26:03", "woo": 1229, "event": "publish_response", "listing": 81769120, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:26:04", "woo": 1229, "event": "published_verified", "listing": 81769120}
+{"t": "2026-11-30T15:26:04", "woo": 1227, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1615, "city_id": 8, "country_id": 49, "attributes": [], "title": "Pumpa ručna", "description": "(24 znakova)", "price": 12.0, "sku_number": "KP-1227"}}
+{"t": "2026-11-30T15:26:05", "woo": 1227, "event": "create_ok", "listing": 81769122}
+{"t": "2026-11-30T15:26:06", "woo": 1227, "event": "image_ok", "listing": 81769122, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/568.jpg"}
+{"t": "2026-11-30T15:26:07", "woo": 1227, "event": "publish_response", "listing": 81769122, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:26:08", "woo": 1227, "event": "published_verified", "listing": 81769122}
+{"t": "2026-11-30T15:26:08", "woo": 1223, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 947, "city_id": 8, "country_id": 49, "attributes": [], "title": "Kantica za ulje 500ml Tolsen", "description": "(325 znakova)", "price": 15.0, "sku_number": "KP-1223"}}
+{"t": "2026-11-30T15:26:09", "woo": 1223, "event": "create_ok", "listing": 81769123}
+{"t": "2026-11-30T15:26:11", "woo": 1223, "event": "image_ok", "listing": 81769123, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/500ML-OIL-CAN.jpg"}
+{"t": "2026-11-30T15:26:12", "woo": 1223, "event": "publish_response", "listing": 81769123, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:26:13", "woo": 1223, "event": "published_verified", "listing": 81769123}
+{"t": "2026-11-30T15:26:13", "woo": 1221, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 947, "city_id": 8, "country_id": 49, "attributes": [], "title": "Mazalica ručna", "description": "(262 znakova)", "price": 29.9, "sku_number": "KP-1221"}}
+{"t": "2026-11-30T15:26:14", "woo": 1221, "event": "create_ok", "listing": 81769125}
+{"t": "2026-11-30T15:26:15", "woo": 1221, "event": "image_ok", "listing": 81769125, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/574-1.jpg"}
+{"t": "2026-11-30T15:26:16", "woo": 1221, "event": "publish_response", "listing": 81769125, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:26:17", "woo": 1221, "event": "published_verified", "listing": 81769125}
+{"t": "2026-11-30T15:26:17", "woo": 1209, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 947, "city_id": 8, "country_id": 49, "attributes": [], "title": "Dizalica flašencug 2T", "description": "(206 znakova)", "price": 45.0, "sku_number": "KP-1209"}}
+{"t": "2026-11-30T15:26:18", "woo": 1209, "event": "create_ok", "listing": 81769127}
+{"t": "2026-11-30T15:26:20", "woo": 1209, "event": "image_ok", "listing": 81769127, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/dizalica-flasencug-2-t.jpg"}
+{"t": "2026-11-30T15:26:20", "woo": 1209, "event": "publish_response", "listing": 81769127, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:26:21", "woo": 1209, "event": "published_verified", "listing": 81769127}
+{"t": "2026-11-30T15:26:21", "woo": 686, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 947, "city_id": 8, "country_id": 49, "attributes": [], "title": "Ključ krstasti za točkove", "description": "(437 znakova)", "price": 15.0, "sku_number": "KP-686"}}
+{"t": "2026-11-30T15:26:23", "woo": 686, "event": "create_ok", "listing": 81769128}
+{"t": "2026-11-30T15:26:24", "woo": 686, "event": "image_ok", "listing": 81769128, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/kljuc-krstasti-za-tockove.jpg"}
+{"t": "2026-11-30T15:26:25", "woo": 686, "event": "publish_response", "listing": 81769128, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:26:26", "woo": 686, "event": "published_verified", "listing": 81769128}
+{"t": "2026-11-30T15:26:37", "woo": 49849, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2462, "city_id": 8, "country_id": 49, "title": "Kišobran za auto Silver", "description": "(366 znakova)", "price": 13.0, "sku_number": "KP-49849"}}
+{"t": "2026-11-30T15:26:38", "woo": 49849, "event": "create_ok", "listing": 81769131}
+{"t": "2026-11-30T15:26:40", "woo": 49849, "event": "image_ok", "listing": 81769131, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/Kisobran-za-auto-silver-titanium.jpg"}
+{"t": "2026-11-30T15:26:40", "woo": 49849, "event": "publish_response", "listing": 81769131, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:26:41", "woo": 49849, "event": "published_verified", "listing": 81769131}
+{"t": "2026-11-30T15:26:41", "woo": 41372, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2462, "city_id": 8, "country_id": 49, "title": "Kišobran za auto - zaštita od sunca", "description": "(672 znakova)", "price": 11.0, "sku_number": "KP-41372"}}
+{"t": "2026-11-30T15:26:42", "woo": 41372, "event": "create_ok", "listing": 81769134}
+{"t": "2026-11-30T15:26:44", "woo": 41372, "event": "image_ok", "listing": 81769134, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/kisobran-za-auto.webp"}
+{"t": "2026-11-30T15:26:45", "woo": 41372, "event": "image_ok", "listing": 81769134, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/kisobran-za-auto-1.webp"}
+{"t": "2026-11-30T15:26:46", "woo": 41372, "event": "publish_response", "listing": 81769134, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:26:47", "woo": 41372, "event": "published_verified", "listing": 81769134}
+{"t": "2026-11-30T15:26:47", "woo": 38496, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2462, "city_id": 8, "country_id": 49, "title": "Pokrivač za vjetrobransko staklo 2 sloja", "description": "(455 znakova)", "price": 9.9, "sku_number": "KP-38496"}}
+{"t": "2026-11-30T15:26:48", "woo": 38496, "event": "create_ok", "listing": 81769135}
+{"t": "2026-11-30T15:26:49", "woo": 38496, "event": "image_ok", "listing": 81769135, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/Sf92852b8139b415598df9c2921e96214Z.jpg_640x640.jpg"}
+{"t": "2026-11-30T15:26:50", "woo": 38496, "event": "publish_response", "listing": 81769135, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:26:51", "woo": 38496, "event": "published_verified", "listing": 81769135}
+{"t": "2026-11-30T15:26:51", "woo": 38486, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2462, "city_id": 8, "country_id": 49, "title": "Pokrivač za vjetrobransko staklo 3 sloja", "description": "(223 znakova)", "price": 13.0, "sku_number": "KP-38486"}}
+{"t": "2026-11-30T15:26:52", "woo": 38486, "event": "create_ok", "listing": 81769138}
+{"t": "2026-11-30T15:26:54", "woo": 38486, "event": "image_ok", "listing": 81769138, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/auto-prekirvac-stakla.jpg"}
+{"t": "2026-11-30T15:26:55", "woo": 38486, "event": "image_ok", "listing": 81769138, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/61XawWwHOyL._AC_.jpg"}
+{"t": "2026-11-30T15:26:56", "woo": 38486, "event": "image_ok", "listing": 81769138, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/61zbxKixbbL._AC_SL1001_.jpg"}
+{"t": "2026-11-30T15:26:58", "woo": 38486, "event": "image_ok", "listing": 81769138, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/81KXq189zYL._AC_SL1500_.jpg"}
+{"t": "2026-11-30T15:26:58", "woo": 38486, "event": "publish_response", "listing": 81769138, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:26:59", "woo": 38486, "event": "published_verified", "listing": 81769138}
+{"t": "2026-11-30T15:26:59", "woo": 25261, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2462, "city_id": 8, "country_id": 49, "title": "Pokrivač za vjetrobransko staklo Magic", "description": "(1351 znakova)", "price": 18.0, "sku_number": "KP-25261"}}
+{"t": "2026-11-30T15:27:00", "woo": 25261, "event": "create_ok", "listing": 81769140}
+{"t": "2026-11-30T15:27:02", "woo": 25261, "event": "image_ok", "listing": 81769140, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/avto-motosiluxp-basic1-siluxp-2-78ea3690cc7b71bf12c206b607489a0d.jpeg"}
+{"t": "2026-11-30T15:27:03", "woo": 25261, "event": "image_ok", "listing": 81769140, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/3-opis-01_zima_siluxp.jpg"}
+{"t": "2026-11-30T15:27:04", "woo": 25261, "event": "image_ok", "listing": 81769140, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/3-opis-051_zima_siluxp.jpg"}
+{"t": "2026-11-30T15:27:05", "woo": 25261, "event": "publish_response", "listing": 81769140, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:27:06", "woo": 25261, "event": "published_verified", "listing": 81769140}
+{"t": "2026-11-30T15:27:06", "woo": 25255, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2462, "city_id": 8, "country_id": 49, "title": "Pokrivač za vjetrobransko staklo Premium", "description": "(650 znakova)", "price": 19.0, "sku_number": "KP-25255"}}
+{"t": "2026-11-30T15:27:07", "woo": 25255, "event": "create_ok", "listing": 81769144}
+{"t": "2026-11-30T15:27:09", "woo": 25255, "event": "image_ok", "listing": 81769144, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/pametni-pokrivac-za-vjetrobransko-staklo-2-u-1-2-generacija-dodatno-2x-pricvrscivanje-148-x-118-cm-4d9e646711db734b33f5615f51143e58.png"}
+{"t": "2026-11-30T15:27:10", "woo": 25255, "event": "image_ok", "listing": 81769144, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/Prekrivac.png"}
+{"t": "2026-11-30T15:27:11", "woo": 25255, "event": "image_ok", "listing": 81769144, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/Prekrivac-za-vjetrobransko-staklo.png"}
+{"t": "2026-11-30T15:27:12", "woo": 25255, "event": "publish_response", "listing": 81769144, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:27:13", "woo": 25255, "event": "published_verified", "listing": 81769144}

@@ -16,7 +16,7 @@ def hist():
     return h
 st,me=call('GET','/me')
 if st!=200 or me.get('data',{}).get('id')!=EXPECT_USER or me['data'].get('username')!=CFG['expect_username'] or me['data'].get('type')!='shop': sys.exit('POGRESAN PROFIL ILI TOKEN: %s %s'%(st,str(me)[:200]))
-plan=json.load(open(D+'/plan.json')); H=hist(); n=0
+plan=json.load(open(D+'/plan.json')); H=hist(); n=0; CATATTR={}
 for job in plan:
     woo=job['woo']; ev=[h['event'] for h in H.get(woo,[])]
     if A.only and woo!=A.only: continue
@@ -26,7 +26,10 @@ for job in plan:
     if n>=A.max: break
     body={'available':True,'listing_type':'sell','state':'new','category_id':job['category_id'],'city_id':CFG['city_id'],'country_id':CFG['country_id'],
           'attributes':job['attributes'],'title':job['title'],'description':job['description'],'price':job['price'],'sku_number':'%s-%d'%(CFG['sku_prefix'],woo)}
-    # Obelix: some categories reject a missing attributes field (422), so it is always sent here.
+    # PIK: a category with attributes needs the field present (422 on Obelix), one without any rejects it (422 on 2462).
+    if not body['attributes']:
+        if job['category_id'] not in CATATTR: CATATTR[job['category_id']]=bool(call('GET','/categories/%d/attributes'%job['category_id'])[1].get('data'))
+        if not CATATTR[job['category_id']]: del body['attributes']
     if not A.live: print('PROBA',woo,job['title'],job['price'],job['category_id'],len(job['images'])); n+=1; continue
     listing=next((h['listing'] for h in H.get(woo,[]) if h['event']=='create_ok'),None)
     if not listing:
