@@ -1,0 +1,8 @@
+{"t": "2026-11-30T15:15:45", "woo": 54054, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 942, "city_id": 8, "country_id": 49, "attributes": [{"id": 2794, "value": "Pranje"}], "title": "Četka dupla za pranje auta", "description": "(704 znakova)", "price": 15.0, "sku_number": "KP-54054"}}
+{"t": "2026-11-30T15:15:47", "woo": 54054, "event": "create_ok", "listing": 81768821}
+{"t": "2026-11-30T15:15:48", "woo": 54054, "event": "image_ok", "listing": 81768821, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/Cetka-dupla-za-pranje-auta-a.jpeg"}
+{"t": "2026-11-30T15:15:50", "woo": 54054, "event": "image_ok", "listing": 81768821, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/Cetka-dupla-za-pranje-auta-f.jpeg"}
+{"t": "2026-11-30T15:15:51", "woo": 54054, "event": "image_ok", "listing": 81768821, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/Cetka-dupla-za-pranje-auta.jpeg"}
+{"t": "2026-11-30T15:15:52", "woo": 54054, "event": "image_ok", "listing": 81768821, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/Cetka-dupla-za-pranje-autas.jpeg"}
+{"t": "2026-11-30T15:15:52", "woo": 54054, "event": "publish_response", "listing": 81768821, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-11-30T15:15:53", "woo": 54054, "event": "published_verified", "listing": 81768821}

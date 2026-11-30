@@ -1,0 +1,9 @@
+{
+  "naziv": "Keno Promet -> PIK KPAutoMotoShop",
+  "izvor": "https://kenopromet.ba/wp-json/wc/store/v1/products",
+  "expect_user": 4368437,
+  "expect_username": "KPAutoMotoShop",
+  "sku_prefix": "KP",
+  "city_id": 8,
+  "country_id": 49
+}
