@@ -35,6 +35,9 @@ for job in plan:
             if st==400 and 'limit objave' in msg:
                 log(woo,'create_rejected',http=st,response={'limit':msg})
                 print('DNEVNI LIMIT',flush=True); sys.exit(3)
+            if st==400 and 'verifikovati broj' in msg:
+                log(woo,'create_rejected',http=st,response={'phone':msg})
+                print('TELEFON NIJE VERIFIKOVAN - stajem',flush=True); sys.exit(4)
             break
         if st in (200,201) and isinstance(j,dict) and (j.get('id') or (j.get('data') or {}).get('id')):
             listing=j.get('id') or j['data']['id']; log(woo,'create_ok',listing=listing)
