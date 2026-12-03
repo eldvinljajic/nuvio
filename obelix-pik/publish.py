@@ -1,7 +1,7 @@
 # Publishes plan.json to the PIK profile behind the proxy-injected token. Append-only ledger; never retries an unknown create.
 import json,sys,os,time,urllib.parse,argparse
 sys.path.insert(0,os.path.dirname(__file__)); from common import *
-ap=argparse.ArgumentParser(); ap.add_argument('data'); ap.add_argument('--live',action='store_true'); ap.add_argument('--max',type=int,default=10**6)
+ap=argparse.ArgumentParser(); ap.add_argument('data'); ap.add_argument('--live',action='store_true'); ap.add_argument('--max',type=int,default=10**6); ap.add_argument('--only',type=int)
 A=ap.parse_args(); D=A.data; LEDGER=D+'/ledger.jsonl'; EXPECT_USER=4368441
 def log(woo,event,**kw):
     rec=dict(t=time.strftime('%Y-%m-%dT%H:%M:%S',time.gmtime()),woo=woo,event=event,**kw)
@@ -15,15 +15,30 @@ def hist():
 st,me=call('GET','/me')
 if st!=200 or me.get('data',{}).get('id')!=EXPECT_USER: sys.exit('POGRESAN PROFIL ILI TOKEN: %s %s'%(st,str(me)[:200]))
 plan=json.load(open(D+'/plan.json')); H=hist(); n=0
+CA_F=D+'/cat_attrs.json'; CA=json.load(open(CA_F)) if os.path.exists(CA_F) else {}
+def cat_attrs(c):
+    if str(c) not in CA:
+        st,j=call('GET','/categories/%d/attributes'%c)
+        if st!=200: return None
+        CA[str(c)]=j.get('data',[]); json.dump(CA,open(CA_F,'w'),ensure_ascii=False)
+    return CA[str(c)]
 for job in plan:
     woo=job['woo']; ev=[h['event'] for h in H.get(woo,[])]
     if 'published_verified' in ev or 'hold' in ev: continue
     if 'create_sent' in ev and 'create_ok' not in ev and 'create_rejected' not in ev:
         print(woo,'NEPOZNAT ishod kreiranja - ne ponavljam'); continue
+    if A.only and woo!=A.only: continue
     if n>=A.max: break
     body={'available':True,'listing_type':'sell','state':'new','category_id':job['category_id'],'city_id':8,'country_id':49,
           'attributes':job['attributes'],'title':job['title'],'description':job['description'],'price':job['price'],'sku_number':'OB-%d'%woo}
-    if not body['attributes']: del body['attributes']
+    if not body['attributes']:
+        ca=cat_attrs(job['category_id'])
+        if ca is None: print(woo,'ne mogu procitati atribute kategorije'); continue
+        if not ca: del body['attributes']
+        else:
+            # kategorija trazi polje attributes; jedina cinjenicna vrijednost koju znamo je da je oglas prodaja
+            vo=next((a for a in ca if a['name']=='vrsta-oglasa' and 'Prodaja' in (a.get('options') or [])),None)
+            body['attributes']=[{'id':vo['id'],'value':'Prodaja'}] if vo else []
     if not A.live: print('PROBA',woo,job['title'],job['price'],job['category_id'],len(job['images'])); n+=1; continue
     listing=next((h['listing'] for h in H.get(woo,[]) if h['event']=='create_ok'),None)
     if not listing:

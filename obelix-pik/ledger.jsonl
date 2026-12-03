@@ -24229,3 +24229,784 @@
 {"t": "2026-12-02T10:53:36", "woo": 2288, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1919, "city_id": 8, "country_id": 49, "title": "Rukavica BluNit 10", "description": "(341 znakova)", "price": 4.0, "sku_number": "OB-2288"}}
 {"t": "2026-12-02T10:53:37", "woo": 2288, "event": "create_rejected", "http": 400, "response": {"limit": "Prekoračili ste limit objave oglasa od 350 po danu!"}}
 {"t": "2026-12-02T11:50:00", "woo": 23157, "event": "create_rejected", "http": 0, "response": {"note": "naknadna provjera: 502 na kategoriji koja uvijek vraca 422 (fale atributi); profil 1750 = dnevnik, oglas nije kreiran"}}
+{"t": "2026-12-03T10:31:20", "woo": 59608, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 803, "city_id": 8, "country_id": 49, "attributes": [], "title": "Aku ručna pila Simplex Premium 260W displej", "description": "(846 znakova)", "price": 99.0, "sku_number": "OB-59608"}}
+{"t": "2026-12-03T10:31:21", "woo": 59608, "event": "create_ok", "listing": 81827479}
+{"t": "2026-12-03T10:31:23", "woo": 59608, "event": "image_ok", "listing": 81827479, "url": "https://obelix.ba/wp-content/uploads/2026/11/67ecf679-159f-4c3e-8255-63d007b655b4.png"}
+{"t": "2026-12-03T10:31:23", "woo": 59608, "event": "publish_response", "listing": 81827479, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:31:24", "woo": 59608, "event": "published_verified", "listing": 81827479}
+{"t": "2026-12-03T10:31:25", "woo": 58814, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1097, "city_id": 8, "country_id": 49, "attributes": [{"id": 7077, "value": "Prodaja"}], "title": "Ručna sadilica za povrće 91 cm", "description": "(1007 znakova)", "price": 33.0, "sku_number": "OB-58814"}}
+{"t": "2026-12-03T10:31:26", "woo": 58814, "event": "create_ok", "listing": 81827482}
+{"t": "2026-12-03T10:31:28", "woo": 58814, "event": "image_ok", "listing": 81827482, "url": "https://obelix.ba/wp-content/uploads/2026/11/Sadilica-za-povrce.png"}
+{"t": "2026-12-03T10:31:28", "woo": 58814, "event": "publish_response", "listing": 81827482, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:31:29", "woo": 58814, "event": "published_verified", "listing": 81827482}
+{"t": "2026-12-03T10:31:37", "woo": 59605, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 803, "city_id": 8, "country_id": 49, "attributes": [], "title": "Aku freza Simplex 20V 200mm W-6", "description": "(986 znakova)", "price": 139.0, "sku_number": "OB-59605"}}
+{"t": "2026-12-03T10:31:38", "woo": 59605, "event": "create_ok", "listing": 81827489}
+{"t": "2026-12-03T10:31:40", "woo": 59605, "event": "image_ok", "listing": 81827489, "url": "https://obelix.ba/wp-content/uploads/2026/11/aku-freza-Simplex.png"}
+{"t": "2026-12-03T10:31:41", "woo": 59605, "event": "publish_response", "listing": 81827489, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:31:42", "woo": 59605, "event": "published_verified", "listing": 81827489}
+{"t": "2026-12-03T10:31:42", "woo": 59602, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 803, "city_id": 8, "country_id": 49, "attributes": [], "title": "Aku freza Simplex 350W 170mm W-3", "description": "(858 znakova)", "price": 79.0, "sku_number": "OB-59602"}}
+{"t": "2026-12-03T10:31:43", "woo": 59602, "event": "create_ok", "listing": 81827491}
+{"t": "2026-12-03T10:31:45", "woo": 59602, "event": "image_ok", "listing": 81827491, "url": "https://obelix.ba/wp-content/uploads/2026/11/3a9ce5ad-78e3-4a5d-b47c-4143f71eb785.png"}
+{"t": "2026-12-03T10:31:45", "woo": 59602, "event": "publish_response", "listing": 81827491, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:31:46", "woo": 59602, "event": "published_verified", "listing": 81827491}
+{"t": "2026-12-03T10:31:46", "woo": 59566, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 803, "city_id": 8, "country_id": 49, "attributes": [], "title": "Saksija slagajuća SET 6+1", "description": "(801 znakova)", "price": 33.0, "sku_number": "OB-59566"}}
+{"t": "2026-12-03T10:31:48", "woo": 59566, "event": "create_ok", "listing": 81827493}
+{"t": "2026-12-03T10:31:50", "woo": 59566, "event": "image_ok", "listing": 81827493, "url": "https://obelix.ba/wp-content/uploads/2026/11/1c931336-75ef-4640-9423-c6ddf177cc2a.png"}
+{"t": "2026-12-03T10:31:50", "woo": 59566, "event": "publish_response", "listing": 81827493, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:31:51", "woo": 59566, "event": "published_verified", "listing": 81827493}
+{"t": "2026-12-03T10:31:51", "woo": 59562, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 803, "city_id": 8, "country_id": 49, "attributes": [], "title": "PH mjerač tla digitalni 6u1", "description": "(701 znakova)", "price": 39.0, "sku_number": "OB-59562"}}
+{"t": "2026-12-03T10:31:52", "woo": 59562, "event": "create_ok", "listing": 81827495}
+{"t": "2026-12-03T10:31:54", "woo": 59562, "event": "image_ok", "listing": 81827495, "url": "https://obelix.ba/wp-content/uploads/2026/11/Ph-mjerac-tla-digitalni.png"}
+{"t": "2026-12-03T10:31:55", "woo": 59562, "event": "image_ok", "listing": 81827495, "url": "https://obelix.ba/wp-content/uploads/2026/11/Tester-digitalni-6u1.jpg"}
+{"t": "2026-12-03T10:31:56", "woo": 59562, "event": "publish_response", "listing": 81827495, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:31:57", "woo": 59562, "event": "published_verified", "listing": 81827495}
+{"t": "2026-12-03T10:31:57", "woo": 59221, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 850, "city_id": 8, "country_id": 49, "attributes": [], "title": "Barski set Nordic stol + stolice 100x40x100 cm", "description": "(1341 znakova)", "price": 179.0, "sku_number": "OB-59221"}}
+{"t": "2026-12-03T10:31:58", "woo": 59221, "event": "create_ok", "listing": 81827499}
+{"t": "2026-12-03T10:32:00", "woo": 59221, "event": "image_ok", "listing": 81827499, "url": "https://obelix.ba/wp-content/uploads/2026/11/Barski-set-nordic-stol-dvije-stolice-100x40x100-cm.jpg"}
+{"t": "2026-12-03T10:32:00", "woo": 59221, "event": "publish_response", "listing": 81827499, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:32:02", "woo": 59221, "event": "published_verified", "listing": 81827499}
+{"t": "2026-12-03T10:32:02", "woo": 58353, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 880, "city_id": 8, "country_id": 49, "attributes": [], "title": "Umjetno drvce Cherry A", "description": "(741 znakova)", "price": 75.0, "sku_number": "OB-58353"}}
+{"t": "2026-12-03T10:32:03", "woo": 58353, "event": "create_ok", "listing": 81827503}
+{"t": "2026-12-03T10:32:05", "woo": 58353, "event": "image_ok", "listing": 81827503, "url": "https://obelix.ba/wp-content/uploads/2026/11/27a3335c-b13e-486c-adc8-3f20f507df68.png"}
+{"t": "2026-12-03T10:32:05", "woo": 58353, "event": "publish_response", "listing": 81827503, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:32:06", "woo": 58353, "event": "published_verified", "listing": 81827503}
+{"t": "2026-12-03T10:32:06", "woo": 58349, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 880, "city_id": 8, "country_id": 49, "attributes": [], "title": "Umjetno dekorativno cvjetno drvo 175 cm", "description": "(864 znakova)", "price": 110.0, "sku_number": "OB-58349"}}
+{"t": "2026-12-03T10:32:07", "woo": 58349, "event": "create_ok", "listing": 81827505}
+{"t": "2026-12-03T10:32:09", "woo": 58349, "event": "image_ok", "listing": 81827505, "url": "https://obelix.ba/wp-content/uploads/2026/11/b79f7b71-f485-459a-ba42-368544a0415c.png"}
+{"t": "2026-12-03T10:32:10", "woo": 58349, "event": "publish_response", "listing": 81827505, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:32:11", "woo": 58349, "event": "published_verified", "listing": 81827505}
+{"t": "2026-12-03T10:32:11", "woo": 58335, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 880, "city_id": 8, "country_id": 49, "attributes": [], "title": "Dekorativna palma Fishtail", "description": "(776 znakova)", "price": 55.0, "sku_number": "OB-58335"}}
+{"t": "2026-12-03T10:32:12", "woo": 58335, "event": "create_ok", "listing": 81827507}
+{"t": "2026-12-03T10:32:14", "woo": 58335, "event": "image_ok", "listing": 81827507, "url": "https://obelix.ba/wp-content/uploads/2026/11/Dekorativna-palma-Fishtail.png"}
+{"t": "2026-12-03T10:32:14", "woo": 58335, "event": "publish_response", "listing": 81827507, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:32:16", "woo": 58335, "event": "published_verified", "listing": 81827507}
+{"t": "2026-12-03T10:32:16", "woo": 56727, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2359, "city_id": 8, "country_id": 49, "attributes": [], "title": "Električna vrcaljka horizontalni motor 6 ramova", "description": "(673 znakova)", "price": 1599.0, "sku_number": "OB-56727"}}
+{"t": "2026-12-03T10:32:17", "woo": 56727, "event": "create_ok", "listing": 81827510}
+{"t": "2026-12-03T10:32:18", "woo": 56727, "event": "image_ok", "listing": 81827510, "url": "https://obelix.ba/wp-content/uploads/2026/11/vrcaljka_vertikalna6_clean.jpg"}
+{"t": "2026-12-03T10:32:20", "woo": 56727, "event": "image_ok", "listing": 81827510, "url": "https://obelix.ba/wp-content/uploads/2026/11/vrcaljka_real_clean.jpg"}
+{"t": "2026-12-03T10:32:20", "woo": 56727, "event": "publish_response", "listing": 81827510, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:32:21", "woo": 56727, "event": "published_verified", "listing": 81827510}
+{"t": "2026-12-03T10:32:21", "woo": 56725, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2359, "city_id": 8, "country_id": 49, "attributes": [], "title": "Električna vrcaljka vertikalni motor 6 ramova", "description": "(720 znakova)", "price": 1399.0, "sku_number": "OB-56725"}}
+{"t": "2026-12-03T10:32:22", "woo": 56725, "event": "create_ok", "listing": 81827512}
+{"t": "2026-12-03T10:32:24", "woo": 56725, "event": "image_ok", "listing": 81827512, "url": "https://obelix.ba/wp-content/uploads/2026/11/vrcaljka_1.jpg"}
+{"t": "2026-12-03T10:32:25", "woo": 56725, "event": "image_ok", "listing": 81827512, "url": "https://obelix.ba/wp-content/uploads/2026/11/vrcaljka_2.jpg"}
+{"t": "2026-12-03T10:32:26", "woo": 56725, "event": "image_ok", "listing": 81827512, "url": "https://obelix.ba/wp-content/uploads/2026/11/vrcaljka_3.jpg"}
+{"t": "2026-12-03T10:32:27", "woo": 56725, "event": "publish_response", "listing": 81827512, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:32:28", "woo": 56725, "event": "published_verified", "listing": 81827512}
+{"t": "2026-12-03T10:32:28", "woo": 56716, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2359, "city_id": 8, "country_id": 49, "attributes": [], "title": "Električna vrcaljka vertikalni motor sa auto okretanjem 4 rama", "description": "(690 znakova)", "price": 1249.0, "sku_number": "OB-56716"}}
+{"t": "2026-12-03T10:32:29", "woo": 56716, "event": "create_ok", "listing": 81827514}
+{"t": "2026-12-03T10:32:31", "woo": 56716, "event": "image_ok", "listing": 81827514, "url": "https://obelix.ba/wp-content/uploads/2026/11/vrcaljka_1.jpg"}
+{"t": "2026-12-03T10:32:32", "woo": 56716, "event": "image_ok", "listing": 81827514, "url": "https://obelix.ba/wp-content/uploads/2026/11/vrcaljka_2.jpg"}
+{"t": "2026-12-03T10:32:33", "woo": 56716, "event": "image_ok", "listing": 81827514, "url": "https://obelix.ba/wp-content/uploads/2026/11/vrcaljka_3.jpg"}
+{"t": "2026-12-03T10:32:33", "woo": 56716, "event": "publish_response", "listing": 81827514, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:32:34", "woo": 56716, "event": "published_verified", "listing": 81827514}
+{"t": "2026-12-03T10:32:34", "woo": 56712, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2359, "city_id": 8, "country_id": 49, "attributes": [], "title": "Plastični brojevi za označavanje košnica", "description": "(452 znakova)", "price": 1.0, "sku_number": "OB-56712"}}
+{"t": "2026-12-03T10:32:36", "woo": 56712, "event": "create_ok", "listing": 81827516}
+{"t": "2026-12-03T10:32:37", "woo": 56712, "event": "image_ok", "listing": 81827516, "url": "https://obelix.ba/wp-content/uploads/2026/11/brojevi_kosnice_sivi.jpg"}
+{"t": "2026-12-03T10:32:38", "woo": 56712, "event": "publish_response", "listing": 81827516, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:32:39", "woo": 56712, "event": "published_verified", "listing": 81827516}
+{"t": "2026-12-03T10:32:39", "woo": 56709, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2359, "city_id": 8, "country_id": 49, "attributes": [], "title": "Kopča za spajanje pčelinjih nastavaka AA", "description": "(475 znakova)", "price": 1.8, "sku_number": "OB-56709"}}
+{"t": "2026-12-03T10:32:40", "woo": 56709, "event": "create_ok", "listing": 81827517}
+{"t": "2026-12-03T10:32:42", "woo": 56709, "event": "image_ok", "listing": 81827517, "url": "https://obelix.ba/wp-content/uploads/2026/11/kopca_nastavci.jpg"}
+{"t": "2026-12-03T10:32:42", "woo": 56709, "event": "publish_response", "listing": 81827517, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:32:43", "woo": 56709, "event": "published_verified", "listing": 81827517}
+{"t": "2026-12-03T10:32:43", "woo": 56703, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2359, "city_id": 8, "country_id": 49, "attributes": [], "title": "Nitne za ramove bakrene 1kg", "description": "(432 znakova)", "price": 19.0, "sku_number": "OB-56703"}}
+{"t": "2026-12-03T10:32:44", "woo": 56703, "event": "create_ok", "listing": 81827519}
+{"t": "2026-12-03T10:32:46", "woo": 56703, "event": "image_ok", "listing": 81827519, "url": "https://obelix.ba/wp-content/uploads/2026/11/nitne_ramovi.jpg"}
+{"t": "2026-12-03T10:32:47", "woo": 56703, "event": "publish_response", "listing": 81827519, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:32:48", "woo": 56703, "event": "published_verified", "listing": 81827519}
+{"t": "2026-12-03T10:32:48", "woo": 56699, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2359, "city_id": 8, "country_id": 49, "attributes": [], "title": "Metalna spona za ramove", "description": "(484 znakova)", "price": 8.9, "sku_number": "OB-56699"}}
+{"t": "2026-12-03T10:32:49", "woo": 56699, "event": "create_ok", "listing": 81827521}
+{"t": "2026-12-03T10:32:50", "woo": 56699, "event": "image_ok", "listing": 81827521, "url": "https://obelix.ba/wp-content/uploads/2026/11/spona_ramovi.jpg"}
+{"t": "2026-12-03T10:32:51", "woo": 56699, "event": "publish_response", "listing": 81827521, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:32:52", "woo": 56699, "event": "published_verified", "listing": 81827521}
+{"t": "2026-12-03T10:32:52", "woo": 56689, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2359, "city_id": 8, "country_id": 49, "attributes": [], "title": "Dimilica za pčele Classic", "description": "(455 znakova)", "price": 18.0, "sku_number": "OB-56689"}}
+{"t": "2026-12-03T10:32:53", "woo": 56689, "event": "create_ok", "listing": 81827522}
+{"t": "2026-12-03T10:32:55", "woo": 56689, "event": "image_ok", "listing": 81827522, "url": "https://obelix.ba/wp-content/uploads/2026/11/DIMILICA-ZA-PCELE-2.jpg"}
+{"t": "2026-12-03T10:32:55", "woo": 56689, "event": "publish_response", "listing": 81827522, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:32:56", "woo": 56689, "event": "published_verified", "listing": 81827522}
+{"t": "2026-12-03T10:32:56", "woo": 56686, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2359, "city_id": 8, "country_id": 49, "attributes": [], "title": "Pčelarski strugač nož američki inox obojeni 26 cm", "description": "(478 znakova)", "price": 4.0, "sku_number": "OB-56686"}}
+{"t": "2026-12-03T10:32:58", "woo": 56686, "event": "create_ok", "listing": 81827523}
+{"t": "2026-12-03T10:32:59", "woo": 56686, "event": "image_ok", "listing": 81827523, "url": "https://obelix.ba/wp-content/uploads/2026/11/strugac_noz.jpg"}
+{"t": "2026-12-03T10:33:00", "woo": 56686, "event": "publish_response", "listing": 81827523, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:33:01", "woo": 56686, "event": "published_verified", "listing": 81827523}
+{"t": "2026-12-03T10:33:01", "woo": 56683, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2359, "city_id": 8, "country_id": 49, "attributes": [], "title": "Konusni mrežasti filter za med cjedilo za filtriranje meda", "description": "(438 znakova)", "price": 8.0, "sku_number": "OB-56683"}}
+{"t": "2026-12-03T10:33:02", "woo": 56683, "event": "create_ok", "listing": 81827525}
+{"t": "2026-12-03T10:33:04", "woo": 56683, "event": "image_ok", "listing": 81827525, "url": "https://obelix.ba/wp-content/uploads/2026/11/konusni_filter_med_fix.jpg"}
+{"t": "2026-12-03T10:33:04", "woo": 56683, "event": "publish_response", "listing": 81827525, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:33:05", "woo": 56683, "event": "published_verified", "listing": 81827525}
+{"t": "2026-12-03T10:33:05", "woo": 56679, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2359, "city_id": 8, "country_id": 49, "attributes": [], "title": "Mrežasti filter za med JF", "description": "(437 znakova)", "price": 2.5, "sku_number": "OB-56679"}}
+{"t": "2026-12-03T10:33:07", "woo": 56679, "event": "create_ok", "listing": 81827528}
+{"t": "2026-12-03T10:33:08", "woo": 56679, "event": "image_ok", "listing": 81827528, "url": "https://obelix.ba/wp-content/uploads/2026/11/filter_med_FINAL.jpg"}
+{"t": "2026-12-03T10:33:09", "woo": 56679, "event": "publish_response", "listing": 81827528, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:33:10", "woo": 56679, "event": "published_verified", "listing": 81827528}
+{"t": "2026-12-03T10:33:10", "woo": 56671, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2359, "city_id": 8, "country_id": 49, "attributes": [], "title": "Jednoredna pčelarska četka NMFarm", "description": "(425 znakova)", "price": 3.5, "sku_number": "OB-56671"}}
+{"t": "2026-12-03T10:33:11", "woo": 56671, "event": "create_ok", "listing": 81827530}
+{"t": "2026-12-03T10:33:13", "woo": 56671, "event": "image_ok", "listing": 81827530, "url": "https://obelix.ba/wp-content/uploads/2026/11/pcelarska_cetka.jpg"}
+{"t": "2026-12-03T10:33:13", "woo": 56671, "event": "publish_response", "listing": 81827530, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:33:14", "woo": 56671, "event": "published_verified", "listing": 81827530}
+{"t": "2026-12-03T10:33:14", "woo": 56641, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2359, "city_id": 8, "country_id": 49, "attributes": [], "title": "Gorivo tablete za dimilicu 54/1", "description": "(512 znakova)", "price": 4.0, "sku_number": "OB-56641"}}
+{"t": "2026-12-03T10:33:16", "woo": 56641, "event": "create_ok", "listing": 81827531}
+{"t": "2026-12-03T10:33:17", "woo": 56641, "event": "image_ok", "listing": 81827531, "url": "https://obelix.ba/wp-content/uploads/2026/11/gorivo_dimilica_54.jpg"}
+{"t": "2026-12-03T10:33:18", "woo": 56641, "event": "publish_response", "listing": 81827531, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:33:19", "woo": 56641, "event": "published_verified", "listing": 81827531}
+{"t": "2026-12-03T10:33:19", "woo": 56633, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2359, "city_id": 8, "country_id": 49, "attributes": [], "title": "Stalak za žičanje ramova", "description": "(596 znakova)", "price": 43.0, "sku_number": "OB-56633"}}
+{"t": "2026-12-03T10:33:20", "woo": 56633, "event": "create_ok", "listing": 81827533}
+{"t": "2026-12-03T10:33:21", "woo": 56633, "event": "image_ok", "listing": 81827533, "url": "https://obelix.ba/wp-content/uploads/2026/11/stalak_zicanje_3.jpg"}
+{"t": "2026-12-03T10:33:23", "woo": 56633, "event": "image_ok", "listing": 81827533, "url": "https://obelix.ba/wp-content/uploads/2026/11/stalak_zicanje_1.jpg"}
+{"t": "2026-12-03T10:33:24", "woo": 56633, "event": "image_ok", "listing": 81827533, "url": "https://obelix.ba/wp-content/uploads/2026/11/stalak_zicanje_2.jpg"}
+{"t": "2026-12-03T10:33:24", "woo": 56633, "event": "publish_response", "listing": 81827533, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:33:25", "woo": 56633, "event": "published_verified", "listing": 81827533}
+{"t": "2026-12-03T10:33:25", "woo": 56605, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2359, "city_id": 8, "country_id": 49, "attributes": [], "title": "Jenter komplet za uzgoj matica", "description": "(792 znakova)", "price": 55.0, "sku_number": "OB-56605"}}
+{"t": "2026-12-03T10:33:27", "woo": 56605, "event": "create_ok", "listing": 81827536}
+{"t": "2026-12-03T10:33:28", "woo": 56605, "event": "image_ok", "listing": 81827536, "url": "https://obelix.ba/wp-content/uploads/2026/11/jenter-komplet.jpg"}
+{"t": "2026-12-03T10:33:29", "woo": 56605, "event": "publish_response", "listing": 81827536, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:33:30", "woo": 56605, "event": "published_verified", "listing": 81827536}
+{"t": "2026-12-03T10:33:30", "woo": 56601, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2359, "city_id": 8, "country_id": 49, "attributes": [], "title": "Držač za ramove za košnice", "description": "(732 znakova)", "price": 15.0, "sku_number": "OB-56601"}}
+{"t": "2026-12-03T10:33:31", "woo": 56601, "event": "create_ok", "listing": 81827538}
+{"t": "2026-12-03T10:33:33", "woo": 56601, "event": "image_ok", "listing": 81827538, "url": "https://obelix.ba/wp-content/uploads/2026/11/drzac-za-ramove.jpg"}
+{"t": "2026-12-03T10:33:34", "woo": 56601, "event": "image_ok", "listing": 81827538, "url": "https://obelix.ba/wp-content/uploads/2026/11/drzac-ramova-bijela.jpg"}
+{"t": "2026-12-03T10:33:34", "woo": 56601, "event": "publish_response", "listing": 81827538, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:33:35", "woo": 56601, "event": "published_verified", "listing": 81827538}
+{"t": "2026-12-03T10:33:35", "woo": 56596, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2359, "city_id": 8, "country_id": 49, "attributes": [], "title": "Plastični sakupljač peluda za košnice", "description": "(736 znakova)", "price": 17.0, "sku_number": "OB-56596"}}
+{"t": "2026-12-03T10:33:36", "woo": 56596, "event": "create_ok", "listing": 81827540}
+{"t": "2026-12-03T10:33:38", "woo": 56596, "event": "image_ok", "listing": 81827540, "url": "https://obelix.ba/wp-content/uploads/2026/11/sakupljac-peludi-kosnica.jpg"}
+{"t": "2026-12-03T10:33:39", "woo": 56596, "event": "image_ok", "listing": 81827540, "url": "https://obelix.ba/wp-content/uploads/2026/11/sakupljac-peludi-kosnica-full.jpg"}
+{"t": "2026-12-03T10:33:40", "woo": 56596, "event": "publish_response", "listing": 81827540, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:33:41", "woo": 56596, "event": "published_verified", "listing": 81827540}
+{"t": "2026-12-03T10:33:41", "woo": 56393, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 868, "city_id": 8, "country_id": 49, "attributes": [{"id": 7219, "value": "Prodaja"}], "title": "Stakleni dozator Cold 4L", "description": "(606 znakova)", "price": 24.0, "sku_number": "OB-56393"}}
+{"t": "2026-12-03T10:33:42", "woo": 56393, "event": "create_ok", "listing": 81827543}
+{"t": "2026-12-03T10:33:44", "woo": 56393, "event": "image_ok", "listing": 81827543, "url": "https://obelix.ba/wp-content/uploads/2026/11/ddd8.jpg"}
+{"t": "2026-12-03T10:33:44", "woo": 56393, "event": "publish_response", "listing": 81827543, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:33:45", "woo": 56393, "event": "published_verified", "listing": 81827543}
+{"t": "2026-12-03T10:33:45", "woo": 56389, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 868, "city_id": 8, "country_id": 49, "attributes": [{"id": 7219, "value": "Prodaja"}], "title": "Stakleno burence sa slavinom 5L", "description": "(101 znakova)", "price": 33.0, "sku_number": "OB-56389"}}
+{"t": "2026-12-03T10:33:46", "woo": 56389, "event": "create_ok", "listing": 81827544}
+{"t": "2026-12-03T10:33:48", "woo": 56389, "event": "image_ok", "listing": 81827544, "url": "https://obelix.ba/wp-content/uploads/2026/11/Stakleno-burence-5L.jpg"}
+{"t": "2026-12-03T10:33:49", "woo": 56389, "event": "publish_response", "listing": 81827544, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:33:50", "woo": 56389, "event": "published_verified", "listing": 81827544}
+{"t": "2026-12-03T10:33:50", "woo": 56296, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1097, "city_id": 8, "country_id": 49, "attributes": [{"id": 7077, "value": "Prodaja"}], "title": "Mreža električnog čuvara za ovce 90 cm Simplex", "description": "(1161 znakova)", "price": 145.0, "sku_number": "OB-56296"}}
+{"t": "2026-12-03T10:33:51", "woo": 56296, "event": "create_ok", "listing": 81827546}
+{"t": "2026-12-03T10:33:53", "woo": 56296, "event": "image_ok", "listing": 81827546, "url": "https://obelix.ba/wp-content/uploads/2026/11/216003.jpg"}
+{"t": "2026-12-03T10:33:54", "woo": 56296, "event": "image_ok", "listing": 81827546, "url": "https://obelix.ba/wp-content/uploads/2026/11/219163.jpg"}
+{"t": "2026-12-03T10:33:55", "woo": 56296, "event": "image_ok", "listing": 81827546, "url": "https://obelix.ba/wp-content/uploads/2026/11/211260.jpg"}
+{"t": "2026-12-03T10:33:55", "woo": 56296, "event": "publish_response", "listing": 81827546, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:33:56", "woo": 56296, "event": "published_verified", "listing": 81827546}
+{"t": "2026-12-03T10:33:56", "woo": 56293, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 656, "city_id": 8, "country_id": 49, "attributes": [{"id": 7158, "value": "Prodaja"}], "title": "Električni pastir AKO Ni14500 19.5J", "description": "(1002 znakova)", "price": 1349.0, "sku_number": "OB-56293"}}
+{"t": "2026-12-03T10:33:57", "woo": 56293, "event": "create_ok", "listing": 81827548}
+{"t": "2026-12-03T10:33:59", "woo": 56293, "event": "image_ok", "listing": 81827548, "url": "https://obelix.ba/wp-content/uploads/2026/11/Elektricni-pastir-AKO.png"}
+{"t": "2026-12-03T10:34:00", "woo": 56293, "event": "image_ok", "listing": 81827548, "url": "https://obelix.ba/wp-content/uploads/2026/11/257139.jpg"}
+{"t": "2026-12-03T10:34:01", "woo": 56293, "event": "publish_response", "listing": 81827548, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:34:03", "woo": 56293, "event": "published_verified", "listing": 81827548}
+{"t": "2026-12-03T10:34:03", "woo": 56173, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 764, "city_id": 8, "country_id": 49, "attributes": [], "title": "Podna lampa Elegant Linea", "description": "(568 znakova)", "price": 110.0, "sku_number": "OB-56173"}}
+{"t": "2026-12-03T10:34:03", "woo": 56173, "event": "create_ok", "listing": 81827551}
+{"t": "2026-12-03T10:34:05", "woo": 56173, "event": "image_ok", "listing": 81827551, "url": "https://obelix.ba/wp-content/uploads/2026/11/Podna-lampa-Elegant.webp"}
+{"t": "2026-12-03T10:34:05", "woo": 56173, "event": "publish_response", "listing": 81827551, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:34:06", "woo": 56173, "event": "published_verified", "listing": 81827551}
+{"t": "2026-12-03T10:34:06", "woo": 56164, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 764, "city_id": 8, "country_id": 49, "attributes": [], "title": "Zidna lampa Milan Prestige", "description": "(637 znakova)", "price": 33.0, "sku_number": "OB-56164"}}
+{"t": "2026-12-03T10:34:08", "woo": 56164, "event": "create_ok", "listing": 81827555}
+{"t": "2026-12-03T10:34:10", "woo": 56164, "event": "image_ok", "listing": 81827555, "url": "https://obelix.ba/wp-content/uploads/2026/11/Zidna-lampa-Milan-Prestige.jpg"}
+{"t": "2026-12-03T10:34:10", "woo": 56164, "event": "publish_response", "listing": 81827555, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:34:11", "woo": 56164, "event": "published_verified", "listing": 81827555}
+{"t": "2026-12-03T10:34:11", "woo": 56161, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 764, "city_id": 8, "country_id": 49, "attributes": [], "title": "Zidna lampa Monaco Line", "description": "(711 znakova)", "price": 59.0, "sku_number": "OB-56161"}}
+{"t": "2026-12-03T10:34:12", "woo": 56161, "event": "create_ok", "listing": 81827556}
+{"t": "2026-12-03T10:34:14", "woo": 56161, "event": "image_ok", "listing": 81827556, "url": "https://obelix.ba/wp-content/uploads/2026/11/Zidna-lampa-Monaco-Line.jpg"}
+{"t": "2026-12-03T10:34:15", "woo": 56161, "event": "publish_response", "listing": 81827556, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:34:16", "woo": 56161, "event": "published_verified", "listing": 81827556}
+{"t": "2026-12-03T10:34:16", "woo": 56158, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 764, "city_id": 8, "country_id": 49, "attributes": [], "title": "Zidna lampa Kyoto", "description": "(692 znakova)", "price": 29.0, "sku_number": "OB-56158"}}
+{"t": "2026-12-03T10:34:17", "woo": 56158, "event": "create_ok", "listing": 81827559}
+{"t": "2026-12-03T10:34:18", "woo": 56158, "event": "image_ok", "listing": 81827559, "url": "https://obelix.ba/wp-content/uploads/2026/11/Zidna-lampa-Kyoto.jpg"}
+{"t": "2026-12-03T10:34:19", "woo": 56158, "event": "publish_response", "listing": 81827559, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:34:20", "woo": 56158, "event": "published_verified", "listing": 81827559}
+{"t": "2026-12-03T10:34:20", "woo": 56155, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 764, "city_id": 8, "country_id": 49, "attributes": [], "title": "Zidna lampa Dubai X-Line", "description": "(669 znakova)", "price": 55.0, "sku_number": "OB-56155"}}
+{"t": "2026-12-03T10:34:21", "woo": 56155, "event": "create_ok", "listing": 81827561}
+{"t": "2026-12-03T10:34:23", "woo": 56155, "event": "image_ok", "listing": 81827561, "url": "https://obelix.ba/wp-content/uploads/2026/11/zidna-lampa-dubai-x-line.webp"}
+{"t": "2026-12-03T10:34:23", "woo": 56155, "event": "publish_response", "listing": 81827561, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:34:24", "woo": 56155, "event": "published_verified", "listing": 81827561}
+{"t": "2026-12-03T10:34:24", "woo": 56152, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 764, "city_id": 8, "country_id": 49, "attributes": [], "title": "Zidna lampa Wings", "description": "(674 znakova)", "price": 59.0, "sku_number": "OB-56152"}}
+{"t": "2026-12-03T10:34:26", "woo": 56152, "event": "create_ok", "listing": 81827562}
+{"t": "2026-12-03T10:34:28", "woo": 56152, "event": "image_ok", "listing": 81827562, "url": "https://obelix.ba/wp-content/uploads/2026/11/Zidna-lampa-Wings.jpg"}
+{"t": "2026-12-03T10:34:28", "woo": 56152, "event": "publish_response", "listing": 81827562, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:34:29", "woo": 56152, "event": "published_verified", "listing": 81827562}
+{"t": "2026-12-03T10:34:29", "woo": 56128, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 765, "city_id": 8, "country_id": 49, "attributes": [], "title": "Led plafonjera Flora Lux", "description": "(893 znakova)", "price": 179.0, "sku_number": "OB-56128"}}
+{"t": "2026-12-03T10:34:30", "woo": 56128, "event": "create_rejected", "http": 422, "response": {"error": {"type": "validation_failed", "status": 422, "message": "Podaci koje ste poslali nisu potpuni ili su u neispravnom formatu.", "errors": {"7515": "Vrsta - Obavezno polje nedostaje"}}}}
+{"t": "2026-12-03T10:34:30", "woo": 55987, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 769, "city_id": 8, "country_id": 49, "attributes": [], "title": "RGB kontroler za LED traku", "description": "(885 znakova)", "price": 24.0, "sku_number": "OB-55987"}}
+{"t": "2026-12-03T10:34:31", "woo": 55987, "event": "create_ok", "listing": 81827563}
+{"t": "2026-12-03T10:34:33", "woo": 55987, "event": "image_ok", "listing": 81827563, "url": "https://obelix.ba/wp-content/uploads/2026/11/Sae2b881b23f54296bdcbb7c4a7d518c16.webp"}
+{"t": "2026-12-03T10:34:34", "woo": 55987, "event": "publish_response", "listing": 81827563, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:34:35", "woo": 55987, "event": "published_verified", "listing": 81827563}
+{"t": "2026-12-03T10:34:35", "woo": 55881, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 764, "city_id": 8, "country_id": 49, "attributes": [], "title": "Zidna lampa Twin Glow", "description": "(80 znakova)", "price": 45.0, "sku_number": "OB-55881"}}
+{"t": "2026-12-03T10:34:36", "woo": 55881, "event": "create_ok", "listing": 81827565}
+{"t": "2026-12-03T10:34:37", "woo": 55881, "event": "image_ok", "listing": 81827565, "url": "https://obelix.ba/wp-content/uploads/2026/11/1723428060143_6.webp"}
+{"t": "2026-12-03T10:34:38", "woo": 55881, "event": "publish_response", "listing": 81827565, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:34:39", "woo": 55881, "event": "published_verified", "listing": 81827565}
+{"t": "2026-12-03T10:34:39", "woo": 55878, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 764, "city_id": 8, "country_id": 49, "attributes": [], "title": "Zidna lampa Double Wave", "description": "(80 znakova)", "price": 45.0, "sku_number": "OB-55878"}}
+{"t": "2026-12-03T10:34:40", "woo": 55878, "event": "create_ok", "listing": 81827568}
+{"t": "2026-12-03T10:34:42", "woo": 55878, "event": "image_ok", "listing": 81827568, "url": "https://obelix.ba/wp-content/uploads/2026/11/eb91d315-4c7e-43e5-a75a-19c48b36e44e.png"}
+{"t": "2026-12-03T10:34:42", "woo": 55878, "event": "publish_response", "listing": 81827568, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:34:43", "woo": 55878, "event": "published_verified", "listing": 81827568}
+{"t": "2026-12-03T10:34:43", "woo": 55875, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 764, "city_id": 8, "country_id": 49, "attributes": [], "title": "Zidna lampa X", "description": "(697 znakova)", "price": 45.0, "sku_number": "OB-55875"}}
+{"t": "2026-12-03T10:34:45", "woo": 55875, "event": "create_ok", "listing": 81827570}
+{"t": "2026-12-03T10:34:46", "woo": 55875, "event": "image_ok", "listing": 81827570, "url": "https://obelix.ba/wp-content/uploads/2026/11/Zidna-lampa-X-1.jpg"}
+{"t": "2026-12-03T10:34:47", "woo": 55875, "event": "publish_response", "listing": 81827570, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:34:48", "woo": 55875, "event": "published_verified", "listing": 81827570}
+{"t": "2026-12-03T10:34:48", "woo": 55872, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 764, "city_id": 8, "country_id": 49, "attributes": [], "title": "Zidna lampa StarFish", "description": "(698 znakova)", "price": 37.0, "sku_number": "OB-55872"}}
+{"t": "2026-12-03T10:34:49", "woo": 55872, "event": "create_ok", "listing": 81827572}
+{"t": "2026-12-03T10:34:51", "woo": 55872, "event": "image_ok", "listing": 81827572, "url": "https://obelix.ba/wp-content/uploads/2026/11/Zidna-lampa-StarFish.jpg"}
+{"t": "2026-12-03T10:34:51", "woo": 55872, "event": "publish_response", "listing": 81827572, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:34:52", "woo": 55872, "event": "published_verified", "listing": 81827572}
+{"t": "2026-12-03T10:34:52", "woo": 55859, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 808, "city_id": 8, "country_id": 49, "attributes": [], "title": "Transformator za bazenske lampe 50W / AC12V", "description": "(732 znakova)", "price": 65.0, "sku_number": "OB-55859"}}
+{"t": "2026-12-03T10:34:53", "woo": 55859, "event": "create_ok", "listing": 81827573}
+{"t": "2026-12-03T10:34:56", "woo": 55859, "event": "image_ok", "listing": 81827573, "url": "https://obelix.ba/wp-content/uploads/2026/11/61Kl-bRgz8L.jpg"}
+{"t": "2026-12-03T10:34:56", "woo": 55859, "event": "publish_response", "listing": 81827573, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:34:57", "woo": 55859, "event": "published_verified", "listing": 81827573}
+{"t": "2026-12-03T10:34:57", "woo": 55856, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1717, "city_id": 8, "country_id": 49, "attributes": [{"id": 7199, "value": "Prodaja"}], "title": "Podni odvodi za bazen GS2580V", "description": "(742 znakova)", "price": 49.0, "sku_number": "OB-55856"}}
+{"t": "2026-12-03T10:34:58", "woo": 55856, "event": "create_ok", "listing": 81827575}
+{"t": "2026-12-03T10:35:00", "woo": 55856, "event": "image_ok", "listing": 81827575, "url": "https://obelix.ba/wp-content/uploads/2026/11/940x940_633d7278d7ad5.jpg"}
+{"t": "2026-12-03T10:35:00", "woo": 55856, "event": "publish_response", "listing": 81827575, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:35:02", "woo": 55856, "event": "published_verified", "listing": 81827575}
+{"t": "2026-12-03T10:35:02", "woo": 55834, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 808, "city_id": 8, "country_id": 49, "attributes": [], "title": "Dozirna pumpa za automatsko doziranje hemije", "description": "(840 znakova)", "price": 199.0, "sku_number": "OB-55834"}}
+{"t": "2026-12-03T10:35:03", "woo": 55834, "event": "create_ok", "listing": 81827576}
+{"t": "2026-12-03T10:35:04", "woo": 55834, "event": "image_ok", "listing": 81827576, "url": "https://obelix.ba/wp-content/uploads/2026/11/a37756dab0.jpg.500x500.jpg"}
+{"t": "2026-12-03T10:35:05", "woo": 55834, "event": "image_ok", "listing": 81827576, "url": "https://obelix.ba/wp-content/uploads/2026/11/watersens-schematic.jpg"}
+{"t": "2026-12-03T10:35:06", "woo": 55834, "event": "publish_response", "listing": 81827576, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:35:07", "woo": 55834, "event": "published_verified", "listing": 81827576}
+{"t": "2026-12-03T10:35:07", "woo": 55813, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 808, "city_id": 8, "country_id": 49, "attributes": [], "title": "Električna pumpa za cirkulaciju i filtraciju vode u bazenu HQS750", "description": "(658 znakova)", "price": 469.0, "sku_number": "OB-55813"}}
+{"t": "2026-12-03T10:35:08", "woo": 55813, "event": "create_ok", "listing": 81827582}
+{"t": "2026-12-03T10:35:10", "woo": 55813, "event": "image_ok", "listing": 81827582, "url": "https://obelix.ba/wp-content/uploads/2026/11/Pumpa.jpg"}
+{"t": "2026-12-03T10:35:10", "woo": 55813, "event": "publish_response", "listing": 81827582, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:35:11", "woo": 55813, "event": "published_verified", "listing": 81827582}
+{"t": "2026-12-03T10:35:11", "woo": 55808, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 808, "city_id": 8, "country_id": 49, "attributes": [], "title": "Pješčani filter sa bočnim ventilom za bazen S700", "description": "(690 znakova)", "price": 569.0, "sku_number": "OB-55808"}}
+{"t": "2026-12-03T10:35:13", "woo": 55808, "event": "create_ok", "listing": 81827583}
+{"t": "2026-12-03T10:35:14", "woo": 55808, "event": "image_ok", "listing": 81827583, "url": "https://obelix.ba/wp-content/uploads/2026/11/1.jpeg"}
+{"t": "2026-12-03T10:35:15", "woo": 55808, "event": "publish_response", "listing": 81827583, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:35:16", "woo": 55808, "event": "published_verified", "listing": 81827583}
+{"t": "2026-12-03T10:35:16", "woo": 55804, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 808, "city_id": 8, "country_id": 49, "attributes": [], "title": "Pješčani filter sa bočnim ventilom za bazen S650", "description": "(863 znakova)", "price": 529.0, "sku_number": "OB-55804"}}
+{"t": "2026-12-03T10:35:17", "woo": 55804, "event": "create_ok", "listing": 81827584}
+{"t": "2026-12-03T10:35:18", "woo": 55804, "event": "image_ok", "listing": 81827584, "url": "https://obelix.ba/wp-content/uploads/2026/11/1.jpeg"}
+{"t": "2026-12-03T10:35:19", "woo": 55804, "event": "publish_response", "listing": 81827584, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:35:20", "woo": 55804, "event": "published_verified", "listing": 81827584}
+{"t": "2026-12-03T10:35:20", "woo": 55802, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 808, "city_id": 8, "country_id": 49, "attributes": [], "title": "Pješčani filter sa bočnim ventilom za bazen S600", "description": "(271 znakova)", "price": 449.0, "sku_number": "OB-55802"}}
+{"t": "2026-12-03T10:35:21", "woo": 55802, "event": "create_ok", "listing": 81827585}
+{"t": "2026-12-03T10:35:23", "woo": 55802, "event": "image_ok", "listing": 81827585, "url": "https://obelix.ba/wp-content/uploads/2026/11/1.jpeg"}
+{"t": "2026-12-03T10:35:24", "woo": 55802, "event": "publish_response", "listing": 81827585, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:35:25", "woo": 55802, "event": "published_verified", "listing": 81827585}
+{"t": "2026-12-03T10:35:25", "woo": 55794, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 808, "city_id": 8, "country_id": 49, "attributes": [], "title": "Pješčani filter sa gornjim ventilom za bazen T700", "description": "(758 znakova)", "price": 450.0, "sku_number": "OB-55794"}}
+{"t": "2026-12-03T10:35:26", "woo": 55794, "event": "create_ok", "listing": 81827586}
+{"t": "2026-12-03T10:35:27", "woo": 55794, "event": "image_ok", "listing": 81827586, "url": "https://obelix.ba/wp-content/uploads/2026/11/Filter-T700.jpg"}
+{"t": "2026-12-03T10:35:28", "woo": 55794, "event": "image_ok", "listing": 81827586, "url": "https://obelix.ba/wp-content/uploads/2026/11/1-9-mp4.webp"}
+{"t": "2026-12-03T10:35:29", "woo": 55794, "event": "image_ok", "listing": 81827586, "url": "https://obelix.ba/wp-content/uploads/2026/11/Filter-T700a.jpg"}
+{"t": "2026-12-03T10:35:30", "woo": 55794, "event": "publish_response", "listing": 81827586, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:35:31", "woo": 55794, "event": "published_verified", "listing": 81827586}
+{"t": "2026-12-03T10:35:31", "woo": 55616, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 656, "city_id": 8, "country_id": 49, "attributes": [{"id": 7158, "value": "Prodaja"}], "title": "Mašina za šišanje ovaca Aesculap Econom Nova Kerbl", "description": "(1067 znakova)", "price": 849.0, "sku_number": "OB-55616"}}
+{"t": "2026-12-03T10:35:32", "woo": 55616, "event": "create_ok", "listing": 81827587}
+{"t": "2026-12-03T10:35:34", "woo": 55616, "event": "image_ok", "listing": 81827587, "url": "https://obelix.ba/wp-content/uploads/2026/11/221491.jpg"}
+{"t": "2026-12-03T10:35:35", "woo": 55616, "event": "image_ok", "listing": 81827587, "url": "https://obelix.ba/wp-content/uploads/2026/11/184807.jpg"}
+{"t": "2026-12-03T10:35:36", "woo": 55616, "event": "image_ok", "listing": 81827587, "url": "https://obelix.ba/wp-content/uploads/2026/11/189865.jpg"}
+{"t": "2026-12-03T10:35:37", "woo": 55616, "event": "image_ok", "listing": 81827587, "url": "https://obelix.ba/wp-content/uploads/2026/11/189866.jpg"}
+{"t": "2026-12-03T10:35:38", "woo": 55616, "event": "image_ok", "listing": 81827587, "url": "https://obelix.ba/wp-content/uploads/2026/11/189867.jpg"}
+{"t": "2026-12-03T10:35:39", "woo": 55616, "event": "publish_response", "listing": 81827587, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:35:40", "woo": 55616, "event": "published_verified", "listing": 81827587}
+{"t": "2026-12-03T10:35:40", "woo": 55433, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 790, "city_id": 8, "country_id": 49, "attributes": [], "title": "Kanta inox sa pepeljarom 25 60 cm", "description": "(800 znakova)", "price": 45.0, "sku_number": "OB-55433"}}
+{"t": "2026-12-03T10:35:41", "woo": 55433, "event": "create_ok", "listing": 81827588}
+{"t": "2026-12-03T10:35:43", "woo": 55433, "event": "image_ok", "listing": 81827588, "url": "https://obelix.ba/wp-content/uploads/2026/11/61rm5qrFwmL._AC_UF8941000_QL80_.jpg"}
+{"t": "2026-12-03T10:35:43", "woo": 55433, "event": "publish_response", "listing": 81827588, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:35:44", "woo": 55433, "event": "published_verified", "listing": 81827588}
+{"t": "2026-12-03T10:35:44", "woo": 55417, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 803, "city_id": 8, "country_id": 49, "attributes": [], "title": "Kopče stezaljke za paradajz 100/1", "description": "(673 znakova)", "price": 3.5, "sku_number": "OB-55417"}}
+{"t": "2026-12-03T10:35:45", "woo": 55417, "event": "create_ok", "listing": 81827589}
+{"t": "2026-12-03T10:35:47", "woo": 55417, "event": "image_ok", "listing": 81827589, "url": "https://obelix.ba/wp-content/uploads/2026/11/Kopce-za-paradajz.jpg"}
+{"t": "2026-12-03T10:35:48", "woo": 55417, "event": "publish_response", "listing": 81827589, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:35:49", "woo": 55417, "event": "published_verified", "listing": 81827589}
+{"t": "2026-12-03T10:35:49", "woo": 55399, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 803, "city_id": 8, "country_id": 49, "attributes": [], "title": "Četka metalna SteelForce", "description": "(783 znakova)", "price": 19.0, "sku_number": "OB-55399"}}
+{"t": "2026-12-03T10:35:50", "woo": 55399, "event": "create_ok", "listing": 81827590}
+{"t": "2026-12-03T10:35:51", "woo": 55399, "event": "image_ok", "listing": 81827590, "url": "https://obelix.ba/wp-content/uploads/2026/11/Cetka.jpg"}
+{"t": "2026-12-03T10:35:52", "woo": 55399, "event": "publish_response", "listing": 81827590, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:35:53", "woo": 55399, "event": "published_verified", "listing": 81827590}
+{"t": "2026-12-03T10:35:53", "woo": 55395, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 803, "city_id": 8, "country_id": 49, "attributes": [], "title": "Četka za uklanjanje korova i prljavštine iz fuga", "description": "(764 znakova)", "price": 16.0, "sku_number": "OB-55395"}}
+{"t": "2026-12-03T10:35:54", "woo": 55395, "event": "create_ok", "listing": 81827594}
+{"t": "2026-12-03T10:35:56", "woo": 55395, "event": "image_ok", "listing": 81827594, "url": "https://obelix.ba/wp-content/uploads/2026/11/71uv8zTfhuL.jpg"}
+{"t": "2026-12-03T10:35:57", "woo": 55395, "event": "image_ok", "listing": 81827594, "url": "https://obelix.ba/wp-content/uploads/2026/11/cetka-za-uklanjanje-korova.png"}
+{"t": "2026-12-03T10:35:58", "woo": 55395, "event": "publish_response", "listing": 81827594, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:35:59", "woo": 55395, "event": "published_verified", "listing": 81827594}
+{"t": "2026-12-03T10:35:59", "woo": 55391, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 803, "city_id": 8, "country_id": 49, "attributes": [], "title": "Ručni alat za uklanjanje korova Garden Titan", "description": "(880 znakova)", "price": 13.0, "sku_number": "OB-55391"}}
+{"t": "2026-12-03T10:36:00", "woo": 55391, "event": "create_ok", "listing": 81827595}
+{"t": "2026-12-03T10:36:02", "woo": 55391, "event": "image_ok", "listing": 81827595, "url": "https://obelix.ba/wp-content/uploads/2026/11/img-1701255072-2a361d48f30f.jpg"}
+{"t": "2026-12-03T10:36:03", "woo": 55391, "event": "image_ok", "listing": 81827595, "url": "https://obelix.ba/wp-content/uploads/2026/11/Alat-za-korove.webp"}
+{"t": "2026-12-03T10:36:04", "woo": 55391, "event": "publish_response", "listing": 81827595, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:36:05", "woo": 55391, "event": "published_verified", "listing": 81827595}
+{"t": "2026-12-03T10:36:05", "woo": 55254, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1188, "city_id": 8, "country_id": 49, "attributes": [{"id": 7059, "value": "Prodaja"}], "title": "Multifunkcionalna kliješta za mrežne kablove", "description": "(843 znakova)", "price": 15.0, "sku_number": "OB-55254"}}
+{"t": "2026-12-03T10:36:06", "woo": 55254, "event": "create_ok", "listing": 81827600}
+{"t": "2026-12-03T10:36:08", "woo": 55254, "event": "image_ok", "listing": 81827600, "url": "https://obelix.ba/wp-content/uploads/2026/11/S98233884278442a6af0398747ceeef81W.webp"}
+{"t": "2026-12-03T10:36:08", "woo": 55254, "event": "publish_response", "listing": 81827600, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:36:09", "woo": 55254, "event": "published_verified", "listing": 81827600}
+{"t": "2026-12-03T10:36:09", "woo": 55238, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 747, "city_id": 8, "country_id": 49, "attributes": [], "title": "Umjetno dekorativno drvo Evergreen Topiary 90 cm", "description": "(752 znakova)", "price": 89.0, "sku_number": "OB-55238"}}
+{"t": "2026-12-03T10:36:10", "woo": 55238, "event": "create_ok", "listing": 81827602}
+{"t": "2026-12-03T10:36:12", "woo": 55238, "event": "image_ok", "listing": 81827602, "url": "https://obelix.ba/wp-content/uploads/2026/11/Had4a7514e4a1447cabb6438ee44e16efr.jpg"}
+{"t": "2026-12-03T10:36:13", "woo": 55238, "event": "publish_response", "listing": 81827602, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:36:14", "woo": 55238, "event": "published_verified", "listing": 81827602}
+{"t": "2026-12-03T10:36:14", "woo": 55235, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 747, "city_id": 8, "country_id": 49, "attributes": [], "title": "Umjetno dekorativno drvo Evergreen 90 cm", "description": "(703 znakova)", "price": 75.0, "sku_number": "OB-55235"}}
+{"t": "2026-12-03T10:36:15", "woo": 55235, "event": "create_ok", "listing": 81827603}
+{"t": "2026-12-03T10:36:16", "woo": 55235, "event": "image_ok", "listing": 81827603, "url": "https://obelix.ba/wp-content/uploads/2026/11/s-l400-4.jpg"}
+{"t": "2026-12-03T10:36:17", "woo": 55235, "event": "publish_response", "listing": 81827603, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:36:18", "woo": 55235, "event": "published_verified", "listing": 81827603}
+{"t": "2026-12-03T10:36:18", "woo": 55231, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 747, "city_id": 8, "country_id": 49, "attributes": [], "title": "Umjetno drvo Ginkgo 150 cm", "description": "(735 znakova)", "price": 75.0, "sku_number": "OB-55231"}}
+{"t": "2026-12-03T10:36:19", "woo": 55231, "event": "create_ok", "listing": 81827604}
+{"t": "2026-12-03T10:36:21", "woo": 55231, "event": "image_ok", "listing": 81827604, "url": "https://obelix.ba/wp-content/uploads/2026/11/jime.jpg"}
+{"t": "2026-12-03T10:36:22", "woo": 55231, "event": "image_ok", "listing": 81827604, "url": "https://obelix.ba/wp-content/uploads/2026/11/01-1.jpg"}
+{"t": "2026-12-03T10:36:24", "woo": 55231, "event": "image_ok", "listing": 81827604, "url": "https://obelix.ba/wp-content/uploads/2026/11/02.jpg"}
+{"t": "2026-12-03T10:36:25", "woo": 55231, "event": "image_ok", "listing": 81827604, "url": "https://obelix.ba/wp-content/uploads/2026/11/03-1.jpg"}
+{"t": "2026-12-03T10:36:26", "woo": 55231, "event": "image_ok", "listing": 81827604, "url": "https://obelix.ba/wp-content/uploads/2026/11/04-1.jpg"}
+{"t": "2026-12-03T10:36:26", "woo": 55231, "event": "publish_response", "listing": 81827604, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:36:27", "woo": 55231, "event": "published_verified", "listing": 81827604}
+{"t": "2026-12-03T10:36:27", "woo": 55225, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 747, "city_id": 8, "country_id": 49, "attributes": [], "title": "Umjetna Dracena sa 3 stabljike 120 cm", "description": "(657 znakova)", "price": 95.0, "sku_number": "OB-55225"}}
+{"t": "2026-12-03T10:36:28", "woo": 55225, "event": "create_ok", "listing": 81827607}
+{"t": "2026-12-03T10:36:30", "woo": 55225, "event": "image_ok", "listing": 81827607, "url": "https://obelix.ba/wp-content/uploads/2026/11/rllx_19.jpg"}
+{"t": "2026-12-03T10:36:31", "woo": 55225, "event": "publish_response", "listing": 81827607, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:36:32", "woo": 55225, "event": "published_verified", "listing": 81827607}
+{"t": "2026-12-03T10:36:32", "woo": 55205, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 747, "city_id": 8, "country_id": 49, "attributes": [], "title": "Umjetno ukrasno drvce Plum Triangular 120 cm", "description": "(533 znakova)", "price": 53.0, "sku_number": "OB-55205"}}
+{"t": "2026-12-03T10:36:33", "woo": 55205, "event": "create_ok", "listing": 81827611}
+{"t": "2026-12-03T10:36:34", "woo": 55205, "event": "image_ok", "listing": 81827611, "url": "https://obelix.ba/wp-content/uploads/2026/11/aa26ee0f-34a6-4412-b4e9-539542f79df9.webp"}
+{"t": "2026-12-03T10:36:35", "woo": 55205, "event": "publish_response", "listing": 81827611, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:36:36", "woo": 55205, "event": "published_verified", "listing": 81827611}
+{"t": "2026-12-03T10:36:36", "woo": 55202, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 747, "city_id": 8, "country_id": 49, "attributes": [], "title": "Umjetno ukrasno drvce Plum Blossom 120 cm", "description": "(842 znakova)", "price": 119.0, "sku_number": "OB-55202"}}
+{"t": "2026-12-03T10:36:37", "woo": 55202, "event": "create_ok", "listing": 81827612}
+{"t": "2026-12-03T10:36:39", "woo": 55202, "event": "image_ok", "listing": 81827612, "url": "https://obelix.ba/wp-content/uploads/2026/11/artificial-green-banana-leaf-treee007a.webp"}
+{"t": "2026-12-03T10:36:39", "woo": 55202, "event": "publish_response", "listing": 81827612, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:36:40", "woo": 55202, "event": "published_verified", "listing": 81827612}
+{"t": "2026-12-03T10:36:40", "woo": 55170, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 747, "city_id": 8, "country_id": 49, "attributes": [], "title": "Umjetna biljka Dracaena 180cm", "description": "(820 znakova)", "price": 165.0, "sku_number": "OB-55170"}}
+{"t": "2026-12-03T10:36:42", "woo": 55170, "event": "create_ok", "listing": 81827614}
+{"t": "2026-12-03T10:36:44", "woo": 55170, "event": "image_ok", "listing": 81827614, "url": "https://obelix.ba/wp-content/uploads/2026/11/Umjetna-biljka-Dracaena.jpg"}
+{"t": "2026-12-03T10:36:44", "woo": 55170, "event": "publish_response", "listing": 81827614, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:36:45", "woo": 55170, "event": "published_verified", "listing": 81827614}
+{"t": "2026-12-03T10:36:45", "woo": 55147, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 880, "city_id": 8, "country_id": 49, "attributes": [], "title": "Umjetno stablo trešnje Sakura 160 cm", "description": "(577 znakova)", "price": 149.0, "sku_number": "OB-55147"}}
+{"t": "2026-12-03T10:36:46", "woo": 55147, "event": "create_ok", "listing": 81827615}
+{"t": "2026-12-03T10:36:48", "woo": 55147, "event": "image_ok", "listing": 81827615, "url": "https://obelix.ba/wp-content/uploads/2026/11/Umjetno-stablo-tresnje-Sakura.webp"}
+{"t": "2026-12-03T10:36:48", "woo": 55147, "event": "publish_response", "listing": 81827615, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:36:49", "woo": 55147, "event": "published_verified", "listing": 81827615}
+{"t": "2026-12-03T10:36:49", "woo": 55135, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 880, "city_id": 8, "country_id": 49, "attributes": [], "title": "Umjetno stablo trešnje 120 cm", "description": "(810 znakova)", "price": 69.0, "sku_number": "OB-55135"}}
+{"t": "2026-12-03T10:36:51", "woo": 55135, "event": "create_ok", "listing": 81827616}
+{"t": "2026-12-03T10:36:53", "woo": 55135, "event": "image_ok", "listing": 81827616, "url": "https://obelix.ba/wp-content/uploads/2026/11/Umjetno-stablo-tresnje.jpg"}
+{"t": "2026-12-03T10:36:53", "woo": 55135, "event": "publish_response", "listing": 81827616, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:36:54", "woo": 55135, "event": "published_verified", "listing": 81827616}
+{"t": "2026-12-03T10:36:54", "woo": 55126, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 747, "city_id": 8, "country_id": 49, "attributes": [], "title": "Umjetna biljka Phoenix 50 cm", "description": "(857 znakova)", "price": 55.0, "sku_number": "OB-55126"}}
+{"t": "2026-12-03T10:36:55", "woo": 55126, "event": "create_ok", "listing": 81827617}
+{"t": "2026-12-03T10:36:57", "woo": 55126, "event": "image_ok", "listing": 81827617, "url": "https://obelix.ba/wp-content/uploads/2026/11/Umjetna-biljka-Phoenix.jpg"}
+{"t": "2026-12-03T10:36:58", "woo": 55126, "event": "publish_response", "listing": 81827617, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:36:59", "woo": 55126, "event": "published_verified", "listing": 81827617}
+{"t": "2026-12-03T10:36:59", "woo": 55080, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 747, "city_id": 8, "country_id": 49, "attributes": [], "title": "Umjetno stablo Eucalyptus 120 cm", "description": "(818 znakova)", "price": 59.0, "sku_number": "OB-55080"}}
+{"t": "2026-12-03T10:37:00", "woo": 55080, "event": "create_ok", "listing": 81827619}
+{"t": "2026-12-03T10:37:02", "woo": 55080, "event": "image_ok", "listing": 81827619, "url": "https://obelix.ba/wp-content/uploads/2026/11/Umjetno-stablo-Eucalyptus-120-cm-1.jpg"}
+{"t": "2026-12-03T10:37:02", "woo": 55080, "event": "publish_response", "listing": 81827619, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:37:03", "woo": 55080, "event": "published_verified", "listing": 81827619}
+{"t": "2026-12-03T10:37:03", "woo": 54847, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 800, "city_id": 8, "country_id": 49, "attributes": [], "title": "Roštilj na ugalj MetroGrill XL", "description": "(964 znakova)", "price": 299.0, "sku_number": "OB-54847"}}
+{"t": "2026-12-03T10:37:04", "woo": 54847, "event": "create_ok", "listing": 81827623}
+{"t": "2026-12-03T10:37:06", "woo": 54847, "event": "image_ok", "listing": 81827623, "url": "https://obelix.ba/wp-content/uploads/2026/11/Rostilj-MetroGrill4.jpg"}
+{"t": "2026-12-03T10:37:07", "woo": 54847, "event": "image_ok", "listing": 81827623, "url": "https://obelix.ba/wp-content/uploads/2026/11/Rostilj-MetroGrill.jpg"}
+{"t": "2026-12-03T10:37:09", "woo": 54847, "event": "image_ok", "listing": 81827623, "url": "https://obelix.ba/wp-content/uploads/2026/11/Rostilj-MetroGrill2.jpg"}
+{"t": "2026-12-03T10:37:10", "woo": 54847, "event": "image_ok", "listing": 81827623, "url": "https://obelix.ba/wp-content/uploads/2026/11/Rostilj-MetroGrill3.jpg"}
+{"t": "2026-12-03T10:37:10", "woo": 54847, "event": "publish_response", "listing": 81827623, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:37:11", "woo": 54847, "event": "published_verified", "listing": 81827623}
+{"t": "2026-12-03T10:37:11", "woo": 54841, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 732, "city_id": 8, "country_id": 49, "attributes": [], "title": "Roštilj zdjela Garden Fire Pit", "description": "(976 znakova)", "price": 89.0, "sku_number": "OB-54841"}}
+{"t": "2026-12-03T10:37:13", "woo": 54841, "event": "create_ok", "listing": 81827626}
+{"t": "2026-12-03T10:37:15", "woo": 54841, "event": "image_ok", "listing": 81827626, "url": "https://obelix.ba/wp-content/uploads/2026/11/Rostilj-zdjela-Garden-Fire-Pit.jpg"}
+{"t": "2026-12-03T10:37:16", "woo": 54841, "event": "image_ok", "listing": 81827626, "url": "https://obelix.ba/wp-content/uploads/2026/11/Rostilj-zdjela-Garden-Fire-Pit2.jpg"}
+{"t": "2026-12-03T10:37:17", "woo": 54841, "event": "image_ok", "listing": 81827626, "url": "https://obelix.ba/wp-content/uploads/2026/11/Rostilj-zdjela-Garden-Fire-Pit3.jpg"}
+{"t": "2026-12-03T10:37:18", "woo": 54841, "event": "image_ok", "listing": 81827626, "url": "https://obelix.ba/wp-content/uploads/2026/11/Rostilj-zdjela-Garden-Fire-Pits3.jpg"}
+{"t": "2026-12-03T10:37:18", "woo": 54841, "event": "publish_response", "listing": 81827626, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:37:19", "woo": 54841, "event": "published_verified", "listing": 81827626}
+{"t": "2026-12-03T10:37:19", "woo": 54833, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 800, "city_id": 8, "country_id": 49, "attributes": [], "title": "Roštilj na ugalj Urban Grill XL", "description": "(981 znakova)", "price": 239.0, "sku_number": "OB-54833"}}
+{"t": "2026-12-03T10:37:20", "woo": 54833, "event": "create_ok", "listing": 81827628}
+{"t": "2026-12-03T10:37:22", "woo": 54833, "event": "image_ok", "listing": 81827628, "url": "https://obelix.ba/wp-content/uploads/2026/11/Rostilj-Urban.jpg"}
+{"t": "2026-12-03T10:37:24", "woo": 54833, "event": "image_ok", "listing": 81827628, "url": "https://obelix.ba/wp-content/uploads/2026/11/Rostilj-Urbans15s.jpg"}
+{"t": "2026-12-03T10:37:25", "woo": 54833, "event": "image_ok", "listing": 81827628, "url": "https://obelix.ba/wp-content/uploads/2026/11/Rostilj-Urbans15.jpg"}
+{"t": "2026-12-03T10:37:26", "woo": 54833, "event": "image_ok", "listing": 81827628, "url": "https://obelix.ba/wp-content/uploads/2026/11/Rostilj-Urban113.jpg"}
+{"t": "2026-12-03T10:37:28", "woo": 54833, "event": "image_ok", "listing": 81827628, "url": "https://obelix.ba/wp-content/uploads/2026/11/Rostilj-Urban14.jpg"}
+{"t": "2026-12-03T10:37:29", "woo": 54833, "event": "image_ok", "listing": 81827628, "url": "https://obelix.ba/wp-content/uploads/2026/11/Rostilj-Urban15.jpg"}
+{"t": "2026-12-03T10:37:30", "woo": 54833, "event": "image_ok", "listing": 81827628, "url": "https://obelix.ba/wp-content/uploads/2026/11/Rostilj-Urban13.jpg"}
+{"t": "2026-12-03T10:37:31", "woo": 54833, "event": "publish_response", "listing": 81827628, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:37:32", "woo": 54833, "event": "published_verified", "listing": 81827628}
+{"t": "2026-12-03T10:37:32", "woo": 54824, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 800, "city_id": 8, "country_id": 49, "attributes": [], "title": "Roštilj na ugalj SteelFire XL", "description": "(271 znakova)", "price": 229.0, "sku_number": "OB-54824"}}
+{"t": "2026-12-03T10:37:33", "woo": 54824, "event": "create_ok", "listing": 81827632}
+{"t": "2026-12-03T10:37:34", "woo": 54824, "event": "image_ok", "listing": 81827632, "url": "https://obelix.ba/wp-content/uploads/2026/11/Rostilj-Steelfire-XL.jpg"}
+{"t": "2026-12-03T10:37:36", "woo": 54824, "event": "image_ok", "listing": 81827632, "url": "https://obelix.ba/wp-content/uploads/2026/11/Rostilj-Steelfire-XL1.webp"}
+{"t": "2026-12-03T10:37:36", "woo": 54824, "event": "publish_response", "listing": 81827632, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:37:37", "woo": 54824, "event": "published_verified", "listing": 81827632}
+{"t": "2026-12-03T10:37:37", "woo": 54820, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 800, "city_id": 8, "country_id": 49, "attributes": [], "title": "Roštilj na ugalj MasterCook double", "description": "(739 znakova)", "price": 269.0, "sku_number": "OB-54820"}}
+{"t": "2026-12-03T10:37:38", "woo": 54820, "event": "create_ok", "listing": 81827635}
+{"t": "2026-12-03T10:37:40", "woo": 54820, "event": "image_ok", "listing": 81827635, "url": "https://obelix.ba/wp-content/uploads/2026/11/rostilj-mastercook-double12.png"}
+{"t": "2026-12-03T10:37:41", "woo": 54820, "event": "image_ok", "listing": 81827635, "url": "https://obelix.ba/wp-content/uploads/2026/11/rostilj-mastercook-double.jpg"}
+{"t": "2026-12-03T10:37:43", "woo": 54820, "event": "image_ok", "listing": 81827635, "url": "https://obelix.ba/wp-content/uploads/2026/11/rostilj-mastercook-double1.png"}
+{"t": "2026-12-03T10:37:44", "woo": 54820, "event": "image_ok", "listing": 81827635, "url": "https://obelix.ba/wp-content/uploads/2026/11/rostilj-mastercook-double2.jpg"}
+{"t": "2026-12-03T10:37:45", "woo": 54820, "event": "image_ok", "listing": 81827635, "url": "https://obelix.ba/wp-content/uploads/2026/11/rostilj-mastercook-double13.png"}
+{"t": "2026-12-03T10:37:46", "woo": 54820, "event": "publish_response", "listing": 81827635, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:37:47", "woo": 54820, "event": "published_verified", "listing": 81827635}
+{"t": "2026-12-03T10:37:47", "woo": 54808, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 769, "city_id": 8, "country_id": 49, "attributes": [], "title": "Led plafonjera Leola", "description": "(129 znakova)", "price": 55.0, "sku_number": "OB-54808"}}
+{"t": "2026-12-03T10:37:48", "woo": 54808, "event": "create_ok", "listing": 81827637}
+{"t": "2026-12-03T10:37:49", "woo": 54808, "event": "image_ok", "listing": 81827637, "url": "https://obelix.ba/wp-content/uploads/2026/11/H84c68b82fcb24d85a3d7507ad5abbc9aA.jpg"}
+{"t": "2026-12-03T10:37:50", "woo": 54808, "event": "publish_response", "listing": 81827637, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:37:51", "woo": 54808, "event": "published_verified", "listing": 81827637}
+{"t": "2026-12-03T10:37:51", "woo": 54804, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2071, "city_id": 8, "country_id": 49, "attributes": [{"id": 7084, "value": "Prodaja"}], "title": "Mlin za žitarice 50L NMFarm", "description": "(939 znakova)", "price": 249.0, "sku_number": "OB-54804"}}
+{"t": "2026-12-03T10:37:52", "woo": 54804, "event": "create_ok", "listing": 81827638}
+{"t": "2026-12-03T10:37:54", "woo": 54804, "event": "image_ok", "listing": 81827638, "url": "https://obelix.ba/wp-content/uploads/2026/11/preuzmi-31-1-1.jpg"}
+{"t": "2026-12-03T10:37:55", "woo": 54804, "event": "image_ok", "listing": 81827638, "url": "https://obelix.ba/wp-content/uploads/2026/11/preuzmi-32-1-1.jpg"}
+{"t": "2026-12-03T10:37:56", "woo": 54804, "event": "image_ok", "listing": 81827638, "url": "https://obelix.ba/wp-content/uploads/2026/11/preuzmi-33-1-1.jpg"}
+{"t": "2026-12-03T10:37:57", "woo": 54804, "event": "image_ok", "listing": 81827638, "url": "https://obelix.ba/wp-content/uploads/2026/11/preuzmi-34-1-1.jpg"}
+{"t": "2026-12-03T10:37:58", "woo": 54804, "event": "image_ok", "listing": 81827638, "url": "https://obelix.ba/wp-content/uploads/2026/11/preuzmi-35-1-1.jpg"}
+{"t": "2026-12-03T10:37:59", "woo": 54804, "event": "image_ok", "listing": 81827638, "url": "https://obelix.ba/wp-content/uploads/2026/11/preuzmi-36-1-2.jpg"}
+{"t": "2026-12-03T10:38:00", "woo": 54804, "event": "publish_response", "listing": 81827638, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:38:01", "woo": 54804, "event": "published_verified", "listing": 81827638}
+{"t": "2026-12-03T10:38:01", "woo": 54792, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 656, "city_id": 8, "country_id": 49, "attributes": [{"id": 7158, "value": "Prodaja"}], "title": "Mašina za šišanje ovaca WoolPower Pro", "description": "(614 znakova)", "price": 249.0, "sku_number": "OB-54792"}}
+{"t": "2026-12-03T10:38:03", "woo": 54792, "event": "create_ok", "listing": 81827646}
+{"t": "2026-12-03T10:38:04", "woo": 54792, "event": "image_ok", "listing": 81827646, "url": "https://obelix.ba/wp-content/uploads/2026/11/Masina-za-sisanje-ovaca-WoolPower-Pro-3.jpg"}
+{"t": "2026-12-03T10:38:05", "woo": 54792, "event": "image_ok", "listing": 81827646, "url": "https://obelix.ba/wp-content/uploads/2026/11/Masina-za-sisanje-ovaca-WoolPower-Pro-1.jpg"}
+{"t": "2026-12-03T10:38:06", "woo": 54792, "event": "publish_response", "listing": 81827646, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:38:07", "woo": 54792, "event": "published_verified", "listing": 81827646}
+{"t": "2026-12-03T10:38:07", "woo": 54787, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 656, "city_id": 8, "country_id": 49, "attributes": [{"id": 7158, "value": "Prodaja"}], "title": "Mašina za šišanje ovaca SheepClip Easy Simplex", "description": "(575 znakova)", "price": 149.0, "sku_number": "OB-54787"}}
+{"t": "2026-12-03T10:38:08", "woo": 54787, "event": "create_ok", "listing": 81827651}
+{"t": "2026-12-03T10:38:09", "woo": 54787, "event": "image_ok", "listing": 81827651, "url": "https://obelix.ba/wp-content/uploads/2026/11/7003.jpg"}
+{"t": "2026-12-03T10:38:11", "woo": 54787, "event": "image_ok", "listing": 81827651, "url": "https://obelix.ba/wp-content/uploads/2026/11/Masina-za-sisanje-ovaca-SheepClip.png"}
+{"t": "2026-12-03T10:38:11", "woo": 54787, "event": "publish_response", "listing": 81827651, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:38:12", "woo": 54787, "event": "published_verified", "listing": 81827651}
+{"t": "2026-12-03T10:38:12", "woo": 54377, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 656, "city_id": 8, "country_id": 49, "attributes": [{"id": 7158, "value": "Prodaja"}], "title": "Krema za vime sa nevenovim uljem Dr Keller 500ml", "description": "(1116 znakova)", "price": 19.5, "sku_number": "OB-54377"}}
+{"t": "2026-12-03T10:38:13", "woo": 54377, "event": "create_ok", "listing": 81827652}
+{"t": "2026-12-03T10:38:15", "woo": 54377, "event": "image_ok", "listing": 81827652, "url": "https://obelix.ba/wp-content/uploads/2026/11/Krema-za-vime-sa-nevenovim-uljem-Dr-Keller-500ml.jpg"}
+{"t": "2026-12-03T10:38:15", "woo": 54377, "event": "publish_response", "listing": 81827652, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:38:16", "woo": 54377, "event": "published_verified", "listing": 81827652}
+{"t": "2026-12-03T10:38:16", "woo": 54374, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 656, "city_id": 8, "country_id": 49, "attributes": [{"id": 7158, "value": "Prodaja"}], "title": "Krema za vime sa kamilicom Dr Keller 500ml", "description": "(941 znakova)", "price": 19.5, "sku_number": "OB-54374"}}
+{"t": "2026-12-03T10:38:18", "woo": 54374, "event": "create_ok", "listing": 81827654}
+{"t": "2026-12-03T10:38:20", "woo": 54374, "event": "image_ok", "listing": 81827654, "url": "https://obelix.ba/wp-content/uploads/2026/11/239880.jpg"}
+{"t": "2026-12-03T10:38:20", "woo": 54374, "event": "publish_response", "listing": 81827654, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:38:21", "woo": 54374, "event": "published_verified", "listing": 81827654}
+{"t": "2026-12-03T10:38:21", "woo": 53981, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 769, "city_id": 8, "country_id": 49, "attributes": [], "title": "Led plafonjera Paris", "description": "(663 znakova)", "price": 75.0, "sku_number": "OB-53981"}}
+{"t": "2026-12-03T10:38:22", "woo": 53981, "event": "create_ok", "listing": 81827655}
+{"t": "2026-12-03T10:38:24", "woo": 53981, "event": "image_ok", "listing": 81827655, "url": "https://obelix.ba/wp-content/uploads/2026/11/Led-plafonjera-Paris-sa.jpg"}
+{"t": "2026-12-03T10:38:25", "woo": 53981, "event": "image_ok", "listing": 81827655, "url": "https://obelix.ba/wp-content/uploads/2026/11/Led-plafonjera-Paris-2.jpg"}
+{"t": "2026-12-03T10:38:27", "woo": 53981, "event": "image_ok", "listing": 81827655, "url": "https://obelix.ba/wp-content/uploads/2026/11/Led-plafonjera-Paris-3.jpg"}
+{"t": "2026-12-03T10:38:28", "woo": 53981, "event": "image_ok", "listing": 81827655, "url": "https://obelix.ba/wp-content/uploads/2026/11/Led-plafonjera-Paris-nm.jpg"}
+{"t": "2026-12-03T10:38:29", "woo": 53981, "event": "image_ok", "listing": 81827655, "url": "https://obelix.ba/wp-content/uploads/2026/11/Led-plafonjera-Paris-s.jpg"}
+{"t": "2026-12-03T10:38:30", "woo": 53981, "event": "image_ok", "listing": 81827655, "url": "https://obelix.ba/wp-content/uploads/2026/11/Led-plafonjera-Paris.jpg"}
+{"t": "2026-12-03T10:38:31", "woo": 53981, "event": "publish_response", "listing": 81827655, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:38:32", "woo": 53981, "event": "published_verified", "listing": 81827655}
+{"t": "2026-12-03T10:38:32", "woo": 53969, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1908, "city_id": 8, "country_id": 49, "attributes": [{"id": 6892, "value": "Ostalo"}], "title": "Motorna pila Simplex Raptor NM5800", "description": "(1105 znakova)", "price": 149.0, "sku_number": "OB-53969"}}
+{"t": "2026-12-03T10:38:33", "woo": 53969, "event": "create_rejected", "http": 422, "response": {"error": {"type": "validation_failed", "status": 422, "message": "Podaci koje ste poslali nisu potpuni ili su u neispravnom formatu.", "errors": {"6892": "Dati atribut sa id-em: [6892] ne podudara ni sa jednim od atributa za datu kategoriju", "4151": "Dužina reza/vodilice (cm) - Obavezno polje nedostaje", "4149": "Snaga (kW) - Obavezno polje nedostaje"}}}}
+{"t": "2026-12-03T10:38:33", "woo": 53963, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 679, "city_id": 8, "country_id": 49, "attributes": [], "title": "Grebalica penjalica za mačke Cat World", "description": "(792 znakova)", "price": 139.0, "sku_number": "OB-53963"}}
+{"t": "2026-12-03T10:38:34", "woo": 53963, "event": "create_ok", "listing": 81827659}
+{"t": "2026-12-03T10:38:36", "woo": 53963, "event": "image_ok", "listing": 81827659, "url": "https://obelix.ba/wp-content/uploads/2026/11/Grebalica-penjalica-za-macke-Cat-World-2.jpg"}
+{"t": "2026-12-03T10:38:37", "woo": 53963, "event": "image_ok", "listing": 81827659, "url": "https://obelix.ba/wp-content/uploads/2026/11/Grebalica-penjalica-za-macke-Cat-World-3.png"}
+{"t": "2026-12-03T10:38:39", "woo": 53963, "event": "image_ok", "listing": 81827659, "url": "https://obelix.ba/wp-content/uploads/2026/11/Grebalica-penjalica-za-macke-Cat-World.jpg"}
+{"t": "2026-12-03T10:38:40", "woo": 53963, "event": "image_ok", "listing": 81827659, "url": "https://obelix.ba/wp-content/uploads/2026/11/Grebalica-penjalica-za-macke-Cat-World1.jpg"}
+{"t": "2026-12-03T10:38:40", "woo": 53963, "event": "publish_response", "listing": 81827659, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:38:41", "woo": 53963, "event": "published_verified", "listing": 81827659}
+{"t": "2026-12-03T10:38:41", "woo": 53958, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 679, "city_id": 8, "country_id": 49, "attributes": [], "title": "Grebalica penjalica za mačke Dayra", "description": "(743 znakova)", "price": 69.0, "sku_number": "OB-53958"}}
+{"t": "2026-12-03T10:38:43", "woo": 53958, "event": "create_ok", "listing": 81827663}
+{"t": "2026-12-03T10:38:45", "woo": 53958, "event": "image_ok", "listing": 81827663, "url": "https://obelix.ba/wp-content/uploads/2026/11/grebalica-penjalica-za-macke-Dayra.png"}
+{"t": "2026-12-03T10:38:46", "woo": 53958, "event": "image_ok", "listing": 81827663, "url": "https://obelix.ba/wp-content/uploads/2026/11/Grebalica-penjalica-za-macke-Dayra.webp"}
+{"t": "2026-12-03T10:38:47", "woo": 53958, "event": "image_ok", "listing": 81827663, "url": "https://obelix.ba/wp-content/uploads/2026/11/Grebalica-penjalica-za-macke-Dayra-s.jpg"}
+{"t": "2026-12-03T10:38:47", "woo": 53958, "event": "publish_response", "listing": 81827663, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:38:49", "woo": 53958, "event": "published_verified", "listing": 81827663}
+{"t": "2026-12-03T10:38:49", "woo": 53952, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 679, "city_id": 8, "country_id": 49, "attributes": [], "title": "Grebalica penjalica za mačke Classy", "description": "(754 znakova)", "price": 65.0, "sku_number": "OB-53952"}}
+{"t": "2026-12-03T10:38:50", "woo": 53952, "event": "create_ok", "listing": 81827666}
+{"t": "2026-12-03T10:38:51", "woo": 53952, "event": "image_ok", "listing": 81827666, "url": "https://obelix.ba/wp-content/uploads/2026/11/Grebalica-penjalica-za-macke-Classy-1.jpg"}
+{"t": "2026-12-03T10:38:53", "woo": 53952, "event": "image_ok", "listing": 81827666, "url": "https://obelix.ba/wp-content/uploads/2026/11/Grebalica-penjalica-za-macke-Classy-47x35x103-cm.jpg"}
+{"t": "2026-12-03T10:38:53", "woo": 53952, "event": "publish_response", "listing": 81827666, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:38:54", "woo": 53952, "event": "published_verified", "listing": 81827666}
+{"t": "2026-12-03T10:38:54", "woo": 53932, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 679, "city_id": 8, "country_id": 49, "attributes": [], "title": "Grebalica penjalica za mačke Cactus Premium", "description": "(746 znakova)", "price": 149.0, "sku_number": "OB-53932"}}
+{"t": "2026-12-03T10:38:56", "woo": 53932, "event": "create_ok", "listing": 81827667}
+{"t": "2026-12-03T10:38:58", "woo": 53932, "event": "image_ok", "listing": 81827667, "url": "https://obelix.ba/wp-content/uploads/2026/11/Grebalica-penjalica-za-macke-Cactus-Premium-a.jpg"}
+{"t": "2026-12-03T10:38:59", "woo": 53932, "event": "image_ok", "listing": 81827667, "url": "https://obelix.ba/wp-content/uploads/2026/11/Grebalica-penjalica-za-macke-Cactus-Premium.jpg"}
+{"t": "2026-12-03T10:39:00", "woo": 53932, "event": "image_ok", "listing": 81827667, "url": "https://obelix.ba/wp-content/uploads/2026/11/Grebalica-penjalica-za-macke-Cactus-Premiuma.webp"}
+{"t": "2026-12-03T10:39:01", "woo": 53932, "event": "publish_response", "listing": 81827667, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:39:02", "woo": 53932, "event": "published_verified", "listing": 81827667}
+{"t": "2026-12-03T10:39:02", "woo": 53778, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 679, "city_id": 8, "country_id": 49, "attributes": [], "title": "Grebalica penjalica za mačke Rosalie", "description": "(708 znakova)", "price": 99.0, "sku_number": "OB-53778"}}
+{"t": "2026-12-03T10:39:03", "woo": 53778, "event": "create_ok", "listing": 81827669}
+{"t": "2026-12-03T10:39:05", "woo": 53778, "event": "image_ok", "listing": 81827669, "url": "https://obelix.ba/wp-content/uploads/2026/11/236015.jpg"}
+{"t": "2026-12-03T10:39:05", "woo": 53778, "event": "image_ok", "listing": 81827669, "url": "https://obelix.ba/wp-content/uploads/2026/11/235984.jpg"}
+{"t": "2026-12-03T10:39:07", "woo": 53778, "event": "image_ok", "listing": 81827669, "url": "https://obelix.ba/wp-content/uploads/2026/11/235985.jpg"}
+{"t": "2026-12-03T10:39:08", "woo": 53778, "event": "image_ok", "listing": 81827669, "url": "https://obelix.ba/wp-content/uploads/2026/11/236458.jpg"}
+{"t": "2026-12-03T10:39:08", "woo": 53778, "event": "publish_response", "listing": 81827669, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:39:09", "woo": 53778, "event": "published_verified", "listing": 81827669}
+{"t": "2026-12-03T10:39:09", "woo": 53576, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 732, "city_id": 8, "country_id": 49, "attributes": [], "title": "Električni grijač hrane prenosiva torba za zagrijavanje obroka", "description": "(847 znakova)", "price": 45.0, "sku_number": "OB-53576"}}
+{"t": "2026-12-03T10:39:10", "woo": 53576, "event": "create_ok", "listing": 81827675}
+{"t": "2026-12-03T10:39:12", "woo": 53576, "event": "image_ok", "listing": 81827675, "url": "https://obelix.ba/wp-content/uploads/2026/11/Elektricni-grijac-hrane.jpg"}
+{"t": "2026-12-03T10:39:13", "woo": 53576, "event": "image_ok", "listing": 81827675, "url": "https://obelix.ba/wp-content/uploads/2026/11/Elektricni-grijac-hrane-1.jpg"}
+{"t": "2026-12-03T10:39:14", "woo": 53576, "event": "image_ok", "listing": 81827675, "url": "https://obelix.ba/wp-content/uploads/2026/11/Elektricni-grijac-hrane-2.jpg"}
+{"t": "2026-12-03T10:39:16", "woo": 53576, "event": "image_ok", "listing": 81827675, "url": "https://obelix.ba/wp-content/uploads/2026/11/Elektricni-grijac-hrane-3.jpg"}
+{"t": "2026-12-03T10:39:16", "woo": 53576, "event": "publish_response", "listing": 81827675, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:39:17", "woo": 53576, "event": "published_verified", "listing": 81827675}
+{"t": "2026-12-03T10:39:17", "woo": 53567, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 656, "city_id": 8, "country_id": 49, "attributes": [{"id": 7158, "value": "Prodaja"}], "title": "Četka zidna za stoku NMFarm", "description": "(986 znakova)", "price": 35.0, "sku_number": "OB-53567"}}
+{"t": "2026-12-03T10:39:18", "woo": 53567, "event": "create_ok", "listing": 81827678}
+{"t": "2026-12-03T10:39:20", "woo": 53567, "event": "image_ok", "listing": 81827678, "url": "https://obelix.ba/wp-content/uploads/2026/11/Cetka-za-zivotinje-zidna.jpg"}
+{"t": "2026-12-03T10:39:22", "woo": 53567, "event": "image_ok", "listing": 81827678, "url": "https://obelix.ba/wp-content/uploads/2026/11/Cetka-za-zivotinje-zidna1.jpg"}
+{"t": "2026-12-03T10:39:22", "woo": 53567, "event": "publish_response", "listing": 81827678, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:39:23", "woo": 53567, "event": "published_verified", "listing": 81827678}
+{"t": "2026-12-03T10:39:23", "woo": 53559, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1169, "city_id": 8, "country_id": 49, "attributes": [], "title": "Akumulatorski nož NMHome", "description": "(990 znakova)", "price": 119.0, "sku_number": "OB-53559"}}
+{"t": "2026-12-03T10:39:24", "woo": 53559, "event": "create_ok", "listing": 81827680}
+{"t": "2026-12-03T10:39:26", "woo": 53559, "event": "image_ok", "listing": 81827680, "url": "https://obelix.ba/wp-content/uploads/2026/11/Aku-noz.jpg"}
+{"t": "2026-12-03T10:39:28", "woo": 53559, "event": "image_ok", "listing": 81827680, "url": "https://obelix.ba/wp-content/uploads/2026/11/Aku-noz2.jpg"}
+{"t": "2026-12-03T10:39:29", "woo": 53559, "event": "image_ok", "listing": 81827680, "url": "https://obelix.ba/wp-content/uploads/2026/11/Aku-noz3.jpg"}
+{"t": "2026-12-03T10:39:29", "woo": 53559, "event": "publish_response", "listing": 81827680, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:39:30", "woo": 53559, "event": "published_verified", "listing": 81827680}
+{"t": "2026-12-03T10:39:30", "woo": 53517, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 755, "city_id": 8, "country_id": 49, "attributes": [{"id": 7189, "value": "Prodaja"}], "title": "Ukrasno drvce Evergreen", "description": "(645 znakova)", "price": 25.0, "sku_number": "OB-53517"}}
+{"t": "2026-12-03T10:39:32", "woo": 53517, "event": "create_ok", "listing": 81827681}
+{"t": "2026-12-03T10:39:33", "woo": 53517, "event": "image_ok", "listing": 81827681, "url": "https://obelix.ba/wp-content/uploads/2026/11/Ukrasno-drvce-Evergreen.webp"}
+{"t": "2026-12-03T10:39:34", "woo": 53517, "event": "publish_response", "listing": 81827681, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:39:35", "woo": 53517, "event": "published_verified", "listing": 81827681}
+{"t": "2026-12-03T10:39:35", "woo": 53511, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 755, "city_id": 8, "country_id": 49, "attributes": [{"id": 7189, "value": "Prodaja"}], "title": "Ukrasno drvce Premium", "description": "(727 znakova)", "price": 25.0, "sku_number": "OB-53511"}}
+{"t": "2026-12-03T10:39:36", "woo": 53511, "event": "create_ok", "listing": 81827682}
+{"t": "2026-12-03T10:39:38", "woo": 53511, "event": "image_ok", "listing": 81827682, "url": "https://obelix.ba/wp-content/uploads/2026/11/Ukrasno-drvce-Premium.webp"}
+{"t": "2026-12-03T10:39:38", "woo": 53511, "event": "publish_response", "listing": 81827682, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:39:39", "woo": 53511, "event": "published_verified", "listing": 81827682}
+{"t": "2026-12-03T10:39:39", "woo": 53508, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 750, "city_id": 8, "country_id": 49, "attributes": [{"id": 7150, "value": "Prodaja"}], "title": "Ukrasno drvce 24 ruže", "description": "(654 znakova)", "price": 25.0, "sku_number": "OB-53508"}}
+{"t": "2026-12-03T10:39:41", "woo": 53508, "event": "create_ok", "listing": 81827684}
+{"t": "2026-12-03T10:39:42", "woo": 53508, "event": "image_ok", "listing": 81827684, "url": "https://obelix.ba/wp-content/uploads/2026/11/Ukrasno-drvce-24-ruze.jpg"}
+{"t": "2026-12-03T10:39:43", "woo": 53508, "event": "publish_response", "listing": 81827684, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:39:44", "woo": 53508, "event": "published_verified", "listing": 81827684}
+{"t": "2026-12-03T10:39:44", "woo": 53504, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 755, "city_id": 8, "country_id": 49, "attributes": [{"id": 7189, "value": "Prodaja"}], "title": "Ukrasno drvce Olive", "description": "(633 znakova)", "price": 25.0, "sku_number": "OB-53504"}}
+{"t": "2026-12-03T10:39:45", "woo": 53504, "event": "create_ok", "listing": 81827686}
+{"t": "2026-12-03T10:39:46", "woo": 53504, "event": "image_ok", "listing": 81827686, "url": "https://obelix.ba/wp-content/uploads/2026/11/Ukrasno-drvce-Olive.webp"}
+{"t": "2026-12-03T10:39:47", "woo": 53504, "event": "publish_response", "listing": 81827686, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:39:48", "woo": 53504, "event": "published_verified", "listing": 81827686}
+{"t": "2026-12-03T10:39:48", "woo": 53501, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 750, "city_id": 8, "country_id": 49, "attributes": [{"id": 7150, "value": "Prodaja"}], "title": "Ukrasno drvce White Leaf", "description": "(696 znakova)", "price": 19.0, "sku_number": "OB-53501"}}
+{"t": "2026-12-03T10:39:49", "woo": 53501, "event": "create_ok", "listing": 81827687}
+{"t": "2026-12-03T10:39:51", "woo": 53501, "event": "image_ok", "listing": 81827687, "url": "https://obelix.ba/wp-content/uploads/2026/11/Ukrasno-drvce-White-Leaf.jpg"}
+{"t": "2026-12-03T10:39:52", "woo": 53501, "event": "publish_response", "listing": 81827687, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:39:53", "woo": 53501, "event": "published_verified", "listing": 81827687}
+{"t": "2026-12-03T10:39:53", "woo": 53438, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 803, "city_id": 8, "country_id": 49, "attributes": [], "title": "Alat podesivi za obrezivanje rubnika travnjaka", "description": "(958 znakova)", "price": 29.0, "sku_number": "OB-53438"}}
+{"t": "2026-12-03T10:39:54", "woo": 53438, "event": "create_ok", "listing": 81827689}
+{"t": "2026-12-03T10:39:56", "woo": 53438, "event": "image_ok", "listing": 81827689, "url": "https://obelix.ba/wp-content/uploads/2026/11/ChatGPT-Image-11.-lis-2025.-14_17_44.png"}
+{"t": "2026-12-03T10:39:57", "woo": 53438, "event": "image_ok", "listing": 81827689, "url": "https://obelix.ba/wp-content/uploads/2026/11/Alat-podesivi-2.jpg"}
+{"t": "2026-12-03T10:39:59", "woo": 53438, "event": "image_ok", "listing": 81827689, "url": "https://obelix.ba/wp-content/uploads/2026/11/Alat-podesivi-3.jpg"}
+{"t": "2026-12-03T10:40:00", "woo": 53438, "event": "image_ok", "listing": 81827689, "url": "https://obelix.ba/wp-content/uploads/2026/11/Alat-podesivi-4.jpg"}
+{"t": "2026-12-03T10:40:01", "woo": 53438, "event": "image_ok", "listing": 81827689, "url": "https://obelix.ba/wp-content/uploads/2026/11/Alat-podesivi.jpg"}
+{"t": "2026-12-03T10:40:03", "woo": 53438, "event": "publish_response", "listing": 81827689, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:40:04", "woo": 53438, "event": "published_verified", "listing": 81827689}
+{"t": "2026-12-03T10:40:04", "woo": 53197, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2533, "city_id": 8, "country_id": 49, "attributes": [], "title": "Set preciznih odvijača 8/1 Tools Expert", "description": "(479 znakova)", "price": 14.0, "sku_number": "OB-53197"}}
+{"t": "2026-12-03T10:40:05", "woo": 53197, "event": "create_ok", "listing": 81827695}
+{"t": "2026-12-03T10:40:07", "woo": 53197, "event": "image_ok", "listing": 81827695, "url": "https://obelix.ba/wp-content/uploads/2026/11/8PCS-PRECISION-SCREWDRIVER-SET.jpg"}
+{"t": "2026-12-03T10:40:07", "woo": 53197, "event": "publish_response", "listing": 81827695, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:40:08", "woo": 53197, "event": "published_verified", "listing": 81827695}
+{"t": "2026-12-03T10:40:08", "woo": 52652, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 656, "city_id": 8, "country_id": 49, "attributes": [{"id": 7158, "value": "Prodaja"}], "title": "Kliješta za kastraciju 21.5cm 220g NMFarm", "description": "(544 znakova)", "price": 18.0, "sku_number": "OB-52652"}}
+{"t": "2026-12-03T10:40:10", "woo": 52652, "event": "create_ok", "listing": 81827698}
+{"t": "2026-12-03T10:40:11", "woo": 52652, "event": "image_ok", "listing": 81827698, "url": "https://obelix.ba/wp-content/uploads/2026/11/Klijesta-za-postavljanje-gumica.jpg"}
+{"t": "2026-12-03T10:40:12", "woo": 52652, "event": "publish_response", "listing": 81827698, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:40:13", "woo": 52652, "event": "published_verified", "listing": 81827698}
+{"t": "2026-12-03T10:40:13", "woo": 52647, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2091, "city_id": 8, "country_id": 49, "attributes": [], "title": "Kliješta za kopita 19cm HoofMaster", "description": "(702 znakova)", "price": 15.0, "sku_number": "OB-52647"}}
+{"t": "2026-12-03T10:40:14", "woo": 52647, "event": "create_ok", "listing": 81827701}
+{"t": "2026-12-03T10:40:16", "woo": 52647, "event": "image_ok", "listing": 81827701, "url": "https://obelix.ba/wp-content/uploads/2026/11/ChatGPT-Image-3.-ruj-2025.-12_19_57.png"}
+{"t": "2026-12-03T10:40:16", "woo": 52647, "event": "image_ok", "listing": 81827701, "url": "https://obelix.ba/wp-content/uploads/2026/11/preuzmi-2025-08-26T101543.530.jpg"}
+{"t": "2026-12-03T10:40:18", "woo": 52647, "event": "image_ok", "listing": 81827701, "url": "https://obelix.ba/wp-content/uploads/2026/11/preuzmi-2025-08-26T101544.031.jpg"}
+{"t": "2026-12-03T10:40:18", "woo": 52647, "event": "publish_response", "listing": 81827701, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:40:19", "woo": 52647, "event": "published_verified", "listing": 81827701}
+{"t": "2026-12-03T10:40:19", "woo": 52638, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 656, "city_id": 8, "country_id": 49, "attributes": [{"id": 7158, "value": "Prodaja"}], "title": "Kliješta za ušne markice 23.8 cm 14mm zelena TagGrip", "description": "(636 znakova)", "price": 19.0, "sku_number": "OB-52638"}}
+{"t": "2026-12-03T10:40:21", "woo": 52638, "event": "create_ok", "listing": 81827703}
+{"t": "2026-12-03T10:40:22", "woo": 52638, "event": "image_ok", "listing": 81827703, "url": "https://obelix.ba/wp-content/uploads/2026/11/Klijesta-za-usne-markice-23-8cm-14mm-Taggrip.jpg"}
+{"t": "2026-12-03T10:40:23", "woo": 52638, "event": "publish_response", "listing": 81827703, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:40:24", "woo": 52638, "event": "published_verified", "listing": 81827703}
+{"t": "2026-12-03T10:40:24", "woo": 52633, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 656, "city_id": 8, "country_id": 49, "attributes": [{"id": 7158, "value": "Prodaja"}], "title": "Pojilica za goveda Premium sa cijevnim ventilom NMFarm", "description": "(621 znakova)", "price": 125.0, "sku_number": "OB-52633"}}
+{"t": "2026-12-03T10:40:25", "woo": 52633, "event": "create_ok", "listing": 81827706}
+{"t": "2026-12-03T10:40:26", "woo": 52633, "event": "image_ok", "listing": 81827706, "url": "https://obelix.ba/wp-content/uploads/2026/11/Pojilica-premium-sa-cijevnim-ventilom.png"}
+{"t": "2026-12-03T10:40:27", "woo": 52633, "event": "image_ok", "listing": 81827706, "url": "https://obelix.ba/wp-content/uploads/2026/11/Pojilica-premium-sa-cijevnim-ventilom1.webp"}
+{"t": "2026-12-03T10:40:28", "woo": 52633, "event": "publish_response", "listing": 81827706, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:40:29", "woo": 52633, "event": "published_verified", "listing": 81827706}
+{"t": "2026-12-03T10:40:29", "woo": 52616, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 656, "city_id": 8, "country_id": 49, "attributes": [{"id": 7158, "value": "Prodaja"}], "title": "Boca za tele 2L Happy Calf", "description": "(616 znakova)", "price": 11.0, "sku_number": "OB-52616"}}
+{"t": "2026-12-03T10:40:30", "woo": 52616, "event": "create_ok", "listing": 81827707}
+{"t": "2026-12-03T10:40:32", "woo": 52616, "event": "image_ok", "listing": 81827707, "url": "https://obelix.ba/wp-content/uploads/2026/11/Boca-za-tele-HappyCalf-2.jpg"}
+{"t": "2026-12-03T10:40:34", "woo": 52616, "event": "image_ok", "listing": 81827707, "url": "https://obelix.ba/wp-content/uploads/2026/11/Boca-za-tele-HappyCalf.jpg"}
+{"t": "2026-12-03T10:40:35", "woo": 52616, "event": "image_ok", "listing": 81827707, "url": "https://obelix.ba/wp-content/uploads/2026/11/Boca-za-tele-HappyCalf-3.jpg"}
+{"t": "2026-12-03T10:40:35", "woo": 52616, "event": "publish_response", "listing": 81827707, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:40:36", "woo": 52616, "event": "published_verified", "listing": 81827707}
+{"t": "2026-12-03T10:40:36", "woo": 52572, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1097, "city_id": 8, "country_id": 49, "attributes": [{"id": 7077, "value": "Prodaja"}], "title": "Ruminalni magnet NMFarm", "description": "(826 znakova)", "price": 2.9, "sku_number": "OB-52572"}}
+{"t": "2026-12-03T10:40:37", "woo": 52572, "event": "create_ok", "listing": 81827710}
+{"t": "2026-12-03T10:40:39", "woo": 52572, "event": "image_ok", "listing": 81827710, "url": "https://obelix.ba/wp-content/uploads/2026/11/Ruminalni-magnet-za-goveda-1.jpg"}
+{"t": "2026-12-03T10:40:40", "woo": 52572, "event": "publish_response", "listing": 81827710, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:40:41", "woo": 52572, "event": "published_verified", "listing": 81827710}
+{"t": "2026-12-03T10:40:41", "woo": 52497, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1105, "city_id": 8, "country_id": 49, "attributes": [], "title": "Korito pvc 100L 250kg za kolica", "description": "(375 znakova)", "price": 45.0, "sku_number": "OB-52497"}}
+{"t": "2026-12-03T10:40:42", "woo": 52497, "event": "create_ok", "listing": 81827712}
+{"t": "2026-12-03T10:40:43", "woo": 52497, "event": "image_ok", "listing": 81827712, "url": "https://obelix.ba/wp-content/uploads/2026/11/korito-pvc.jpg"}
+{"t": "2026-12-03T10:40:44", "woo": 52497, "event": "publish_response", "listing": 81827712, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:40:45", "woo": 52497, "event": "published_verified", "listing": 81827712}
+{"t": "2026-12-03T10:40:45", "woo": 52156, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 747, "city_id": 8, "country_id": 49, "attributes": [], "title": "Umjetna biljka Dracaena 120 cm", "description": "(622 znakova)", "price": 65.0, "sku_number": "OB-52156"}}
+{"t": "2026-12-03T10:40:46", "woo": 52156, "event": "create_ok", "listing": 81827714}
+{"t": "2026-12-03T10:40:48", "woo": 52156, "event": "image_ok", "listing": 81827714, "url": "https://obelix.ba/wp-content/uploads/2026/11/Real-Touch-90cm-120cm-150cm-180cm-210cm-Brazilian-Wood-Artificial-Plants-Plastic-Tree-Ornamental-Plant-for-Interior-Decorative.jpg"}
+{"t": "2026-12-03T10:40:48", "woo": 52156, "event": "publish_response", "listing": 81827714, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:40:49", "woo": 52156, "event": "published_verified", "listing": 81827714}
+{"t": "2026-12-03T10:40:49", "woo": 52153, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 747, "city_id": 8, "country_id": 49, "attributes": [], "title": "Umjetna biljka Dracaena 80 cm", "description": "(711 znakova)", "price": 35.0, "sku_number": "OB-52153"}}
+{"t": "2026-12-03T10:40:51", "woo": 52153, "event": "create_ok", "listing": 81827715}
+{"t": "2026-12-03T10:40:52", "woo": 52153, "event": "image_ok", "listing": 81827715, "url": "https://obelix.ba/wp-content/uploads/2026/11/Ha74e4c3f0bd5491b8ed506834b7fd56c5.jpg"}
+{"t": "2026-12-03T10:40:53", "woo": 52153, "event": "publish_response", "listing": 81827715, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:40:54", "woo": 52153, "event": "published_verified", "listing": 81827715}
+{"t": "2026-12-03T10:40:54", "woo": 52151, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 747, "city_id": 8, "country_id": 49, "attributes": [], "title": "Umjetna palma 180 cm", "description": "(1219 znakova)", "price": 135.0, "sku_number": "OB-52151"}}
+{"t": "2026-12-03T10:40:55", "woo": 52151, "event": "create_ok", "listing": 81827716}
+{"t": "2026-12-03T10:40:57", "woo": 52151, "event": "image_ok", "listing": 81827716, "url": "https://obelix.ba/wp-content/uploads/2026/11/Sc397c5a6b61b4f48939a8398791b1349V.webp"}
+{"t": "2026-12-03T10:40:58", "woo": 52151, "event": "image_ok", "listing": 81827716, "url": "https://obelix.ba/wp-content/uploads/2026/11/palma-umjetna.png"}
+{"t": "2026-12-03T10:40:58", "woo": 52151, "event": "publish_response", "listing": 81827716, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:40:59", "woo": 52151, "event": "published_verified", "listing": 81827716}
+{"t": "2026-12-03T10:40:59", "woo": 52148, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 747, "city_id": 8, "country_id": 49, "attributes": [], "title": "Umjetna palma 150 cm", "description": "(711 znakova)", "price": 109.0, "sku_number": "OB-52148"}}
+{"t": "2026-12-03T10:41:01", "woo": 52148, "event": "create_ok", "listing": 81827718}
+{"t": "2026-12-03T10:41:02", "woo": 52148, "event": "image_ok", "listing": 81827718, "url": "https://obelix.ba/wp-content/uploads/2026/11/Sc397c5a6b61b4f48939a8398791b1349V.webp"}
+{"t": "2026-12-03T10:41:03", "woo": 52148, "event": "publish_response", "listing": 81827718, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:41:04", "woo": 52148, "event": "published_verified", "listing": 81827718}
+{"t": "2026-12-03T10:41:04", "woo": 52144, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 747, "city_id": 8, "country_id": 49, "attributes": [], "title": "Umjetna palma 120 cm", "description": "(20 znakova)", "price": 79.0, "sku_number": "OB-52144"}}
+{"t": "2026-12-03T10:41:05", "woo": 52144, "event": "create_ok", "listing": 81827720}
+{"t": "2026-12-03T10:41:07", "woo": 52144, "event": "image_ok", "listing": 81827720, "url": "https://obelix.ba/wp-content/uploads/2026/11/palmera-120-cm-con-maceta-168618.webp"}
+{"t": "2026-12-03T10:41:07", "woo": 52144, "event": "publish_response", "listing": 81827720, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:41:08", "woo": 52144, "event": "published_verified", "listing": 81827720}
+{"t": "2026-12-03T10:41:08", "woo": 51904, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 803, "city_id": 8, "country_id": 49, "attributes": [], "title": "Aku teleskopski nastavak za ručnu pilu", "description": "(1059 znakova)", "price": 49.0, "sku_number": "OB-51904"}}
+{"t": "2026-12-03T10:41:09", "woo": 51904, "event": "create_ok", "listing": 81827722}
+{"t": "2026-12-03T10:41:11", "woo": 51904, "event": "image_ok", "listing": 81827722, "url": "https://obelix.ba/wp-content/uploads/2026/11/5110H7kO-L._AC_SL1500_.jpg"}
+{"t": "2026-12-03T10:41:12", "woo": 51904, "event": "publish_response", "listing": 81827722, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:41:13", "woo": 51904, "event": "published_verified", "listing": 81827722}
+{"t": "2026-12-03T10:41:13", "woo": 51593, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 656, "city_id": 8, "country_id": 49, "attributes": [{"id": 7158, "value": "Prodaja"}], "title": "Škare za papke ClawCut Pro nenazbuljene", "description": "(510 znakova)", "price": 37.0, "sku_number": "OB-51593"}}
+{"t": "2026-12-03T10:41:14", "woo": 51593, "event": "create_ok", "listing": 81827725}
+{"t": "2026-12-03T10:41:16", "woo": 51593, "event": "image_ok", "listing": 81827725, "url": "https://obelix.ba/wp-content/uploads/2026/11/230295.jpg"}
+{"t": "2026-12-03T10:41:17", "woo": 51593, "event": "image_ok", "listing": 81827725, "url": "https://obelix.ba/wp-content/uploads/2026/11/230293.jpg"}
+{"t": "2026-12-03T10:41:17", "woo": 51593, "event": "publish_response", "listing": 81827725, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:41:18", "woo": 51593, "event": "published_verified", "listing": 81827725}
+{"t": "2026-12-03T10:41:18", "woo": 51589, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 656, "city_id": 8, "country_id": 49, "attributes": [{"id": 7158, "value": "Prodaja"}], "title": "Škare za papke ClawCut PRO nazubljene", "description": "(265 znakova)", "price": 39.0, "sku_number": "OB-51589"}}
+{"t": "2026-12-03T10:41:20", "woo": 51589, "event": "create_ok", "listing": 81827728}
+{"t": "2026-12-03T10:41:22", "woo": 51589, "event": "image_ok", "listing": 81827728, "url": "https://obelix.ba/wp-content/uploads/2026/11/230292.jpg"}
+{"t": "2026-12-03T10:41:23", "woo": 51589, "event": "image_ok", "listing": 81827728, "url": "https://obelix.ba/wp-content/uploads/2026/11/230294.jpg"}
+{"t": "2026-12-03T10:41:23", "woo": 51589, "event": "publish_response", "listing": 81827728, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:41:24", "woo": 51589, "event": "published_verified", "listing": 81827728}
+{"t": "2026-12-03T10:41:24", "woo": 51573, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2071, "city_id": 8, "country_id": 49, "attributes": [{"id": 7084, "value": "Prodaja"}], "title": "Električni krunjač za kukuruz 5445 NMFarm", "description": "(79 znakova)", "price": 339.0, "sku_number": "OB-51573"}}
+{"t": "2026-12-03T10:41:25", "woo": 51573, "event": "create_ok", "listing": 81827730}
+{"t": "2026-12-03T10:41:27", "woo": 51573, "event": "image_ok", "listing": 81827730, "url": "https://obelix.ba/wp-content/uploads/2026/11/preuzmi-2025-06-23T145822.512.jpg"}
+{"t": "2026-12-03T10:41:28", "woo": 51573, "event": "image_ok", "listing": 81827730, "url": "https://obelix.ba/wp-content/uploads/2026/11/preuzmi-2025-06-23T145822.304.jpg"}
+{"t": "2026-12-03T10:41:29", "woo": 51573, "event": "publish_response", "listing": 81827730, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:41:30", "woo": 51573, "event": "published_verified", "listing": 81827730}
+{"t": "2026-12-03T10:41:30", "woo": 51191, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 793, "city_id": 8, "country_id": 49, "attributes": [], "title": "Sredstvo za čišćenje ruku 500ml Kerbl", "description": "(460 znakova)", "price": 10.9, "sku_number": "OB-51191"}}
+{"t": "2026-12-03T10:41:31", "woo": 51191, "event": "create_ok", "listing": 81827732}
+{"t": "2026-12-03T10:41:33", "woo": 51191, "event": "image_ok", "listing": 81827732, "url": "https://obelix.ba/wp-content/uploads/2026/11/Sredstvo-za-ciscenje-Kerbl.jpg"}
+{"t": "2026-12-03T10:41:33", "woo": 51191, "event": "publish_response", "listing": 81827732, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:41:34", "woo": 51191, "event": "published_verified", "listing": 81827732}
+{"t": "2026-12-03T10:41:34", "woo": 50873, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 798, "city_id": 8, "country_id": 49, "attributes": [], "title": "Univerzalna kanta 10L Kerbl", "description": "(675 znakova)", "price": 9.0, "sku_number": "OB-50873"}}
+{"t": "2026-12-03T10:41:35", "woo": 50873, "event": "create_ok", "listing": 81827736}
+{"t": "2026-12-03T10:41:37", "woo": 50873, "event": "image_ok", "listing": 81827736, "url": "https://obelix.ba/wp-content/uploads/2026/11/Univerzalna-kanta-10L-Kerbl.jpg"}
+{"t": "2026-12-03T10:41:38", "woo": 50873, "event": "publish_response", "listing": 81827736, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:41:39", "woo": 50873, "event": "published_verified", "listing": 81827736}
+{"t": "2026-12-03T10:41:39", "woo": 50733, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2357, "city_id": 8, "country_id": 49, "attributes": [], "title": "Punjač brzi sa dva priključka Tolsen tools", "description": "(267 znakova)", "price": 49.0, "sku_number": "OB-50733"}}
+{"t": "2026-12-03T10:41:40", "woo": 50733, "event": "create_ok", "listing": 81827737}
+{"t": "2026-12-03T10:41:41", "woo": 50733, "event": "image_ok", "listing": 81827737, "url": "https://obelix.ba/wp-content/uploads/2026/11/DUAL-PORT-RAPID-BATTERY-CHARGER.jpg"}
+{"t": "2026-12-03T10:41:42", "woo": 50733, "event": "publish_response", "listing": 81827737, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:41:43", "woo": 50733, "event": "published_verified", "listing": 81827737}
+{"t": "2026-12-03T10:41:43", "woo": 50263, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 679, "city_id": 8, "country_id": 49, "attributes": [], "title": "Grebalica podna Julia", "description": "(21 znakova)", "price": 25.0, "sku_number": "OB-50263"}}
+{"t": "2026-12-03T10:41:44", "woo": 50263, "event": "create_ok", "listing": 81827739}
+{"t": "2026-12-03T10:41:46", "woo": 50263, "event": "image_ok", "listing": 81827739, "url": "https://obelix.ba/wp-content/uploads/2026/11/grebalica-za-macke-podna-Julia.webp"}
+{"t": "2026-12-03T10:41:46", "woo": 50263, "event": "publish_response", "listing": 81827739, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:41:47", "woo": 50263, "event": "published_verified", "listing": 81827739}
+{"t": "2026-12-03T10:41:47", "woo": 50256, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 679, "city_id": 8, "country_id": 49, "attributes": [], "title": "Grebalica sa lopticama PetFang", "description": "(30 znakova)", "price": 9.9, "sku_number": "OB-50256"}}
+{"t": "2026-12-03T10:41:49", "woo": 50256, "event": "create_ok", "listing": 81827740}
+{"t": "2026-12-03T10:41:50", "woo": 50256, "event": "image_ok", "listing": 81827740, "url": "https://obelix.ba/wp-content/uploads/2026/11/Grebalica-sa-lopticama-PetFang1.jpg"}
+{"t": "2026-12-03T10:41:51", "woo": 50256, "event": "image_ok", "listing": 81827740, "url": "https://obelix.ba/wp-content/uploads/2026/11/Grebalica-sa-lopticama-PetFang.jpg"}
+{"t": "2026-12-03T10:41:52", "woo": 50256, "event": "publish_response", "listing": 81827740, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:41:53", "woo": 50256, "event": "published_verified", "listing": 81827740}
+{"t": "2026-12-03T10:41:53", "woo": 50210, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 800, "city_id": 8, "country_id": 49, "attributes": [], "title": "Roštilj na ugalj Grill Master FT23-001", "description": "(202 znakova)", "price": 275.0, "sku_number": "OB-50210"}}
+{"t": "2026-12-03T10:41:54", "woo": 50210, "event": "create_ok", "listing": 81827741}
+{"t": "2026-12-03T10:41:56", "woo": 50210, "event": "image_ok", "listing": 81827741, "url": "https://obelix.ba/wp-content/uploads/2026/11/Rostilj-na-ugalj-Grill-Master-s.jpg"}
+{"t": "2026-12-03T10:41:57", "woo": 50210, "event": "image_ok", "listing": 81827741, "url": "https://obelix.ba/wp-content/uploads/2026/11/Rostilj-na-ugalj-Grill-master-NM-2.jpg"}
+{"t": "2026-12-03T10:41:58", "woo": 50210, "event": "image_ok", "listing": 81827741, "url": "https://obelix.ba/wp-content/uploads/2026/11/Rostilj-na-ugalj-Grill-Master-NM.jpg"}
+{"t": "2026-12-03T10:41:59", "woo": 50210, "event": "image_ok", "listing": 81827741, "url": "https://obelix.ba/wp-content/uploads/2026/11/Rostilj-na-ugalj-Grill-Master-NMShop.jpg"}
+{"t": "2026-12-03T10:42:00", "woo": 50210, "event": "image_ok", "listing": 81827741, "url": "https://obelix.ba/wp-content/uploads/2026/11/Rostilj-na-ugalj-Grill-Master-s-2.jpg"}
+{"t": "2026-12-03T10:42:01", "woo": 50210, "event": "image_ok", "listing": 81827741, "url": "https://obelix.ba/wp-content/uploads/2026/11/Rostilj-na-ugalj-Grill-Master.jpg"}
+{"t": "2026-12-03T10:42:03", "woo": 50210, "event": "image_ok", "listing": 81827741, "url": "https://obelix.ba/wp-content/uploads/2026/11/Rostilj-na-ugljen-Grill-Master.jpg"}
+{"t": "2026-12-03T10:42:03", "woo": 50210, "event": "publish_response", "listing": 81827741, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:42:04", "woo": 50210, "event": "published_verified", "listing": 81827741}
+{"t": "2026-12-03T10:42:04", "woo": 50202, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 800, "city_id": 8, "country_id": 49, "attributes": [], "title": "Roštilj na ugalj TePro KY1813-24S", "description": "(209 znakova)", "price": 199.0, "sku_number": "OB-50202"}}
+{"t": "2026-12-03T10:42:05", "woo": 50202, "event": "create_ok", "listing": 81827746}
+{"t": "2026-12-03T10:42:07", "woo": 50202, "event": "image_ok", "listing": 81827746, "url": "https://obelix.ba/wp-content/uploads/2026/11/Rostilj-na-ugljen-TePro-Ky1813.jpg"}
+{"t": "2026-12-03T10:42:08", "woo": 50202, "event": "image_ok", "listing": 81827746, "url": "https://obelix.ba/wp-content/uploads/2026/11/Rostilj-na-ugljen-TePRO-KY.jpg"}
+{"t": "2026-12-03T10:42:09", "woo": 50202, "event": "image_ok", "listing": 81827746, "url": "https://obelix.ba/wp-content/uploads/2026/11/Rostilj-na-ugljen-TePro-Ky1813-24S.jpg"}
+{"t": "2026-12-03T10:42:10", "woo": 50202, "event": "publish_response", "listing": 81827746, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:42:11", "woo": 50202, "event": "published_verified", "listing": 81827746}
+{"t": "2026-12-03T10:42:11", "woo": 50198, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 800, "city_id": 8, "country_id": 49, "attributes": [], "title": "Roštilj okrugli na ugalj 46,5 cm", "description": "(77 znakova)", "price": 69.0, "sku_number": "OB-50198"}}
+{"t": "2026-12-03T10:42:12", "woo": 50198, "event": "create_ok", "listing": 81827750}
+{"t": "2026-12-03T10:42:14", "woo": 50198, "event": "image_ok", "listing": 81827750, "url": "https://obelix.ba/wp-content/uploads/2026/11/Rostilj-okrugli-na-ugljen-465-cm-1.jpg"}
+{"t": "2026-12-03T10:42:15", "woo": 50198, "event": "image_ok", "listing": 81827750, "url": "https://obelix.ba/wp-content/uploads/2026/11/Rostilj-okrugli-na-ugljen-465-cm.jpg"}
+{"t": "2026-12-03T10:42:15", "woo": 50198, "event": "publish_response", "listing": 81827750, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:42:16", "woo": 50198, "event": "published_verified", "listing": 81827750}
+{"t": "2026-12-03T10:42:16", "woo": 50188, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 800, "city_id": 8, "country_id": 49, "attributes": [], "title": "Roštilj vrtna peć kamin 44 120 cm", "description": "(745 znakova)", "price": 169.0, "sku_number": "OB-50188"}}
+{"t": "2026-12-03T10:42:17", "woo": 50188, "event": "create_ok", "listing": 81827753}
+{"t": "2026-12-03T10:42:20", "woo": 50188, "event": "image_ok", "listing": 81827753, "url": "https://obelix.ba/wp-content/uploads/2026/11/Rostilj-vrtna-pec.jpg"}
+{"t": "2026-12-03T10:42:21", "woo": 50188, "event": "publish_response", "listing": 81827753, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:42:22", "woo": 50188, "event": "published_verified", "listing": 81827753}
+{"t": "2026-12-03T10:42:22", "woo": 50165, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1986, "city_id": 8, "country_id": 49, "attributes": [], "title": "Inverter pretvarač na autoupaljač", "description": "(555 znakova)", "price": 65.0, "sku_number": "OB-50165"}}
+{"t": "2026-12-03T10:42:23", "woo": 50165, "event": "create_ok", "listing": 81827755}
+{"t": "2026-12-03T10:42:37", "woo": 50165, "event": "image_ok", "listing": 81827755, "url": "https://obelix.ba/wp-content/uploads/2026/11/Inverter-pretvarac-na-autoupaljac.jpg"}
+{"t": "2026-12-03T10:42:38", "woo": 50165, "event": "image_ok", "listing": 81827755, "url": "https://obelix.ba/wp-content/uploads/2026/11/Inverter-pretvarac-na-autoupaljac-d.jpg"}
+{"t": "2026-12-03T10:42:39", "woo": 50165, "event": "image_ok", "listing": 81827755, "url": "https://obelix.ba/wp-content/uploads/2026/11/Inverter-pretvarac-na-autoupaljac-nm-s.jpg"}
+{"t": "2026-12-03T10:42:40", "woo": 50165, "event": "image_ok", "listing": 81827755, "url": "https://obelix.ba/wp-content/uploads/2026/11/Inverter-pretvarac-na-autoupaljac-nm.jpg"}
+{"t": "2026-12-03T10:42:42", "woo": 50165, "event": "image_ok", "listing": 81827755, "url": "https://obelix.ba/wp-content/uploads/2026/11/Inverter-pretvarac-na-autoupaljac-nmshop.jpg"}
+{"t": "2026-12-03T10:42:43", "woo": 50165, "event": "image_ok", "listing": 81827755, "url": "https://obelix.ba/wp-content/uploads/2026/11/Inverter-pretvarac-na-autoupaljaca.jpg"}
+{"t": "2026-12-03T10:42:43", "woo": 50165, "event": "publish_response", "listing": 81827755, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:42:44", "woo": 50165, "event": "published_verified", "listing": 81827755}
+{"t": "2026-12-03T10:42:44", "woo": 50158, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1986, "city_id": 8, "country_id": 49, "attributes": [], "title": "Inverter pretvarač napona 1000W modificirani", "description": "(804 znakova)", "price": 145.0, "sku_number": "OB-50158"}}
+{"t": "2026-12-03T10:42:45", "woo": 50158, "event": "create_ok", "listing": 81827759}
+{"t": "2026-12-03T10:42:47", "woo": 50158, "event": "image_ok", "listing": 81827759, "url": "https://obelix.ba/wp-content/uploads/2026/11/61o0mry4brL._AC_SL1100_.jpg"}
+{"t": "2026-12-03T10:42:48", "woo": 50158, "event": "publish_response", "listing": 81827759, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:42:49", "woo": 50158, "event": "published_verified", "listing": 81827759}
+{"t": "2026-12-03T10:42:49", "woo": 50156, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1986, "city_id": 8, "country_id": 49, "attributes": [], "title": "Inverter pretvarač napona 800W čisti sinus", "description": "(487 znakova)", "price": 125.0, "sku_number": "OB-50156"}}
+{"t": "2026-12-03T10:42:50", "woo": 50156, "event": "create_ok", "listing": 81827761}
+{"t": "2026-12-03T10:42:52", "woo": 50156, "event": "image_ok", "listing": 81827761, "url": "https://obelix.ba/wp-content/uploads/2026/11/Inverter-%E2%80%93-pretvarac-napona-400W-cisti.webp"}
+{"t": "2026-12-03T10:42:52", "woo": 50156, "event": "publish_response", "listing": 81827761, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:42:53", "woo": 50156, "event": "published_verified", "listing": 81827761}
+{"t": "2026-12-03T10:42:53", "woo": 50148, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1986, "city_id": 8, "country_id": 49, "attributes": [], "title": "Inverter pretvarač napona 500W modificirani", "description": "(399 znakova)", "price": 49.0, "sku_number": "OB-50148"}}
+{"t": "2026-12-03T10:42:54", "woo": 50148, "event": "create_ok", "listing": 81827764}
+{"t": "2026-12-03T10:42:56", "woo": 50148, "event": "image_ok", "listing": 81827764, "url": "https://obelix.ba/wp-content/uploads/2026/11/Inverter-%E2%80%93-pretvarac-napona-500W-modificirani-2.jpg"}
+{"t": "2026-12-03T10:42:57", "woo": 50148, "event": "image_ok", "listing": 81827764, "url": "https://obelix.ba/wp-content/uploads/2026/11/Inverter-%E2%80%93-pretvarac-napona-500W-modificirani-1.jpg"}
+{"t": "2026-12-03T10:42:58", "woo": 50148, "event": "image_ok", "listing": 81827764, "url": "https://obelix.ba/wp-content/uploads/2026/11/Inverter-%E2%80%93-pretvarac-napona-500W-modificirani.jpg"}
+{"t": "2026-12-03T10:42:59", "woo": 50148, "event": "publish_response", "listing": 81827764, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:43:00", "woo": 50148, "event": "published_verified", "listing": 81827764}
+{"t": "2026-12-03T10:43:00", "woo": 50138, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 752, "city_id": 8, "country_id": 49, "attributes": [{"id": 7188, "value": "Prodaja"}], "title": "Metalna zidna kuka za alat 8", "description": "(28 znakova)", "price": 9.9, "sku_number": "OB-50138"}}
+{"t": "2026-12-03T10:43:01", "woo": 50138, "event": "create_ok", "listing": 81827766}
+{"t": "2026-12-03T10:43:03", "woo": 50138, "event": "image_ok", "listing": 81827766, "url": "https://obelix.ba/wp-content/uploads/2026/11/Metalna-zidna-kuka-za-alat-8-1.jpg"}
+{"t": "2026-12-03T10:43:04", "woo": 50138, "event": "image_ok", "listing": 81827766, "url": "https://obelix.ba/wp-content/uploads/2026/11/Metalna-zidna-kuka-za-alat-8-s.jpg"}
+{"t": "2026-12-03T10:43:05", "woo": 50138, "event": "publish_response", "listing": 81827766, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:43:06", "woo": 50138, "event": "published_verified", "listing": 81827766}
+{"t": "2026-12-03T10:43:06", "woo": 50134, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 752, "city_id": 8, "country_id": 49, "attributes": [{"id": 7188, "value": "Prodaja"}], "title": "Metalna zidna kuka za alat 5", "description": "(28 znakova)", "price": 5.9, "sku_number": "OB-50134"}}
+{"t": "2026-12-03T10:43:07", "woo": 50134, "event": "create_ok", "listing": 81827768}
+{"t": "2026-12-03T10:43:09", "woo": 50134, "event": "image_ok", "listing": 81827768, "url": "https://obelix.ba/wp-content/uploads/2026/11/Metalna-zidna-kuka-za-alat-5.jpg"}
+{"t": "2026-12-03T10:43:10", "woo": 50134, "event": "image_ok", "listing": 81827768, "url": "https://obelix.ba/wp-content/uploads/2026/11/Metalna-zidna-kuka-za-alat-5-s.jpg"}
+{"t": "2026-12-03T10:43:10", "woo": 50134, "event": "publish_response", "listing": 81827768, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:43:11", "woo": 50134, "event": "published_verified", "listing": 81827768}
+{"t": "2026-12-03T10:43:11", "woo": 50117, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 747, "city_id": 8, "country_id": 49, "attributes": [], "title": "Umjetna biljka Lavanda", "description": "(22 znakova)", "price": 3.0, "sku_number": "OB-50117"}}
+{"t": "2026-12-03T10:43:13", "woo": 50117, "event": "create_ok", "listing": 81827770}
+{"t": "2026-12-03T10:43:15", "woo": 50117, "event": "image_ok", "listing": 81827770, "url": "https://obelix.ba/wp-content/uploads/2026/11/Umjetna-biljka-Lavanda-2.jpg"}
+{"t": "2026-12-03T10:43:16", "woo": 50117, "event": "image_ok", "listing": 81827770, "url": "https://obelix.ba/wp-content/uploads/2026/11/Umjetna-biljka-Lavanda-1.jpg"}
+{"t": "2026-12-03T10:43:17", "woo": 50117, "event": "image_ok", "listing": 81827770, "url": "https://obelix.ba/wp-content/uploads/2026/11/Umjetna-biljka-Lavanda.jpg"}
+{"t": "2026-12-03T10:43:17", "woo": 50117, "event": "publish_response", "listing": 81827770, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:43:18", "woo": 50117, "event": "published_verified", "listing": 81827770}
+{"t": "2026-12-03T10:43:18", "woo": 50111, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 747, "city_id": 8, "country_id": 49, "attributes": [], "title": "Umjetna biljka zimzelena", "description": "(42 znakova)", "price": 13.0, "sku_number": "OB-50111"}}
+{"t": "2026-12-03T10:43:19", "woo": 50111, "event": "create_ok", "listing": 81827774}
+{"t": "2026-12-03T10:43:21", "woo": 50111, "event": "image_ok", "listing": 81827774, "url": "https://obelix.ba/wp-content/uploads/2026/11/Umjetna-biljka-zimzelena3.jpg"}
+{"t": "2026-12-03T10:43:22", "woo": 50111, "event": "image_ok", "listing": 81827774, "url": "https://obelix.ba/wp-content/uploads/2026/11/Umjetna-biljka-zimzelena-nmshop.jpg"}
+{"t": "2026-12-03T10:43:24", "woo": 50111, "event": "image_ok", "listing": 81827774, "url": "https://obelix.ba/wp-content/uploads/2026/11/Umjetna-biljka-zimzelena.jpg"}
+{"t": "2026-12-03T10:43:25", "woo": 50111, "event": "image_ok", "listing": 81827774, "url": "https://obelix.ba/wp-content/uploads/2026/11/Umjetna-biljka-zimzelena1.jpg"}
+{"t": "2026-12-03T10:43:26", "woo": 50111, "event": "image_ok", "listing": 81827774, "url": "https://obelix.ba/wp-content/uploads/2026/11/Umjetna-biljka-zimzelena2.jpg"}
+{"t": "2026-12-03T10:43:27", "woo": 50111, "event": "image_ok", "listing": 81827774, "url": "https://obelix.ba/wp-content/uploads/2026/11/Umjetna-biljka-zimzelena4.jpg"}
+{"t": "2026-12-03T10:43:28", "woo": 50111, "event": "image_ok", "listing": 81827774, "url": "https://obelix.ba/wp-content/uploads/2026/11/Umjetna-trava-zimzelene.jpg"}
+{"t": "2026-12-03T10:43:29", "woo": 50111, "event": "publish_response", "listing": 81827774, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:43:30", "woo": 50111, "event": "published_verified", "listing": 81827774}
+{"t": "2026-12-03T10:43:30", "woo": 50095, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1389, "city_id": 8, "country_id": 49, "attributes": [], "title": "Kutija zaštitna za spajanje kabela", "description": "(34 znakova)", "price": 4.9, "sku_number": "OB-50095"}}
+{"t": "2026-12-03T10:43:31", "woo": 50095, "event": "create_ok", "listing": 81827779}
+{"t": "2026-12-03T10:43:33", "woo": 50095, "event": "image_ok", "listing": 81827779, "url": "https://obelix.ba/wp-content/uploads/2026/11/Kutija-zastitna-za-spajanje-kabela.jpeg"}
+{"t": "2026-12-03T10:43:33", "woo": 50095, "event": "publish_response", "listing": 81827779, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:43:34", "woo": 50095, "event": "published_verified", "listing": 81827779}
+{"t": "2026-12-03T10:43:34", "woo": 50083, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 769, "city_id": 8, "country_id": 49, "attributes": [], "title": "Led plafonjera Enzo", "description": "(855 znakova)", "price": 79.0, "sku_number": "OB-50083"}}
+{"t": "2026-12-03T10:43:35", "woo": 50083, "event": "create_ok", "listing": 81827781}
+{"t": "2026-12-03T10:43:37", "woo": 50083, "event": "image_ok", "listing": 81827781, "url": "https://obelix.ba/wp-content/uploads/2026/11/Led-plafonjera-Enzo.webp"}
+{"t": "2026-12-03T10:43:38", "woo": 50083, "event": "publish_response", "listing": 81827781, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:43:39", "woo": 50083, "event": "published_verified", "listing": 81827781}
+{"t": "2026-12-03T10:43:39", "woo": 50080, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 769, "city_id": 8, "country_id": 49, "attributes": [], "title": "Led plafonjera Chicago", "description": "(34 znakova)", "price": 99.0, "sku_number": "OB-50080"}}
+{"t": "2026-12-03T10:43:40", "woo": 50080, "event": "create_ok", "listing": 81827785}
+{"t": "2026-12-03T10:43:41", "woo": 50080, "event": "image_ok", "listing": 81827785, "url": "https://obelix.ba/wp-content/uploads/2026/11/Led-plafonjera-Chicago.jpg"}
+{"t": "2026-12-03T10:43:42", "woo": 50080, "event": "publish_response", "listing": 81827785, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:43:43", "woo": 50080, "event": "published_verified", "listing": 81827785}
+{"t": "2026-12-03T10:43:43", "woo": 50074, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 752, "city_id": 8, "country_id": 49, "attributes": [{"id": 7188, "value": "Prodaja"}], "title": "Zidna lampa Luca", "description": "(98 znakova)", "price": 25.0, "sku_number": "OB-50074"}}
+{"t": "2026-12-03T10:43:44", "woo": 50074, "event": "create_ok", "listing": 81827786}
+{"t": "2026-12-03T10:43:46", "woo": 50074, "event": "image_ok", "listing": 81827786, "url": "https://obelix.ba/wp-content/uploads/2026/11/Zidna-lampa-Luca.webp"}
+{"t": "2026-12-03T10:43:46", "woo": 50074, "event": "publish_response", "listing": 81827786, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-03T10:43:47", "woo": 50074, "event": "published_verified", "listing": 81827786}
+{"t": "2026-12-03T10:43:47", "woo": 50069, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 764, "city_id": 8, "country_id": 49, "attributes": [], "title": "Zidna lampa Charlize", "description": "(62 znakova)", "price": 29.5, "sku_number": "OB-50069"}}
+{"t": "2026-12-03T10:43:49", "woo": 50069, "event": "create_ok", "listing": 81827791}
+{"t": "2026-12-03T10:43:50", "woo": 50069, "event": "image_ok", "listing": 81827791, "url": "https://obelix.ba/wp-content/uploads/2026/11/Zidna-lampa-Charlize.jpg"}
+{"t": "2026-12-03T10:43:51", "woo": 50069, "event": "image_ok", "listing": 81827791, "url": "https://obelix.ba/wp-content/uploads/2026/11/Zidna-lampa-Charlize1.webp"}
+{"t": "2026-12-03T10:43:52", "woo": 50069, "event": "publish_response", "listing": 81827791, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
