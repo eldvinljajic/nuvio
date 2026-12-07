@@ -4,7 +4,7 @@ import json,sys,os,time,urllib.parse,argparse
 sys.path.insert(0,os.path.dirname(__file__)); from common import *
 ap=argparse.ArgumentParser(); ap.add_argument('data'); ap.add_argument('--live',action='store_true'); ap.add_argument('--max',type=int,default=10**6); ap.add_argument('--only',type=int)
 A=ap.parse_args(); D=A.data; LEDGER=D+'/ledger.jsonl'
-CFG=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'config.json'))); EXPECT_USER=CFG['expect_user']
+CFG=json.load(open(D+'/config.json' if os.path.exists(D+'/config.json') else os.path.join(os.path.dirname(os.path.abspath(__file__)),'config.json')))  # a data folder may carry its own account config (atv/); EXPECT_USER=CFG['expect_user']
 def log(woo,event,**kw):
     rec=dict(t=time.strftime('%Y-%m-%dT%H:%M:%S',time.gmtime()),woo=woo,event=event,**kw)
     with open(LEDGER,'a',encoding='utf-8') as f: f.write(json.dumps(rec,ensure_ascii=False)+'\n'); f.flush(); os.fsync(f.fileno())
@@ -15,7 +15,7 @@ def hist():
         for l in open(LEDGER,encoding='utf-8'): r=json.loads(l); h.setdefault(r['woo'],[]).append(r)
     return h
 st,me=call('GET','/me')
-if st!=200 or me.get('data',{}).get('id')!=EXPECT_USER or me['data'].get('username')!=CFG['expect_username'] or me['data'].get('type')!='shop': sys.exit('POGRESAN PROFIL ILI TOKEN: %s %s'%(st,str(me)[:200]))
+if st!=200 or (EXPECT_USER and me.get('data',{}).get('id')!=EXPECT_USER) or me['data'].get('username')!=CFG['expect_username'] or me['data'].get('type')!='shop': sys.exit('POGRESAN PROFIL ILI TOKEN: %s %s'%(st,str(me)[:200]))
 plan=json.load(open(D+'/plan.json')); H=hist(); n=0; CATATTR={}
 for job in plan:
     woo=job['woo']; ev=[h['event'] for h in H.get(woo,[])]
