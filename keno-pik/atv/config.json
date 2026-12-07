@@ -1,6 +1,6 @@
 {
   "naziv": "Keno Promet ATV -> PIK KPatvcentar",
-  "expect_user": null,
+  "expect_user": 4378503,
   "expect_username": "KPatvcentar",
   "sku_prefix": "KP",
   "city_id": 8,
