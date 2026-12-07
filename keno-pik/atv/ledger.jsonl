@@ -1,0 +1,11 @@
+{"t": "2026-12-07T18:51:45", "woo": 60891, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2457, "city_id": 8, "country_id": 49, "attributes": [{"id": 6719, "value": "2026"}, {"id": 6722, "value": "0"}, {"id": 6723, "value": "1000"}, {"id": 6720, "value": "Automatik"}], "title": "ATV Quad BRC MUD PRO 1000 cc - 92 KS, 4x4, EPS - Black + Blue", "description": "(5249 znakova)", "price": 22000.0, "sku_number": "KP-60891"}}
+{"t": "2026-12-07T18:51:47", "woo": 60891, "event": "create_ok", "listing": 81943635}
+{"t": "2026-12-07T18:51:49", "woo": 60891, "event": "image_ok", "listing": 81943635, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ATV-Quad-BRC-MUD-PRO-1000-cc.png"}
+{"t": "2026-12-07T18:51:50", "woo": 60891, "event": "image_ok", "listing": 81943635, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ATV-Quad-BRC-MUD-PRO-1000-cc-fd.png"}
+{"t": "2026-12-07T18:51:51", "woo": 60891, "event": "image_ok", "listing": 81943635, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ATV-Quad-BRC-MUD-PRO-1000-cc-sd.png"}
+{"t": "2026-12-07T18:51:53", "woo": 60891, "event": "image_ok", "listing": 81943635, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ATV-Quad-BRC-MUD-PRO-1000-cc-sf.png"}
+{"t": "2026-12-07T18:51:54", "woo": 60891, "event": "image_ok", "listing": 81943635, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ATV-Quad-BRC-MUD-PRO-1000-ccs.png"}
+{"t": "2026-12-07T18:51:56", "woo": 60891, "event": "image_ok", "listing": 81943635, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ATV-Quad-BRC-MUD-PRO-1000-ccs-1.png"}
+{"t": "2026-12-07T18:51:57", "woo": 60891, "event": "image_ok", "listing": 81943635, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ATV_BRC_MUD_PRO_1000_webshop_1400x1400.jpg"}
+{"t": "2026-12-07T18:51:57", "woo": 60891, "event": "publish_response", "listing": 81943635, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "inactive"}}
+{"t": "2026-12-07T18:51:58", "woo": 60891, "event": "verify_pending", "listing": 81943635, "http": 200, "status": "inactive"}

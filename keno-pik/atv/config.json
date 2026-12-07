@@ -4,5 +4,6 @@
   "expect_username": "KPatvcentar",
   "sku_prefix": "KP",
   "city_id": 8,
-  "country_id": 49
+  "country_id": 49,
+  "expect_type": "shop"
 }
