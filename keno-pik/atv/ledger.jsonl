@@ -104,3 +104,4 @@
 {"t": "2026-12-08T13:43:37", "woo": 60892, "event": "image_ok", "listing": 81964731, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ATV_BRC_MUD_PRO_1000_webshop_1400x1400.jpg"}
 {"t": "2026-12-08T13:43:38", "woo": 60892, "event": "publish_response", "listing": 81964731, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "inactive"}}
 {"t": "2026-12-08T13:43:39", "woo": 60892, "event": "verify_pending", "listing": 81964731, "http": 200, "status": "inactive"}
+{"t": "2026-12-10T07:39:55", "woo": 60892, "event": "published_verified", "listing": 81964731, "napomena": "aktiviran rucno na olx.ba (49 kredita)"}
