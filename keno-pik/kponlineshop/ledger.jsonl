@@ -11,3 +11,98 @@
 {"t": "2026-12-19T09:30:54", "woo": 61178, "event": "image_ok", "listing": 82254580, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-28-at-15.43.25-4.jpeg"}
 {"t": "2026-12-19T09:30:54", "woo": 61178, "event": "publish_response", "listing": 82254580, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
 {"t": "2026-12-19T09:30:55", "woo": 61178, "event": "published_verified", "listing": 82254580}
+{"t": "2026-12-19T09:45:50", "woo": 61245, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 370, "city_id": 8, "country_id": 49, "title": "ATV QUAD Saidecar G9 Explorer 400cc - Orange Edition", "description": "(4023 znakova)", "price": 9500.0, "sku_number": "KP-61245"}}
+{"t": "2026-12-19T09:45:52", "woo": 61245, "event": "create_ok", "listing": 82255041}
+{"t": "2026-12-19T09:45:54", "woo": 61245, "event": "image_ok", "listing": 82255041, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ATV-KVAD-1.png"}
+{"t": "2026-12-19T09:45:56", "woo": 61245, "event": "image_ok", "listing": 82255041, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ATV-QUAD-400-kub.png"}
+{"t": "2026-12-19T09:45:57", "woo": 61245, "event": "image_ok", "listing": 82255041, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ATV-QUAD-1.png"}
+{"t": "2026-12-19T09:45:59", "woo": 61245, "event": "image_ok", "listing": 82255041, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ATV-BEST-400-cbm.png"}
+{"t": "2026-12-19T09:46:00", "woo": 61245, "event": "image_ok", "listing": 82255041, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ATV-QUAD-400-cc.png"}
+{"t": "2026-12-19T09:46:02", "woo": 61245, "event": "image_ok", "listing": 82255041, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ATV-QUAD-400-kubika.png"}
+{"t": "2026-12-19T09:46:03", "woo": 61245, "event": "image_ok", "listing": 82255041, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ATV-QUAD-400-sd.png"}
+{"t": "2026-12-19T09:46:04", "woo": 61245, "event": "publish_response", "listing": 82255041, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-19T09:46:05", "woo": 61245, "event": "published_verified", "listing": 82255041}
+{"t": "2026-12-19T09:46:05", "woo": 61246, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 370, "city_id": 8, "country_id": 49, "title": "ATV QUAD Saidecar G9 Explorer 400cc - Graphite Edition", "description": "(4041 znakova)", "price": 9500.0, "sku_number": "KP-61246"}}
+{"t": "2026-12-19T09:46:06", "woo": 61246, "event": "create_ok", "listing": 82255044}
+{"t": "2026-12-19T09:46:08", "woo": 61246, "event": "image_ok", "listing": 82255044, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ATV-QUAD-400-kub.png"}
+{"t": "2026-12-19T09:46:09", "woo": 61246, "event": "image_ok", "listing": 82255044, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ATV-QUAD-1.png"}
+{"t": "2026-12-19T09:46:11", "woo": 61246, "event": "image_ok", "listing": 82255044, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ATV-BEST-400-cbm.png"}
+{"t": "2026-12-19T09:46:12", "woo": 61246, "event": "image_ok", "listing": 82255044, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ATV-KVAD-1.png"}
+{"t": "2026-12-19T09:46:14", "woo": 61246, "event": "image_ok", "listing": 82255044, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ATV-QUAD-400-cc.png"}
+{"t": "2026-12-19T09:46:15", "woo": 61246, "event": "image_ok", "listing": 82255044, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ATV-QUAD-400-kubika.png"}
+{"t": "2026-12-19T09:46:17", "woo": 61246, "event": "image_ok", "listing": 82255044, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ATV-QUAD-400-sd.png"}
+{"t": "2026-12-19T09:46:17", "woo": 61246, "event": "publish_response", "listing": 82255044, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-19T09:46:18", "woo": 61246, "event": "published_verified", "listing": 82255044}
+{"t": "2026-12-19T09:46:18", "woo": 61164, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 370, "city_id": 8, "country_id": 49, "title": "ATV Quad Best Kids 125 ccm - Benzinski četverotočkaš", "description": "(2657 znakova)", "price": 2300.0, "sku_number": "KP-61164"}}
+{"t": "2026-12-19T09:46:19", "woo": 61164, "event": "create_ok", "listing": 82255047}
+{"t": "2026-12-19T09:46:22", "woo": 61164, "event": "image_ok", "listing": 82255047, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/Atv-quad-djeciji-2.png"}
+{"t": "2026-12-19T09:46:23", "woo": 61164, "event": "image_ok", "listing": 82255047, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ATV-QUAD-djeciji-3.png"}
+{"t": "2026-12-19T09:46:25", "woo": 61164, "event": "image_ok", "listing": 82255047, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/Atv-quad-djeciji.png"}
+{"t": "2026-12-19T09:46:26", "woo": 61164, "event": "image_ok", "listing": 82255047, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/Atv-quad-kids-djeciji.png"}
+{"t": "2026-12-19T09:46:27", "woo": 61164, "event": "image_ok", "listing": 82255047, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ATV-QUAD.png"}
+{"t": "2026-12-19T09:46:28", "woo": 61164, "event": "publish_response", "listing": 82255047, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-19T09:46:29", "woo": 61164, "event": "published_verified", "listing": 82255047}
+{"t": "2026-12-19T09:46:29", "woo": 60903, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 370, "city_id": 8, "country_id": 49, "title": "ATV Quad BRC MUD PRO 1000 cc - 92 KS, 4x4, 30\" točkovi", "description": "(5433 znakova)", "price": 22500.0, "sku_number": "KP-60903"}}
+{"t": "2026-12-19T09:46:30", "woo": 60903, "event": "create_ok", "listing": 82255048}
+{"t": "2026-12-19T09:46:32", "woo": 60903, "event": "image_ok", "listing": 82255048, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ATV-Quad-BRC-MUD-PRO-1000-ccm.png"}
+{"t": "2026-12-19T09:46:33", "woo": 60903, "event": "image_ok", "listing": 82255048, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ATV-Quad-BRC-MUD-PRO-1000-ccs.png"}
+{"t": "2026-12-19T09:46:35", "woo": 60903, "event": "image_ok", "listing": 82255048, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ATV-Quad-BRC-MUD-PRO-1000-cc-sf.png"}
+{"t": "2026-12-19T09:46:36", "woo": 60903, "event": "image_ok", "listing": 82255048, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ATV-Quad-BRC-MUD-PRO-1000-cc-fd.png"}
+{"t": "2026-12-19T09:46:38", "woo": 60903, "event": "image_ok", "listing": 82255048, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ATV_BRC_MUD_PRO_1000_webshop_1400x1400.jpg"}
+{"t": "2026-12-19T09:46:38", "woo": 60903, "event": "publish_response", "listing": 82255048, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-19T09:46:39", "woo": 60903, "event": "published_verified", "listing": 82255048}
+{"t": "2026-12-19T09:46:39", "woo": 61244, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 370, "city_id": 8, "country_id": 49, "title": "ATV Quad BRC MUD PRO 1000 cc - 92 KS, 4x4, EPS - Golden + Red", "description": "(5300 znakova)", "price": 22000.0, "sku_number": "KP-61244"}}
+{"t": "2026-12-19T09:46:40", "woo": 61244, "event": "create_ok", "listing": 82255050}
+{"t": "2026-12-19T09:46:42", "woo": 61244, "event": "image_ok", "listing": 82255050, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ATV-Quad-BRC-MUD-PRO-1000-cc.png"}
+{"t": "2026-12-19T09:46:44", "woo": 61244, "event": "image_ok", "listing": 82255050, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ATV-Quad-BRC-MUD-PRO-1000-cc-fd.png"}
+{"t": "2026-12-19T09:46:45", "woo": 61244, "event": "image_ok", "listing": 82255050, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ATV-Quad-BRC-MUD-PRO-1000-cc-sd.png"}
+{"t": "2026-12-19T09:46:47", "woo": 61244, "event": "image_ok", "listing": 82255050, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ATV-Quad-BRC-MUD-PRO-1000-cc-sf.png"}
+{"t": "2026-12-19T09:46:48", "woo": 61244, "event": "image_ok", "listing": 82255050, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ATV-Quad-BRC-MUD-PRO-1000-ccs.png"}
+{"t": "2026-12-19T09:46:49", "woo": 61244, "event": "image_ok", "listing": 82255050, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ATV-Quad-BRC-MUD-PRO-1000-ccs-1.png"}
+{"t": "2026-12-19T09:46:51", "woo": 61244, "event": "image_ok", "listing": 82255050, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ATV_BRC_MUD_PRO_1000_webshop_1400x1400.jpg"}
+{"t": "2026-12-19T09:46:51", "woo": 61244, "event": "publish_response", "listing": 82255050, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-19T09:46:52", "woo": 61244, "event": "published_verified", "listing": 82255050}
+{"t": "2026-12-19T09:46:52", "woo": 60889, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 370, "city_id": 8, "country_id": 49, "title": "ATV Quad BRC MUD PRO 1000 cc - 92 KS, 4x4, EPS - Grey + Red", "description": "(5298 znakova)", "price": 22000.0, "sku_number": "KP-60889"}}
+{"t": "2026-12-19T09:46:53", "woo": 60889, "event": "create_ok", "listing": 82255052}
+{"t": "2026-12-19T09:46:55", "woo": 60889, "event": "image_ok", "listing": 82255052, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ATV-Quad-BRC-MUD-PRO-1000-cc.png"}
+{"t": "2026-12-19T09:46:57", "woo": 60889, "event": "image_ok", "listing": 82255052, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ATV-Quad-BRC-MUD-PRO-1000-cc-fd.png"}
+{"t": "2026-12-19T09:46:58", "woo": 60889, "event": "image_ok", "listing": 82255052, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ATV-Quad-BRC-MUD-PRO-1000-cc-sd.png"}
+{"t": "2026-12-19T09:47:00", "woo": 60889, "event": "image_ok", "listing": 82255052, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ATV-Quad-BRC-MUD-PRO-1000-cc-sf.png"}
+{"t": "2026-12-19T09:47:01", "woo": 60889, "event": "image_ok", "listing": 82255052, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ATV-Quad-BRC-MUD-PRO-1000-ccs.png"}
+{"t": "2026-12-19T09:47:02", "woo": 60889, "event": "image_ok", "listing": 82255052, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ATV-Quad-BRC-MUD-PRO-1000-ccs-1.png"}
+{"t": "2026-12-19T09:47:04", "woo": 60889, "event": "image_ok", "listing": 82255052, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ATV_BRC_MUD_PRO_1000_webshop_1400x1400.jpg"}
+{"t": "2026-12-19T09:47:04", "woo": 60889, "event": "publish_response", "listing": 82255052, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-19T09:47:05", "woo": 60889, "event": "published_verified", "listing": 82255052}
+{"t": "2026-12-19T09:47:05", "woo": 60890, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 370, "city_id": 8, "country_id": 49, "title": "ATV Quad BRC MUD PRO 1000 cc - 92 KS, 4x4, EPS - Grey brown + Red", "description": "(5304 znakova)", "price": 22000.0, "sku_number": "KP-60890"}}
+{"t": "2026-12-19T09:47:06", "woo": 60890, "event": "create_ok", "listing": 82255054}
+{"t": "2026-12-19T09:47:08", "woo": 60890, "event": "image_ok", "listing": 82255054, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ATV-Quad-BRC-MUD-PRO-1000-cc.png"}
+{"t": "2026-12-19T09:47:10", "woo": 60890, "event": "image_ok", "listing": 82255054, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ATV-Quad-BRC-MUD-PRO-1000-cc-fd.png"}
+{"t": "2026-12-19T09:47:11", "woo": 60890, "event": "image_ok", "listing": 82255054, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ATV-Quad-BRC-MUD-PRO-1000-cc-sd.png"}
+{"t": "2026-12-19T09:47:12", "woo": 60890, "event": "image_ok", "listing": 82255054, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ATV-Quad-BRC-MUD-PRO-1000-cc-sf.png"}
+{"t": "2026-12-19T09:47:14", "woo": 60890, "event": "image_ok", "listing": 82255054, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ATV-Quad-BRC-MUD-PRO-1000-ccs.png"}
+{"t": "2026-12-19T09:47:15", "woo": 60890, "event": "image_ok", "listing": 82255054, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ATV-Quad-BRC-MUD-PRO-1000-ccs-1.png"}
+{"t": "2026-12-19T09:47:16", "woo": 60890, "event": "image_ok", "listing": 82255054, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ATV_BRC_MUD_PRO_1000_webshop_1400x1400.jpg"}
+{"t": "2026-12-19T09:47:17", "woo": 60890, "event": "publish_response", "listing": 82255054, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-19T09:47:18", "woo": 60890, "event": "published_verified", "listing": 82255054}
+{"t": "2026-12-19T09:47:18", "woo": 60891, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 370, "city_id": 8, "country_id": 49, "title": "ATV Quad BRC MUD PRO 1000 cc - 92 KS, 4x4, EPS - Black + Blue", "description": "(5300 znakova)", "price": 22000.0, "sku_number": "KP-60891"}}
+{"t": "2026-12-19T09:47:19", "woo": 60891, "event": "create_ok", "listing": 82255061}
+{"t": "2026-12-19T09:47:21", "woo": 60891, "event": "image_ok", "listing": 82255061, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ATV-Quad-BRC-MUD-PRO-1000-cc.png"}
+{"t": "2026-12-19T09:47:23", "woo": 60891, "event": "image_ok", "listing": 82255061, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ATV-Quad-BRC-MUD-PRO-1000-cc-fd.png"}
+{"t": "2026-12-19T09:47:24", "woo": 60891, "event": "image_ok", "listing": 82255061, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ATV-Quad-BRC-MUD-PRO-1000-cc-sd.png"}
+{"t": "2026-12-19T09:47:25", "woo": 60891, "event": "image_ok", "listing": 82255061, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ATV-Quad-BRC-MUD-PRO-1000-cc-sf.png"}
+{"t": "2026-12-19T09:47:27", "woo": 60891, "event": "image_ok", "listing": 82255061, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ATV-Quad-BRC-MUD-PRO-1000-ccs.png"}
+{"t": "2026-12-19T09:47:28", "woo": 60891, "event": "image_ok", "listing": 82255061, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ATV-Quad-BRC-MUD-PRO-1000-ccs-1.png"}
+{"t": "2026-12-19T09:47:29", "woo": 60891, "event": "image_ok", "listing": 82255061, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ATV_BRC_MUD_PRO_1000_webshop_1400x1400.jpg"}
+{"t": "2026-12-19T09:47:30", "woo": 60891, "event": "publish_response", "listing": 82255061, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-19T09:47:31", "woo": 60891, "event": "published_verified", "listing": 82255061}
+{"t": "2026-12-19T09:47:31", "woo": 60892, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 370, "city_id": 8, "country_id": 49, "title": "ATV Quad BRC MUD PRO 1000 cc - Flourescent green + Black", "description": "(5313 znakova)", "price": 22000.0, "sku_number": "KP-60892"}}
+{"t": "2026-12-19T09:47:32", "woo": 60892, "event": "create_ok", "listing": 82255068}
+{"t": "2026-12-19T09:47:34", "woo": 60892, "event": "image_ok", "listing": 82255068, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ATV-Quad-BRC-MUD-PRO-1000-cc.png"}
+{"t": "2026-12-19T09:47:35", "woo": 60892, "event": "image_ok", "listing": 82255068, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ATV-Quad-BRC-MUD-PRO-1000-cc-fd.png"}
+{"t": "2026-12-19T09:47:37", "woo": 60892, "event": "image_ok", "listing": 82255068, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ATV-Quad-BRC-MUD-PRO-1000-cc-sd.png"}
+{"t": "2026-12-19T09:47:38", "woo": 60892, "event": "image_ok", "listing": 82255068, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ATV-Quad-BRC-MUD-PRO-1000-cc-sf.png"}
+{"t": "2026-12-19T09:47:40", "woo": 60892, "event": "image_ok", "listing": 82255068, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ATV-Quad-BRC-MUD-PRO-1000-ccs.png"}
+{"t": "2026-12-19T09:47:41", "woo": 60892, "event": "image_ok", "listing": 82255068, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ATV-Quad-BRC-MUD-PRO-1000-ccs-1.png"}
+{"t": "2026-12-19T09:47:42", "woo": 60892, "event": "image_ok", "listing": 82255068, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ATV_BRC_MUD_PRO_1000_webshop_1400x1400.jpg"}
+{"t": "2026-12-19T09:47:43", "woo": 60892, "event": "publish_response", "listing": 82255068, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-19T09:47:44", "woo": 60892, "event": "published_verified", "listing": 82255068}
