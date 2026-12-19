@@ -66,10 +66,11 @@
       "dozvoljeno": "Vozila (shop kategorija 1, kao KPatvcentar)",
       "izvor": "eurogarden.ba (ATV)",
       "okruzenje": "ATVshop PIK sync",
-      "token": "NEMA - treba dodati",
+      "token": "radi (provjereno 19.12.2026)",
       "kod": "grana claude/beautiful-knuth-xym4h7 (sesija 'Jasminka · Euro Garden ATV')",
       "dnevnik": "-",
-      "sku": "-"
+      "sku": "-",
+      "napomena": "5 aktivnih vozila od limita 10"
     },
     {
       "vlasnik": "Jasminka",

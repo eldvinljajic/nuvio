@@ -8,7 +8,7 @@ Ovdje je spisak svih PIK (OLX.ba) naloga, ko ih vodi i kako se na njih objavljuj
 | Kenan | KPatvcentar | 4378503 | Bronze | Vozila (ATV) | kenopromet.ba (ATV) | KPatvcentar PIK sync | ✅ |
 | Kenan | KPonlineshop | 4368441 | Platinum | sve osim vozila i dijelova | obelix.ba (+ kvadovi) | Obelix PIK sync | ✅ |
 | Jasminka | Kerblshop | 2909151 | Platinum | široko | eurogarden.ba / nmshop.ba | Default (preimenovati u „Kerblshop PIK sync“) | ✅ provjeriti |
-| Jasminka | ATVShopBiH | 4373802 | Bronze | Vozila | eurogarden.ba (ATV) | ATVshop PIK sync | ❌ |
+| Jasminka | ATVShopBiH | 4373802 | Bronze | Vozila | eurogarden.ba (ATV) | ATVshop PIK sync | ✅ |
 | Jasminka | AutoshopX | 4331582 | Bronze | Dijelovi za vozila | ? | AutoshopX PIK sync | ✅ |
 
 ## Pravila
