@@ -1,0 +1,9 @@
+{
+  "naziv": "Keno Promet kvad -> PIK KPonlineshop (Obelix nalog, Platinum)",
+  "expect_user": 4368441,
+  "expect_username": "KPonlineshop",
+  "expect_type": "shop",
+  "sku_prefix": "KP",
+  "city_id": 8,
+  "country_id": 49
+}

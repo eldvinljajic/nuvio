@@ -1,0 +1,13 @@
+{"t": "2026-12-19T09:30:23", "woo": 61178, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2457, "city_id": 8, "country_id": 49, "attributes": [{"id": 6719, "value": "2026"}, {"id": 6722, "value": "0"}, {"id": 6723, "value": "125"}, {"id": 6720, "value": "Automatik"}, {"id": 6721, "value": "Zračno"}], "title": "ATV Quad Best Kids - 125 ccm", "description": "(2518 znakova)", "price": 2380.0, "sku_number": "KP-61178"}}
+{"t": "2026-12-19T09:30:24", "woo": 61178, "event": "create_rejected", "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Nije moguće objaviti oglas u ovoj kategoriji."}}}
+{"t": "2026-12-19T09:30:42", "woo": 61178, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 370, "city_id": 8, "country_id": 49, "title": "ATV Quad Best Kids - 125 ccm", "description": "(2606 znakova)", "price": 2380.0, "sku_number": "KP-61178"}}
+{"t": "2026-12-19T09:30:43", "woo": 61178, "event": "create_ok", "listing": 82254580}
+{"t": "2026-12-19T09:30:46", "woo": 61178, "event": "image_ok", "listing": 82254580, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/atv-quad-kids.png"}
+{"t": "2026-12-19T09:30:47", "woo": 61178, "event": "image_ok", "listing": 82254580, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-28-at-15.43.26-1.jpeg"}
+{"t": "2026-12-19T09:30:48", "woo": 61178, "event": "image_ok", "listing": 82254580, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-28-at-15.43.25.jpeg"}
+{"t": "2026-12-19T09:30:50", "woo": 61178, "event": "image_ok", "listing": 82254580, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-28-at-15.43.25-9.jpeg"}
+{"t": "2026-12-19T09:30:51", "woo": 61178, "event": "image_ok", "listing": 82254580, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-28-at-15.43.25-7.jpeg"}
+{"t": "2026-12-19T09:30:53", "woo": 61178, "event": "image_ok", "listing": 82254580, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-28-at-15.43.25-6.jpeg"}
+{"t": "2026-12-19T09:30:54", "woo": 61178, "event": "image_ok", "listing": 82254580, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-28-at-15.43.25-4.jpeg"}
+{"t": "2026-12-19T09:30:54", "woo": 61178, "event": "publish_response", "listing": 82254580, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-19T09:30:55", "woo": 61178, "event": "published_verified", "listing": 82254580}
