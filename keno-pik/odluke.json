@@ -32,7 +32,7 @@
   }
  },
  "kategorija": {
-  "_opis": "woo id -> [OLX kategorija, {atribut: vrijednost}]; ključ može biti i id varijante. Gume/zračnice za bicikl idu u 977 Gume za bicikle (veličina 18 nema na PIK-u -> Ostalo). 44570 BAR D1: opis kaže COB diode -> LED.",
+  "_opis": "woo id -> [OLX kategorija, {atribut: vrijednost}]; ključ može biti i id varijante. Gume/zračnice za bicikl idu u 977 Gume za bicikle (veličina 18 nema na PIK-u -> Ostalo). 44570 BAR D1: opis kaže COB diode -> LED. 61295/61296 (kofer i prikolica za ATV, 19.12.2026): KPAutoMotoShop, Dijelovi za vozila > Za motocikle > Ostalo za motocikle; nalog KPatvcentar ih ne prima.",
   "29387": [
    942,
    {
@@ -285,6 +285,14 @@
    {
     "2149": "LED"
    }
+  ],
+  "61296": [
+   960,
+   {}
+  ],
+  "61295": [
+   960,
+   {}
   ]
  }
 }

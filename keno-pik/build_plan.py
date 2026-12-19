@@ -73,11 +73,11 @@ for p,parent,variant in jobs:
     if p['type']=='variable': why='varijabilni - varijante nisu preuzete'
     elif not variant and names[norm(p['name'])]>1: why='isti naziv 2x na kenopromet.ba'
     elif not rule: why='Woo kategorija nije u mapi: '+', '.join(sorted(cats))
+    elif str(p['id']) in ODL['kategorija'] or str(parent['id']) in ODL['kategorija']:
+        cat,a=ODL['kategorija'].get(str(p['id'])) or ODL['kategorija'][str(parent['id'])]; attrs=[{'id':int(i),'value':v} for i,v in a.items()]
     elif rule[0]=='ATV':
         attrs=atv_attrs(parent['id']); cat=2457
         if not attrs: why='ATV: nema odluke za godište/mjenjač u odluke.json'
-    elif str(p['id']) in ODL['kategorija'] or str(parent['id']) in ODL['kategorija']:
-        cat,a=ODL['kategorija'].get(str(p['id'])) or ODL['kategorija'][str(parent['id'])]; attrs=[{'id':int(i),'value':v} for i,v in a.items()]
     else:
         cat=rule[1]; r=rule[2](t)
         if isinstance(r,str): why=r
