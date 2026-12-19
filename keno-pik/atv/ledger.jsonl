@@ -105,3 +105,18 @@
 {"t": "2026-12-08T13:43:38", "woo": 60892, "event": "publish_response", "listing": 81964731, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "inactive"}}
 {"t": "2026-12-08T13:43:39", "woo": 60892, "event": "verify_pending", "listing": 81964731, "http": 200, "status": "inactive"}
 {"t": "2026-12-10T07:39:55", "woo": 60892, "event": "published_verified", "listing": 81964731, "napomena": "aktiviran rucno na olx.ba (49 kredita)"}
+{"t": "2026-12-19T09:19:14", "woo": 61296, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 960, "city_id": 8, "country_id": 49, "title": "Prikolica za ATV 49 ccm", "description": "(503 znakova)", "price": 220.0, "sku_number": "KP-61296"}}
+{"t": "2026-12-19T09:19:15", "woo": 61296, "event": "create_rejected", "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Nije moguće objaviti oglas u ovoj kategoriji."}}}
+{"t": "2026-12-19T09:19:16", "woo": 61295, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 960, "city_id": 8, "country_id": 49, "title": "Zadnji kofer s naslonom za ATV 110, 125 i 150 ccm", "description": "(522 znakova)", "price": 270.0, "sku_number": "KP-61295"}}
+{"t": "2026-12-19T09:19:18", "woo": 61295, "event": "create_rejected", "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Nije moguće objaviti oglas u ovoj kategoriji."}}}
+{"t": "2026-12-19T09:19:27", "woo": 60891, "event": "published_verified", "listing": 81943635, "napomena": "aktiviran na olx.ba; provjera 19.12.2026 active"}
+{"t": "2026-12-19T09:19:27", "woo": 61245, "event": "published_verified", "listing": 81964691, "napomena": "aktiviran na olx.ba; provjera 19.12.2026 active"}
+{"t": "2026-12-19T09:19:27", "woo": 61246, "event": "published_verified", "listing": 81964700, "napomena": "aktiviran na olx.ba; provjera 19.12.2026 active"}
+{"t": "2026-12-19T09:19:27", "woo": 61178, "event": "published_verified", "listing": 81964703, "napomena": "aktiviran na olx.ba; provjera 19.12.2026 active"}
+{"t": "2026-12-19T09:19:27", "woo": 61164, "event": "published_verified", "listing": 81964706, "napomena": "aktiviran na olx.ba; provjera 19.12.2026 active"}
+{"t": "2026-12-19T09:19:27", "woo": 60903, "event": "published_verified", "listing": 81964708, "napomena": "aktiviran na olx.ba; provjera 19.12.2026 active"}
+{"t": "2026-12-19T09:19:27", "woo": 61244, "event": "published_verified", "listing": 81964716, "napomena": "aktiviran na olx.ba; provjera 19.12.2026 active"}
+{"t": "2026-12-19T09:19:27", "woo": 60889, "event": "published_verified", "listing": 81964721, "napomena": "aktiviran na olx.ba; provjera 19.12.2026 active"}
+{"t": "2026-12-19T09:19:27", "woo": 60890, "event": "published_verified", "listing": 81964724, "napomena": "aktiviran na olx.ba; provjera 19.12.2026 active"}
+{"t": "2026-12-19T09:19:27", "woo": 61296, "event": "hold", "razlog": "KPatvcentar je shop za Vozila; 960 Ostalo za motocikle odbijeno"}
+{"t": "2026-12-19T09:19:27", "woo": 61295, "event": "hold", "razlog": "KPatvcentar je shop za Vozila; 960 Ostalo za motocikle odbijeno"}
