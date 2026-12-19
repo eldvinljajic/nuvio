@@ -51,11 +51,12 @@
       "paket": "Platinum",
       "dozvoljeno": "siroko (Platinum)",
       "izvor": "eurogarden.ba / nmshop.ba",
-      "okruzenje": "Default (onaj sa eurogarden.ba i tokenom 'OLX Kerblshop API token') - preimenovati u 'Kerblshop PIK sync'",
-      "token": "spremljen (provjeriti)",
+      "okruzenje": "Kerblshop PIK sync",
+      "token": "radi (provjereno 19.12.2026)",
       "kod": "sesija 'Jasminka · Kerblshop – plugin kloniranje za PIK i OLX'",
       "dnevnik": "-",
-      "sku": "-"
+      "sku": "-",
+      "napomena": "4499 aktivnih oglasa, limit ostalo neogranicen; stari token je i u okruzenju Default (eurogarden.ba)"
     },
     {
       "vlasnik": "Jasminka",
