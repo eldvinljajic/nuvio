@@ -106,3 +106,27 @@
 {"t": "2026-12-19T09:47:42", "woo": 60892, "event": "image_ok", "listing": 82255068, "url": "https://kenopromet.ba/wp-content/uploads/2026/11/ATV_BRC_MUD_PRO_1000_webshop_1400x1400.jpg"}
 {"t": "2026-12-19T09:47:43", "woo": 60892, "event": "publish_response", "listing": 82255068, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
 {"t": "2026-12-19T09:47:44", "woo": 60892, "event": "published_verified", "listing": 82255068}
+{"t": "2026-12-19T09:55:05", "woo": 61296, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 960, "city_id": 8, "country_id": 49, "title": "Prikolica za ATV 49 ccm", "description": "(503 znakova)", "price": 220.0, "sku_number": "KP-61296"}}
+{"t": "2026-12-19T09:55:06", "woo": 61296, "event": "create_rejected", "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Nije moguće objaviti oglas u ovoj kategoriji."}}}
+{"t": "2026-12-19T09:55:08", "woo": 61295, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 960, "city_id": 8, "country_id": 49, "title": "Zadnji kofer s naslonom za ATV 110, 125 i 150 ccm", "description": "(522 znakova)", "price": 270.0, "sku_number": "KP-61295"}}
+{"t": "2026-12-19T09:55:09", "woo": 61295, "event": "create_rejected", "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Nije moguće objaviti oglas u ovoj kategoriji."}}}
+{"t": "2026-12-19T09:55:15", "woo": 61296, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 370, "city_id": 8, "country_id": 49, "title": "Prikolica za ATV 49 ccm", "description": "(503 znakova)", "price": 220.0, "sku_number": "KP-61296"}}
+{"t": "2026-12-19T09:55:17", "woo": 61296, "event": "create_ok", "listing": 82255323}
+{"t": "2026-12-19T09:55:19", "woo": 61296, "event": "image_ok", "listing": 82255323, "url": "https://kenopromet.ba/wp-content/uploads/2026/12/atv-prikolica-49-01.webp"}
+{"t": "2026-12-19T09:55:20", "woo": 61296, "event": "image_ok", "listing": 82255323, "url": "https://kenopromet.ba/wp-content/uploads/2026/12/atv-prikolica-49-02.webp"}
+{"t": "2026-12-19T09:55:21", "woo": 61296, "event": "image_ok", "listing": 82255323, "url": "https://kenopromet.ba/wp-content/uploads/2026/12/atv-prikolica-49-03.webp"}
+{"t": "2026-12-19T09:55:23", "woo": 61296, "event": "image_ok", "listing": 82255323, "url": "https://kenopromet.ba/wp-content/uploads/2026/12/atv-prikolica-49-04.webp"}
+{"t": "2026-12-19T09:55:24", "woo": 61296, "event": "image_ok", "listing": 82255323, "url": "https://kenopromet.ba/wp-content/uploads/2026/12/atv-prikolica-49-05.webp"}
+{"t": "2026-12-19T09:55:25", "woo": 61296, "event": "image_ok", "listing": 82255323, "url": "https://kenopromet.ba/wp-content/uploads/2026/12/atv-prikolica-49-06.webp"}
+{"t": "2026-12-19T09:55:26", "woo": 61296, "event": "publish_response", "listing": 82255323, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-19T09:55:27", "woo": 61296, "event": "published_verified", "listing": 82255323}
+{"t": "2026-12-19T09:55:28", "woo": 61295, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 370, "city_id": 8, "country_id": 49, "title": "Zadnji kofer s naslonom za ATV 110, 125 i 150 ccm", "description": "(522 znakova)", "price": 270.0, "sku_number": "KP-61295"}}
+{"t": "2026-12-19T09:55:30", "woo": 61295, "event": "create_ok", "listing": 82255327}
+{"t": "2026-12-19T09:55:32", "woo": 61295, "event": "image_ok", "listing": 82255327, "url": "https://kenopromet.ba/wp-content/uploads/2026/12/atv-kofer-110-125-150-01.webp"}
+{"t": "2026-12-19T09:55:33", "woo": 61295, "event": "image_ok", "listing": 82255327, "url": "https://kenopromet.ba/wp-content/uploads/2026/12/atv-kofer-110-125-150-02.webp"}
+{"t": "2026-12-19T09:55:34", "woo": 61295, "event": "image_ok", "listing": 82255327, "url": "https://kenopromet.ba/wp-content/uploads/2026/12/atv-kofer-110-125-150-03.webp"}
+{"t": "2026-12-19T09:55:35", "woo": 61295, "event": "image_ok", "listing": 82255327, "url": "https://kenopromet.ba/wp-content/uploads/2026/12/atv-kofer-110-125-150-04.webp"}
+{"t": "2026-12-19T09:55:36", "woo": 61295, "event": "image_ok", "listing": 82255327, "url": "https://kenopromet.ba/wp-content/uploads/2026/12/atv-kofer-110-125-150-05.webp"}
+{"t": "2026-12-19T09:55:38", "woo": 61295, "event": "image_ok", "listing": 82255327, "url": "https://kenopromet.ba/wp-content/uploads/2026/12/atv-kofer-110-125-150-06.webp"}
+{"t": "2026-12-19T09:55:38", "woo": 61295, "event": "publish_response", "listing": 82255327, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-19T09:55:39", "woo": 61295, "event": "published_verified", "listing": 82255327}
