@@ -72,7 +72,8 @@ by_sku={x['sku']:x['id'] for x in remote.values() if x['sku']}
 VEZE=json.load(open(D+'/veze_plugin.json'))['veze']
 def exists(wid,names):
     if str(wid) in VEZE: return 'veza iz plugina #%s'%VEZE[str(wid)][0]
-    if any(h['event'] in ('create_ok','published_verified','create_sent') for h in H.get(wid,[])): return 'dnevnik'
+    ev=[h['event'] for h in H.get(wid,[])]
+    if 'create_ok' in ev or 'published_verified' in ev or ('create_sent' in ev and ev.count('create_sent')>ev.count('create_rejected')): return 'dnevnik'  # odbijeno kreiranje (npr. dnevni limit) se smije ponoviti
     if '%s-%d'%(CFG['sku_prefix'],wid) in by_sku: return 'SKU #%s'%by_sku['%s-%d'%(CFG['sku_prefix'],wid)]
     for n in names:
         if by_title.get(norm(n)): return 'isti naziv #%s'%sorted(by_title[norm(n)])[0]
@@ -96,6 +97,7 @@ def pick_category(p):
         if n>=2 and n/tot>=0.6 and (best is None or tot<best[2]): best=(top,n,tot,html.unescape(c['name']))
     return best
 CATINFO={}
+RUCNO=json.load(open(D+'/rucno.json'))['proizvodi'] if os.path.exists(D+'/rucno.json') else {}
 def category_ok(cid):
     if cid in CATINFO: return CATINFO[cid]
     st,j=call('GET','/category/%d'%cid); d=(j.get('data') or j) if isinstance(j,dict) else {}
@@ -106,14 +108,14 @@ def category_ok(cid):
         nm=norm(at.get('display_name') or at.get('name') or '')
         opts=[(o.get('value') or o.get('name')) if isinstance(o,dict) else o for o in at.get('options') or []]
         if nm=='vrsta oglasa' and any(norm(str(o))=='prodaja' for o in opts): extra.append({'id':at['id'],'value':next(o for o in opts if norm(str(o))=='prodaja')})
-        elif at.get('required'): req.append(at.get('display_name') or at.get('name'))
+        elif at.get('required'): req.append((at.get('id'),at.get('display_name') or at.get('name')))
     why=None
     if st!=200: why='PIK kategorija %d nije procitana (HTTP %s)'%(cid,st)
     elif fee is None or str(fee) not in ('0','0.0','0.00'): why='kategorija %d ima naknadu (listing_fee=%s)'%(cid,fee)
     elif d.get('brand_required') or d.get('model_required'): why='kategorija %d trazi brend/model'%cid
-    elif req: why='kategorija %d trazi obavezna polja: %s'%(cid,', '.join(map(str,req)))
+    elif req: why='kategorija %d trazi obavezna polja: %s'%(cid,', '.join(str(n) for _,n in req))
     elif st2!=200: why='atributi kategorije %d nisu procitani'%cid
-    CATINFO[cid]=(why,extra,bool(j2.get('data')) if st2==200 else False); return CATINFO[cid]
+    CATINFO[cid]=(why,extra,bool(j2.get('data')) if st2==200 else False,req); return CATINFO[cid]
 
 # 6) plan
 EXCL_HARD=set(CFG['iskljuci_woo_kategorije']); names=Counter(norm(x['name']) for x in src if x.get('is_in_stock'))
@@ -150,11 +152,19 @@ for p,parent,variant,err in jobs:
     if not why and not variant and names[norm(parent['name'])]>1: why='isti naziv vise puta na eurogarden.ba'
     if not why and price<=0: why='cijena 0'
     if not why and not (p.get('images') or parent.get('images')): why='nema sliku'
-    if not why:
+    R=RUCNO.get(str(p['id'])) or (RUCNO.get(str(parent['id'])) if not variant or single_variant else None)
+    if not why and R:   # rucno istrazeno (rucno.json): kategorija i obavezna polja nadjeni u izvoru
+        cat=R['category_id']; why,extra,has_attrs,req=category_ok(cat)
+        given={a['id'] for a in R.get('attributes',[])}
+        if why and why.startswith('kategorija %d trazi obavezna polja'%cat):
+            miss=[n for i,n in req if i not in given]
+            why=('rucno.json: nedostaju obavezna polja: '+', '.join(map(str,miss))) if miss else None
+        extra=[a for a in extra if a['id'] not in given]+list(R.get('attributes',[]))
+    elif not why:
         b=pick_category(parent)
         if not b: why='PIK kategorija nije jednoznacna za Woo kategorije: '+', '.join(html.unescape(c['name']) for c in parent['categories'])
         else:
-            cat=b[0]; why,extra,has_attrs=category_ok(cat)
+            cat=b[0]; why,extra,has_attrs,_=category_ok(cat)
     if why: review.append({'woo':p['id'],'naziv':html.unescape(parent['name'])+(' / '+variant if variant and not single_variant else ''),'cijena':price,'razlog':why,'link':parent['permalink']}); continue
     desc=text(p.get('description')) or text(parent.get('description')) or text(parent.get('short_description')) or title
     if variant: desc=(variant if single_variant else 'Varijanta: '+variant)+'\n\n'+desc
@@ -172,7 +182,7 @@ n=0; rc=0; published=[]
 for job in sorted(plan,key=lambda j:-j['price']):
     woo=job['woo']; ev=[h['event'] for h in H.get(woo,[])]
     if 'published_verified' in ev or 'hold' in ev: continue
-    if 'create_sent' in ev and 'create_ok' not in ev and 'create_rejected' not in ev: print(woo,'NEPOZNAT ishod kreiranja - ne ponavljam'); continue
+    if 'create_ok' not in ev and ev.count('create_sent')>ev.count('create_rejected'): print(woo,'NEPOZNAT ishod kreiranja - ne ponavljam'); continue
     if n>=MAX: break
     body={'available':True,'listing_type':'sell','state':'new','category_id':job['category_id'],'city_id':city,'country_id':CFG['country_id'],
           'attributes':job['attributes'],'title':job['title'],'description':job['description'],'price':job['price'],'sku_number':'%s-%d'%(CFG['sku_prefix'],woo)}

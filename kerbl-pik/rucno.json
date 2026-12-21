@@ -1,0 +1,2910 @@
+{
+ "opis": "Rucno istrazeni proizvodi sa za-pregled.csv (21.12.2026). Kategorija i obavezna polja nadjeni u izvoru; sync.py ih koristi umjesto automatske mape.",
+ "proizvodi": {
+  "62469": {
+   "category_id": 799,
+   "attributes": [
+    {
+     "id": 7462,
+     "value": "Vrtne garniture"
+    }
+   ],
+   "naziv": "Vrtna garnitura Hampton – 5 dijelni set",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "61737": {
+   "category_id": 799,
+   "attributes": [
+    {
+     "id": 7462,
+     "value": "Vrtne garniture"
+    }
+   ],
+   "naziv": "Vrtni set Malibu Lounge – 4 dijelni set",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "61740": {
+   "category_id": 799,
+   "attributes": [
+    {
+     "id": 7462,
+     "value": "Vrtne garniture"
+    }
+   ],
+   "naziv": "Vrtni set Malibu Dining – 5-dijelna garnitura za 4 osobe",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "62450": {
+   "category_id": 799,
+   "attributes": [
+    {
+     "id": 7462,
+     "value": "Vrtne garniture"
+    }
+   ],
+   "naziv": "Vrtna garnitura Palmera",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "62436": {
+   "category_id": 799,
+   "attributes": [
+    {
+     "id": 7462,
+     "value": "Vrtne garniture"
+    }
+   ],
+   "naziv": "Vrtna garnitura Bella Vista",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "62445": {
+   "category_id": 799,
+   "attributes": [
+    {
+     "id": 7462,
+     "value": "Vrtne garniture"
+    }
+   ],
+   "naziv": "Vrtna garnitura Bellagio 6+1",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "56976": {
+   "category_id": 1097,
+   "attributes": [],
+   "naziv": "Tepih za silažu – zaštitni filc 500g/m2 / 8mx30m 500g",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "56975": {
+   "category_id": 1097,
+   "attributes": [],
+   "naziv": "Tepih za silažu – zaštitni filc 500g/m2 / 6mx30m 500g",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "43839": {
+   "category_id": 1097,
+   "attributes": [],
+   "naziv": "Pokrivač za rolo bale Protex Ulith / 18x25m",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "61700": {
+   "category_id": 799,
+   "attributes": [
+    {
+     "id": 7462,
+     "value": "Vrtne garniture"
+    }
+   ],
+   "naziv": "Vrtna garnitura Costa Verde 6+1",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "62456": {
+   "category_id": 799,
+   "attributes": [
+    {
+     "id": 7462,
+     "value": "Vrtne stolice"
+    }
+   ],
+   "naziv": "Vrtna fotelja za ljuljanje Malibu s tendom",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "29670": {
+   "category_id": 656,
+   "attributes": [],
+   "naziv": "Pojilica pašnjačka Kerbl / 1000l",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "43837": {
+   "category_id": 1097,
+   "attributes": [],
+   "naziv": "Pokrivač za rolo bale Protex Ulith / 13x25m",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "43836": {
+   "category_id": 1097,
+   "attributes": [],
+   "naziv": "Pokrivač za rolo bale Protex Ulith / 12x25m",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "60311": {
+   "category_id": 2529,
+   "attributes": [],
+   "naziv": "Električni skuter bicikl Urban X2",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "29669": {
+   "category_id": 656,
+   "attributes": [],
+   "naziv": "Pojilica pašnjačka Kerbl / 550l",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "56967": {
+   "category_id": 1097,
+   "attributes": [],
+   "naziv": "Pokrivač za rolo bale SimplTex 140g/m2 / 12x25m 140g/m2",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "53832": {
+   "category_id": 1097,
+   "attributes": [],
+   "naziv": "Pokrivač za rolo bale Protex Ulith / 10,4x25m",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "43835": {
+   "category_id": 1097,
+   "attributes": [],
+   "naziv": "Pokrivač za rolo bale Protex Ulith / 9.8x25m",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "55519": {
+   "category_id": 1739,
+   "attributes": [],
+   "naziv": "Kavez za perad pocinkovani / 8x3x2m",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "56965": {
+   "category_id": 1097,
+   "attributes": [],
+   "naziv": "Pokrivač za rolo bale SimplTex 140g/m2 / 9,8x25m 140g/m2",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "62465": {
+   "category_id": 799,
+   "attributes": [
+    {
+     "id": 7462,
+     "value": "Ostalo"
+    }
+   ],
+   "naziv": "Vrtna ležaljka Bali s podesivim naslonom",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "55518": {
+   "category_id": 1739,
+   "attributes": [],
+   "naziv": "Kavez za perad pocinkovani / 6x3x2m",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "61129": {
+   "category_id": 2417,
+   "attributes": [
+    {
+     "id": 6858,
+     "value": "Oprema za mljekarstvo"
+    }
+   ],
+   "naziv": "Seperator za mlijeko / 50L / h",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "61731": {
+   "category_id": 799,
+   "attributes": [
+    {
+     "id": 7462,
+     "value": "Ostalo"
+    }
+   ],
+   "naziv": "Ležaljka Costa Verde T614",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "61728": {
+   "category_id": 799,
+   "attributes": [
+    {
+     "id": 7462,
+     "value": "Vrtne garniture"
+    }
+   ],
+   "naziv": "Vrtni set Costa Verde 5 dijelni T612",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "61669": {
+   "category_id": 1166,
+   "attributes": [],
+   "naziv": "Vertikalna punilica za kobasice INOX 7L",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "62229": {
+   "category_id": 1166,
+   "attributes": [],
+   "naziv": "Horizontalna punilica za kobasice Inox 7L",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "61146": {
+   "category_id": 1739,
+   "attributes": [],
+   "naziv": "Kavez za perad pocinkovani / 4x3x2m",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "10800": {
+   "category_id": 1187,
+   "attributes": [
+    {
+     "id": 4013,
+     "value": "Kompresor"
+    },
+    {
+     "id": 3784,
+     "value": "Ostalo"
+    }
+   ],
+   "naziv": "Kompresor za zrak Tolsen / 50 L",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "61145": {
+   "category_id": 1739,
+   "attributes": [],
+   "naziv": "Kavez za perad pocinkovani / 3x3x2m",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "62228": {
+   "category_id": 1166,
+   "attributes": [],
+   "naziv": "Horizontalna punilica za kobasice Inox 5L",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "43834": {
+   "category_id": 1097,
+   "attributes": [],
+   "naziv": "Pokrivač za rolo bale Protex Ulith / 9.8x12.5m",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "61144": {
+   "category_id": 1739,
+   "attributes": [],
+   "naziv": "Kavez za perad pocinkovani / 2x3x2m",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "62363": {
+   "category_id": 859,
+   "attributes": [],
+   "naziv": "Fotelja okretna Lawrence",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "27868": {
+   "category_id": 1183,
+   "attributes": [
+    {
+     "id": 7536,
+     "value": "Mašine za čišćenje"
+    },
+    {
+     "id": 3795,
+     "value": "160"
+    }
+   ],
+   "naziv": "Visokotlačni perač Simplex 1808A",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "10799": {
+   "category_id": 1187,
+   "attributes": [
+    {
+     "id": 4013,
+     "value": "Kompresor"
+    },
+    {
+     "id": 3784,
+     "value": "Ostalo"
+    }
+   ],
+   "naziv": "Kompresor za zrak Tolsen / 24 L",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "55715": {
+   "category_id": 2417,
+   "attributes": [
+    {
+     "id": 6858,
+     "value": "Oprema za mljekarstvo"
+    }
+   ],
+   "naziv": "Bućkalica za maslac / 40 L",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "55714": {
+   "category_id": 2417,
+   "attributes": [
+    {
+     "id": 6858,
+     "value": "Oprema za mljekarstvo"
+    }
+   ],
+   "naziv": "Bućkalica za maslac / 20L",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "10819": {
+   "category_id": 1908,
+   "attributes": [
+    {
+     "id": 4151,
+     "value": "50"
+    },
+    {
+     "id": 4149,
+     "value": "1.9"
+    }
+   ],
+   "naziv": "Motorna pila Tolsen 2000 2.6HP",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "354": {
+   "category_id": 797,
+   "attributes": [
+    {
+     "id": 6782,
+     "value": "Trimeri za ogradu"
+    },
+    {
+     "id": 7279,
+     "value": "Električni"
+    }
+   ],
+   "naziv": "Motorna pila za živu ogradu",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "62467": {
+   "category_id": 799,
+   "attributes": [
+    {
+     "id": 7462,
+     "value": "Ostalo"
+    }
+   ],
+   "naziv": "Vrtna ležaljka Daytona s podesivim naslovom",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "55713": {
+   "category_id": 2417,
+   "attributes": [
+    {
+     "id": 6858,
+     "value": "Oprema za mljekarstvo"
+    }
+   ],
+   "naziv": "Bućkalica za maslac / 10 L",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "27863": {
+   "category_id": 1183,
+   "attributes": [
+    {
+     "id": 7536,
+     "value": "Mašine za čišćenje"
+    },
+    {
+     "id": 3795,
+     "value": "130"
+    }
+   ],
+   "naziv": "Visokotlačni perač Simplex M01503",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "49758": {
+   "category_id": 1725,
+   "attributes": [],
+   "naziv": "Drveno burence 3L 5L 10L 20L Hrastovo / 20L",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "61742": {
+   "category_id": 799,
+   "attributes": [
+    {
+     "id": 7462,
+     "value": "Ostalo"
+    }
+   ],
+   "naziv": "Vrtna ležaljka Miami s točkovima i podesivim naslonom",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "61678": {
+   "category_id": 1166,
+   "attributes": [],
+   "naziv": "Salamoreznica X Mas 190 mm – 200 W",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "62233": {
+   "category_id": 2633,
+   "attributes": [],
+   "naziv": "Aparat za vakumiranje hrane Dinamic",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "32190": {
+   "category_id": 881,
+   "attributes": [
+    {
+     "id": 6974,
+     "value": "Vanjska ograda"
+    }
+   ],
+   "naziv": "Mreža / ograda plastificirana Euro plus / 2.0M x 25M",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "62388": {
+   "category_id": 799,
+   "attributes": [
+    {
+     "id": 7462,
+     "value": "Vrtne stolice"
+    }
+   ],
+   "naziv": "Vrtna stolica Riviera s jastucima – 56 × 53 × 76 cm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "62235": {
+   "category_id": 2633,
+   "attributes": [],
+   "naziv": "Aparat za vakumiranje hrane Basic",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "32189": {
+   "category_id": 881,
+   "attributes": [
+    {
+     "id": 6974,
+     "value": "Vanjska ograda"
+    }
+   ],
+   "naziv": "Mreža / ograda plastificirana Euro plus / 1.8M x 25M",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "49757": {
+   "category_id": 1725,
+   "attributes": [],
+   "naziv": "Drveno burence 3L 5L 10L 20L Hrastovo / 10L",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "39830": {
+   "category_id": 2590,
+   "attributes": [
+    {
+     "id": 6949,
+     "value": "Ostalo"
+    }
+   ],
+   "naziv": "Ljestve čelične / 5 gazišta",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "19156": {
+   "category_id": 881,
+   "attributes": [
+    {
+     "id": 6974,
+     "value": "Vanjska ograda"
+    }
+   ],
+   "naziv": "Mreža / ograda plastificirana Euro plus / 1.5M x 25M",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "39829": {
+   "category_id": 2590,
+   "attributes": [
+    {
+     "id": 6949,
+     "value": "Ostalo"
+    }
+   ],
+   "naziv": "Ljestve čelične / 4 gazišta",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "62231": {
+   "category_id": 2633,
+   "attributes": [],
+   "naziv": "Aparat za vakumiranje hrane Compact 100W – 30,5 cm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "50002": {
+   "category_id": 881,
+   "attributes": [
+    {
+     "id": 6974,
+     "value": "Vanjska ograda"
+    }
+   ],
+   "naziv": "Mreža varena pvc / 12,7x12,7mm 1M 25M",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "19155": {
+   "category_id": 881,
+   "attributes": [
+    {
+     "id": 6974,
+     "value": "Vanjska ograda"
+    }
+   ],
+   "naziv": "Mreža / ograda plastificirana Euro plus / 1.2M x 25M",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "495": {
+   "category_id": 2590,
+   "attributes": [
+    {
+     "id": 6949,
+     "value": "Aluminijske"
+    }
+   ],
+   "naziv": "Aluminijske ljestve / 6+1",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "50003": {
+   "category_id": 881,
+   "attributes": [
+    {
+     "id": 6974,
+     "value": "Vanjska ograda"
+    }
+   ],
+   "naziv": "Mreža varena pvc / 14,7x14,7mm 1M 25M",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "11970": {
+   "category_id": 1187,
+   "attributes": [
+    {
+     "id": 4013,
+     "value": "Pumpa"
+    },
+    {
+     "id": 3784,
+     "value": "Za vodu"
+    }
+   ],
+   "naziv": "Potapajuća pumpa za prljavu vodu Simplex AQUA 750 – 750W, 12.000 L/h",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "609": {
+   "category_id": 1944,
+   "attributes": [
+    {
+     "id": 7663,
+     "value": "Bravarska"
+    }
+   ],
+   "naziv": "Stega profesionalna / 125 mm 5`",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "56105": {
+   "category_id": 2590,
+   "attributes": [
+    {
+     "id": 6949,
+     "value": "Aluminijske"
+    }
+   ],
+   "naziv": "Ljestve aluminijske jednodijelne / 10 gazišta",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "19154": {
+   "category_id": 881,
+   "attributes": [
+    {
+     "id": 6974,
+     "value": "Vanjska ograda"
+    }
+   ],
+   "naziv": "Mreža / ograda plastificirana Euro plus / 1.0M x 25M",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "19132": {
+   "category_id": 881,
+   "attributes": [
+    {
+     "id": 6974,
+     "value": "Vanjska ograda"
+    }
+   ],
+   "naziv": "Mreža Hexanet pocinčana / 1M x 50M 25mm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "14883": {
+   "category_id": 772,
+   "attributes": [],
+   "naziv": "Led reflektor COB RL / 200W",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "49756": {
+   "category_id": 1725,
+   "attributes": [],
+   "naziv": "Drveno burence 3L 5L 10L 20L Hrastovo / 5L",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "37510": {
+   "category_id": 750,
+   "attributes": [],
+   "naziv": "LED lampice novogodisnje / 100m 1000 lampica",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "26750": {
+   "category_id": 2590,
+   "attributes": [
+    {
+     "id": 6949,
+     "value": "Ostalo"
+    }
+   ],
+   "naziv": "Ljestve čelične / 3 gazišta",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "60711": {
+   "category_id": 1944,
+   "attributes": [
+    {
+     "id": 7663,
+     "value": "Bravarska"
+    }
+   ],
+   "naziv": "Stega profesionalna / 100 mm 4`",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "494": {
+   "category_id": 2590,
+   "attributes": [
+    {
+     "id": 6949,
+     "value": "Aluminijske"
+    }
+   ],
+   "naziv": "Aluminijske ljestve / 5+1",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "62503": {
+   "category_id": 799,
+   "attributes": [
+    {
+     "id": 7462,
+     "value": "Vrtne stolice"
+    }
+   ],
+   "naziv": "Vrtna stolica pletena Siena",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "49750": {
+   "category_id": 1725,
+   "attributes": [],
+   "naziv": "Drveno burence 3L 5L 10L 20L / 10L",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "19153": {
+   "category_id": 881,
+   "attributes": [
+    {
+     "id": 6974,
+     "value": "Vanjska ograda"
+    }
+   ],
+   "naziv": "Mreža / ograda plastificirana Euro plus / 0.8M x 25M",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "469": {
+   "category_id": 1098,
+   "attributes": [
+    {
+     "id": 4124,
+     "value": "Ostalo"
+    },
+    {
+     "id": 4125,
+     "value": "Prskalica"
+    }
+   ],
+   "naziv": "Akumulatorska prskalica Profi Simplex",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "56104": {
+   "category_id": 2590,
+   "attributes": [
+    {
+     "id": 6949,
+     "value": "Aluminijske"
+    }
+   ],
+   "naziv": "Ljestve aluminijske jednodijelne / 8 gazišta",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "49755": {
+   "category_id": 1725,
+   "attributes": [],
+   "naziv": "Drveno burence 3L 5L 10L 20L Hrastovo / 3L",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "11966": {
+   "category_id": 1187,
+   "attributes": [
+    {
+     "id": 4013,
+     "value": "Pumpa"
+    },
+    {
+     "id": 3784,
+     "value": "Za vodu"
+    }
+   ],
+   "naziv": "Potopna pumpa za prljavu vodu 400W",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "28355": {
+   "category_id": 2588,
+   "attributes": [
+    {
+     "id": 6948,
+     "value": "Svrdla"
+    }
+   ],
+   "naziv": "Svrdlo za zemlju – motorni bušač / 300mm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "493": {
+   "category_id": 2590,
+   "attributes": [
+    {
+     "id": 6949,
+     "value": "Aluminijske"
+    }
+   ],
+   "naziv": "Aluminijske ljestve / 4+1",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "62350": {
+   "category_id": 799,
+   "attributes": [
+    {
+     "id": 7462,
+     "value": "Ostalo"
+    }
+   ],
+   "naziv": "Vrtni sklopivi stol Costa Bianca 150 cm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "62346": {
+   "category_id": 1904,
+   "attributes": [
+    {
+     "id": 3764,
+     "value": "Ostalo"
+    },
+    {
+     "id": 3765,
+     "value": "Ručne"
+    }
+   ],
+   "naziv": "Ručna presa za voće 12L HM001",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "53456": {
+   "category_id": 750,
+   "attributes": [],
+   "naziv": "Dekorativni LED kamin bijeli Multicolor / 79 cm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "61133": {
+   "category_id": 750,
+   "attributes": [],
+   "naziv": "Dekorativni LED kamin MultiColor sa daljinskim upravljačem / 76 cm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "60947": {
+   "category_id": 881,
+   "attributes": [
+    {
+     "id": 6974,
+     "value": "Vanjska ograda"
+    }
+   ],
+   "naziv": "Mreža / ograda plastificirana Euro plus / 0.6M x 25M",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "62219": {
+   "category_id": 2563,
+   "attributes": [
+    {
+     "id": 6903,
+     "value": "Noževi"
+    }
+   ],
+   "naziv": "Nož za odvajanje mesa od rebara – Profi Line",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "49749": {
+   "category_id": 1725,
+   "attributes": [],
+   "naziv": "Drveno burence 3L 5L 10L 20L / 5L",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "26749": {
+   "category_id": 2590,
+   "attributes": [
+    {
+     "id": 6949,
+     "value": "Ostalo"
+    }
+   ],
+   "naziv": "Ljestve čelične / 2 gazišta",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "28354": {
+   "category_id": 2588,
+   "attributes": [
+    {
+     "id": 6948,
+     "value": "Svrdla"
+    }
+   ],
+   "naziv": "Svrdlo za zemlju – motorni bušač / 250mm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "492": {
+   "category_id": 2590,
+   "attributes": [
+    {
+     "id": 6949,
+     "value": "Aluminijske"
+    }
+   ],
+   "naziv": "Aluminijske ljestve / 3+1",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "10784": {
+   "category_id": 776,
+   "attributes": [],
+   "naziv": "Električni ventilator / 250 mm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "556": {
+   "category_id": 772,
+   "attributes": [],
+   "naziv": "LED reflektor sa senzorom / 50W",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "62222": {
+   "category_id": 1918,
+   "attributes": [],
+   "naziv": "Zaštitna mesarska pregača Bären 90×120 cm – bijela",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "49658": {
+   "category_id": 799,
+   "attributes": [
+    {
+     "id": 7462,
+     "value": "Ostalo"
+    }
+   ],
+   "naziv": "Stol sa staklom Ambia / 70 cm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "49748": {
+   "category_id": 1725,
+   "attributes": [],
+   "naziv": "Drveno burence 3L 5L 10L 20L / 3 L",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "43444": {
+   "category_id": 656,
+   "attributes": [],
+   "naziv": "Pojilica pašnjačka Kerbl / Ventil pojilice 220p",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "60698": {
+   "category_id": 2590,
+   "attributes": [
+    {
+     "id": 6949,
+     "value": "Aluminijske"
+    }
+   ],
+   "naziv": "Aluminijske ljestve / 2+1",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "62239": {
+   "category_id": 1166,
+   "attributes": [],
+   "naziv": "Ovitak iz kolagena / 20m 80",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "61158": {
+   "category_id": 746,
+   "attributes": [
+    {
+     "id": 7709,
+     "value": "Ostalo"
+    }
+   ],
+   "naziv": "Stalak za saksiju Nordic / L 30 cm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "58361": {
+   "category_id": 746,
+   "attributes": [
+    {
+     "id": 7709,
+     "value": "Ostalo"
+    }
+   ],
+   "naziv": "Stalak za saksiju Natural / L 30 cm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "14809": {
+   "category_id": 1166,
+   "attributes": [],
+   "naziv": "Mašina za meso / #32",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "10562": {
+   "category_id": 772,
+   "attributes": [],
+   "naziv": "LED reflektor expert / 50W",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "62385": {
+   "category_id": 881,
+   "attributes": [
+    {
+     "id": 6974,
+     "value": "Ostalo"
+    }
+   ],
+   "naziv": "Metalni vrtni rubnik za travnjak i gredice / 106x40 cm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "62271": {
+   "category_id": 1103,
+   "attributes": [],
+   "naziv": "Gurač lopata za snijeg SnowLine Titan 78",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "62238": {
+   "category_id": 1166,
+   "attributes": [],
+   "naziv": "Ovitak iz kolagena / 20m 75",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "53455": {
+   "category_id": 750,
+   "attributes": [],
+   "naziv": "Dekorativni LED kamin bijeli Multicolor / 59 cm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "60838": {
+   "category_id": 776,
+   "attributes": [],
+   "naziv": "Električni ventilator / 200 mm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "10163": {
+   "category_id": 2588,
+   "attributes": [
+    {
+     "id": 6948,
+     "value": "Svrdla"
+    }
+   ],
+   "naziv": "Svrdlo za zemlju – motorni bušač / 200mm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "47552": {
+   "category_id": 750,
+   "attributes": [],
+   "naziv": "Dekorativni LED kamin 60x10x20cm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "61132": {
+   "category_id": 750,
+   "attributes": [],
+   "naziv": "Dekorativni LED kamin MultiColor sa daljinskim upravljačem / 57 cm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "49657": {
+   "category_id": 799,
+   "attributes": [
+    {
+     "id": 7462,
+     "value": "Ostalo"
+    }
+   ],
+   "naziv": "Stol sa staklom Ambia / 60 cm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "61072": {
+   "category_id": 750,
+   "attributes": [],
+   "naziv": "LED lampice novogodisnje / 50m 500 lampica",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "14882": {
+   "category_id": 772,
+   "attributes": [],
+   "naziv": "Led reflektor COB RL / 100W",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "555": {
+   "category_id": 772,
+   "attributes": [],
+   "naziv": "LED reflektor sa senzorom / 30W",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "61157": {
+   "category_id": 746,
+   "attributes": [
+    {
+     "id": 7709,
+     "value": "Ostalo"
+    }
+   ],
+   "naziv": "Stalak za saksiju Nordic / M 25 cm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "58360": {
+   "category_id": 746,
+   "attributes": [
+    {
+     "id": 7709,
+     "value": "Ostalo"
+    }
+   ],
+   "naziv": "Stalak za saksiju Natural / M 25 cm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "11747": {
+   "category_id": 656,
+   "attributes": [],
+   "naziv": "Pregača za mužnju / 125x125 cm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "14808": {
+   "category_id": 1166,
+   "attributes": [],
+   "naziv": "Mašina za meso / #22",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "10561": {
+   "category_id": 772,
+   "attributes": [],
+   "naziv": "LED reflektor expert / 30W",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "60946": {
+   "category_id": 881,
+   "attributes": [
+    {
+     "id": 6974,
+     "value": "Vanjska ograda"
+    }
+   ],
+   "naziv": "Mreža / ograda plastificirana Euro plus / 1.2M x 10M",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "51206": {
+   "category_id": 791,
+   "attributes": [],
+   "naziv": "Metla od konjske dlake Kerbl / 60 cm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "40281": {
+   "category_id": 747,
+   "attributes": [],
+   "naziv": "Traka spojna za umjetnu travu / 30cm x 10m",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "32849": {
+   "category_id": 1840,
+   "attributes": [
+    {
+     "id": 2480,
+     "value": "Strujna"
+    }
+   ],
+   "naziv": "Pametni prekidač za svjetlo Wifi / 4 POL",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "27733": {
+   "category_id": 764,
+   "attributes": [],
+   "naziv": "Stolna lampa Balance – Heng lamp",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "19131": {
+   "category_id": 881,
+   "attributes": [
+    {
+     "id": 6974,
+     "value": "Vanjska ograda"
+    }
+   ],
+   "naziv": "Mreža Hexanet pocinčana / 1.2M x 10M 13mm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "10162": {
+   "category_id": 2588,
+   "attributes": [
+    {
+     "id": 6948,
+     "value": "Svrdla"
+    }
+   ],
+   "naziv": "Svrdlo za zemlju – motorni bušač / 150mm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "62027": {
+   "category_id": 656,
+   "attributes": [],
+   "naziv": "Hranilica sa automatom",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "60945": {
+   "category_id": 881,
+   "attributes": [
+    {
+     "id": 6974,
+     "value": "Vanjska ograda"
+    }
+   ],
+   "naziv": "Mreža / ograda plastificirana Euro plus / 1.0M x 10M",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "60821": {
+   "category_id": 2588,
+   "attributes": [
+    {
+     "id": 6948,
+     "value": "Svrdla"
+    }
+   ],
+   "naziv": "Svrdlo za zemlju – motorni bušač / 100mm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "60944": {
+   "category_id": 881,
+   "attributes": [
+    {
+     "id": 6974,
+     "value": "Vanjska ograda"
+    }
+   ],
+   "naziv": "Mreža / ograda plastificirana Euro plus / 0.8M x 10M",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "51205": {
+   "category_id": 791,
+   "attributes": [],
+   "naziv": "Metla od konjske dlake Kerbl / 50 cm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "51200": {
+   "category_id": 791,
+   "attributes": [],
+   "naziv": "Metla sa strugalicom Kerbl / 60 cm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "47539": {
+   "category_id": 750,
+   "attributes": [],
+   "naziv": "Led zavjesa sa lišćem – bršljen NEW / 3x3",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "11746": {
+   "category_id": 656,
+   "attributes": [],
+   "naziv": "Pregača za mužnju / 100x125 cm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "62001": {
+   "category_id": 1103,
+   "attributes": [],
+   "naziv": "Lopata aluminijska profi Kerbl",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "61156": {
+   "category_id": 746,
+   "attributes": [
+    {
+     "id": 7709,
+     "value": "Ostalo"
+    }
+   ],
+   "naziv": "Stalak za saksiju Nordic / S 20 cm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "58359": {
+   "category_id": 746,
+   "attributes": [
+    {
+     "id": 7709,
+     "value": "Ostalo"
+    }
+   ],
+   "naziv": "Stalak za saksiju Natural / S 20 cm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "32848": {
+   "category_id": 1840,
+   "attributes": [
+    {
+     "id": 2480,
+     "value": "Strujna"
+    }
+   ],
+   "naziv": "Pametni prekidač za svjetlo Wifi / 3 POL",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "544": {
+   "category_id": 772,
+   "attributes": [],
+   "naziv": "LED reflektor sa senzorom / 20W",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "60942": {
+   "category_id": 881,
+   "attributes": [
+    {
+     "id": 6974,
+     "value": "Vanjska ograda"
+    }
+   ],
+   "naziv": "Mreža Hexanet pocinčana / 1M x 10M 13mm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "32847": {
+   "category_id": 1840,
+   "attributes": [
+    {
+     "id": 2480,
+     "value": "Strujna"
+    }
+   ],
+   "naziv": "Pametni prekidač za svjetlo Wifi / 2 POL",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "11015": {
+   "category_id": 1125,
+   "attributes": [],
+   "naziv": "Libela vaservaga Industrial / 120 cm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "61685": {
+   "category_id": 1166,
+   "attributes": [],
+   "naziv": "Elastična mrežica za mesne proizvode R / 20/4R 50,",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "47538": {
+   "category_id": 750,
+   "attributes": [],
+   "naziv": "Led zavjesa sa lišćem – bršljen NEW / 2x3",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "32846": {
+   "category_id": 1840,
+   "attributes": [
+    {
+     "id": 2480,
+     "value": "Strujna"
+    }
+   ],
+   "naziv": "Pametni prekidač za svjetlo Wifi / 1 POL",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "60879": {
+   "category_id": 772,
+   "attributes": [],
+   "naziv": "Led reflektor COB RL / 50W",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "11745": {
+   "category_id": 656,
+   "attributes": [],
+   "naziv": "Pregača za mužnju / 80x120cm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "2760": {
+   "category_id": 1543,
+   "attributes": [],
+   "naziv": "Strugač / 50cm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "2070": {
+   "category_id": 1103,
+   "attributes": [],
+   "naziv": "Lopata aluminijska Kerbl",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "51204": {
+   "category_id": 791,
+   "attributes": [],
+   "naziv": "Metla od konjske dlake Kerbl / 40 cm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "51199": {
+   "category_id": 791,
+   "attributes": [],
+   "naziv": "Metla sa strugalicom Kerbl / 40 cm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "42028": {
+   "category_id": 664,
+   "attributes": [],
+   "naziv": "Pojilica za perad Premium / 11L",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "42023": {
+   "category_id": 664,
+   "attributes": [],
+   "naziv": "Hranilica za perad Premium / 12KG",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "11014": {
+   "category_id": 1125,
+   "attributes": [],
+   "naziv": "Libela vaservaga Industrial / 100 cm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "62226": {
+   "category_id": 1166,
+   "attributes": [],
+   "naziv": "Elastična mrežica za mesne proizvode R / 18/R4 50m",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "14807": {
+   "category_id": 1166,
+   "attributes": [],
+   "naziv": "Mašina za meso / #12",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "1493": {
+   "category_id": 1717,
+   "attributes": [],
+   "naziv": "Sajla za čišćenje odvoda / 9 mm 10 M",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "61721": {
+   "category_id": 772,
+   "attributes": [],
+   "naziv": "LED reflektor sa senzorom / 10W",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "62384": {
+   "category_id": 881,
+   "attributes": [
+    {
+     "id": 6974,
+     "value": "Ostalo"
+    }
+   ],
+   "naziv": "Metalni vrtni rubnik za travnjak i gredice / 106x24 cm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "43708": {
+   "category_id": 750,
+   "attributes": [],
+   "naziv": "Lampice Ramadan USB / 6m 40 sijalica",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "17871": {
+   "category_id": 2454,
+   "attributes": [
+    {
+     "id": 6699,
+     "value": "60"
+    },
+    {
+     "id": 6700,
+     "value": "0.38"
+    }
+   ],
+   "naziv": "Blender za voće i povrće",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "14806": {
+   "category_id": 1166,
+   "attributes": [],
+   "naziv": "Mašina za meso / #10",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "62244": {
+   "category_id": 2560,
+   "attributes": [],
+   "naziv": "Rebraste vrećice za vakumiranje hrane 20×24 cm / 25x35 cm 100 komada",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "62225": {
+   "category_id": 1166,
+   "attributes": [],
+   "naziv": "Elastična mrežica za mesne proizvode R / 16/4R 50m",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "60149": {
+   "category_id": 664,
+   "attributes": [],
+   "naziv": "Plastična podna rešetka za uzgoj peradi / Plastična podna rešetka 120x50 cm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "10107": {
+   "category_id": 2492,
+   "attributes": [
+    {
+     "id": 6784,
+     "value": "Za trimere"
+    },
+    {
+     "id": 7683,
+     "value": "Sječiva"
+    }
+   ],
+   "naziv": "Pila kružna sa lancem",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "61087": {
+   "category_id": 664,
+   "attributes": [],
+   "naziv": "Pojilica za perad Premium / 7L",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "42022": {
+   "category_id": 664,
+   "attributes": [],
+   "naziv": "Hranilica za perad Premium / 8KG",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "61083": {
+   "category_id": 747,
+   "attributes": [],
+   "naziv": "Traka spojna za umjetnu travu / 15cm x 10m",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "60148": {
+   "category_id": 664,
+   "attributes": [],
+   "naziv": "Plastična podna rešetka za uzgoj peradi / Plastična podna rešetka 100x50 cm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "61682": {
+   "category_id": 1166,
+   "attributes": [],
+   "naziv": "Kolageni ovitak KOKO – 25 komada / R 45 - 0,50m",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "61683": {
+   "category_id": 1166,
+   "attributes": [],
+   "naziv": "Kolageni ovitak KOKO – 25 komada / R50 - 0,50m",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "60871": {
+   "category_id": 1166,
+   "attributes": [],
+   "naziv": "Mašina za meso / #8",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "32785": {
+   "category_id": 747,
+   "attributes": [],
+   "naziv": "Umjetna trava 30mm / High",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "2759": {
+   "category_id": 1543,
+   "attributes": [],
+   "naziv": "Strugač / 30cm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "618": {
+   "category_id": 1944,
+   "attributes": [
+    {
+     "id": 7663,
+     "value": "Stolarska"
+    }
+   ],
+   "naziv": "Stega F Tolsen / 120x500 MM",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "46545": {
+   "category_id": 773,
+   "attributes": [],
+   "naziv": "Solarne lampice pahulja colour 100 LED 12m",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "53250": {
+   "category_id": 813,
+   "attributes": [],
+   "naziv": "Kuglasta brava od satiniranog nerđajućeg čelika – unutrašnja vrata",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "61681": {
+   "category_id": 1166,
+   "attributes": [],
+   "naziv": "Kolageni ovitak KOKO – 25 komada / R 40 - 0,50m",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "62383": {
+   "category_id": 881,
+   "attributes": [
+    {
+     "id": 6974,
+     "value": "Ostalo"
+    }
+   ],
+   "naziv": "Metalni vrtni rubnik za travnjak i gredice / 106x16 cm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "62243": {
+   "category_id": 2560,
+   "attributes": [],
+   "naziv": "Rebraste vrećice za vakumiranje hrane 20×24 cm / 20x30 cm 100 komada",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "617": {
+   "category_id": 1944,
+   "attributes": [
+    {
+     "id": 7663,
+     "value": "Stolarska"
+    }
+   ],
+   "naziv": "Stega F Tolsen / 120x300 MM",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "1492": {
+   "category_id": 1717,
+   "attributes": [],
+   "naziv": "Sajla za čišćenje odvoda / 9 mm 5 M",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "1485": {
+   "category_id": 1126,
+   "attributes": [
+    {
+     "id": 7553,
+     "value": "Ostali alati"
+    }
+   ],
+   "naziv": "Pištolj cjevasti industrial / 375 mm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "62242": {
+   "category_id": 2560,
+   "attributes": [],
+   "naziv": "Rebraste vrećice za vakumiranje hrane 20×24 cm / 20x24 cm 100 komada",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "46658": {
+   "category_id": 1840,
+   "attributes": [
+    {
+     "id": 2480,
+     "value": "Strujna"
+    }
+   ],
+   "naziv": "Prekidač za svjetlo L77 / L77 dvopolni crni",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "46659": {
+   "category_id": 1840,
+   "attributes": [
+    {
+     "id": 2480,
+     "value": "Strujna"
+    }
+   ],
+   "naziv": "Prekidač za svjetlo L77 / L77 dvopolni srebreni",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "1518": {
+   "category_id": 2090,
+   "attributes": [
+    {
+     "id": 5106,
+     "value": "Traka/Rolna"
+    }
+   ],
+   "naziv": "Metar tračni Tolsen / 50m",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "60150": {
+   "category_id": 664,
+   "attributes": [],
+   "naziv": "Plastična podna rešetka za uzgoj peradi / PVC nosač za podne rešetke 9cm 6m",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "43707": {
+   "category_id": 750,
+   "attributes": [],
+   "naziv": "Lampice Ramadan USB / 3m 20 sijalica",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "17820": {
+   "category_id": 803,
+   "attributes": [],
+   "naziv": "Makaze za travu",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "1484": {
+   "category_id": 1126,
+   "attributes": [
+    {
+     "id": 7553,
+     "value": "Ostali alati"
+    }
+   ],
+   "naziv": "Pištolj cjevasti industrial / 225 mm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "62353": {
+   "category_id": 799,
+   "attributes": [
+    {
+     "id": 7462,
+     "value": "Vrtne stolice"
+    }
+   ],
+   "naziv": "Plastična hoklica stolica",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "274": {
+   "category_id": 2492,
+   "attributes": [
+    {
+     "id": 6784,
+     "value": "Za trimere"
+    },
+    {
+     "id": 7683,
+     "value": "Glava za trimere"
+    }
+   ],
+   "naziv": "Glava za trimer Easy Load siva",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "2758": {
+   "category_id": 1543,
+   "attributes": [],
+   "naziv": "Strugač / 15cm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "1474": {
+   "category_id": 2090,
+   "attributes": [
+    {
+     "id": 5106,
+     "value": "Traka/Rolna"
+    }
+   ],
+   "naziv": "Metar tračni Tolsen / 30m",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "46656": {
+   "category_id": 1840,
+   "attributes": [
+    {
+     "id": 2480,
+     "value": "Strujna"
+    }
+   ],
+   "naziv": "Prekidač za svjetlo L77 / L77 jednopolni izmjenični crni",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "46657": {
+   "category_id": 1840,
+   "attributes": [
+    {
+     "id": 2480,
+     "value": "Strujna"
+    }
+   ],
+   "naziv": "Prekidač za svjetlo L77 / L77 jednopolni izmjenični srebreni",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "29425": {
+   "category_id": 794,
+   "attributes": [],
+   "naziv": "Četka za čišćenje dimnjaka / 180mm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "48943": {
+   "category_id": 2090,
+   "attributes": [
+    {
+     "id": 5106,
+     "value": "Traka/Rolna"
+    }
+   ],
+   "naziv": "Metar Industrial Tolsen / 8M",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "46654": {
+   "category_id": 1840,
+   "attributes": [
+    {
+     "id": 2480,
+     "value": "Strujna"
+    }
+   ],
+   "naziv": "Prekidač za svjetlo L77 / L77 jednopolni crni",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "46655": {
+   "category_id": 1840,
+   "attributes": [
+    {
+     "id": 2480,
+     "value": "Strujna"
+    }
+   ],
+   "naziv": "Prekidač za svjetlo L77 / L77 jednopolni srebreni",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "32164": {
+   "category_id": 803,
+   "attributes": [],
+   "naziv": "Agril folija – agrotekstil – paučina / 3,2x10m",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "62338": {
+   "category_id": 881,
+   "attributes": [
+    {
+     "id": 6974,
+     "value": "Ostalo"
+    }
+   ],
+   "naziv": "Metalni T-stub za ogradu / 183 cm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "41367": {
+   "category_id": 881,
+   "attributes": [
+    {
+     "id": 6974,
+     "value": "Vanjska ograda"
+    }
+   ],
+   "naziv": "Ograda vrtna PVC rolna / 20 cm 9m",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "29424": {
+   "category_id": 794,
+   "attributes": [],
+   "naziv": "Četka za čišćenje dimnjaka / 150mm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "25496": {
+   "category_id": 2632,
+   "attributes": [],
+   "naziv": "Traka čičak obostrana / 30 mm 5m",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "32783": {
+   "category_id": 747,
+   "attributes": [],
+   "naziv": "Umjetna trava 30mm / Ordinary",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "1473": {
+   "category_id": 2090,
+   "attributes": [
+    {
+     "id": 5106,
+     "value": "Traka/Rolna"
+    }
+   ],
+   "naziv": "Metar tračni Tolsen / 20m",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "268": {
+   "category_id": 2492,
+   "attributes": [
+    {
+     "id": 6784,
+     "value": "Za trimere"
+    },
+    {
+     "id": 7683,
+     "value": "Glava za trimere"
+    }
+   ],
+   "naziv": "Glava za trimer Garden Load & Go zelena",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "15138": {
+   "category_id": 1953,
+   "attributes": [
+    {
+     "id": 4675,
+     "value": "Za željezo"
+    },
+    {
+     "id": 4676,
+     "value": "151"
+    },
+    {
+     "id": 4677,
+     "value": "12.5"
+    }
+   ],
+   "naziv": "Borer za metal HSS / 12.5x151 mm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "15139": {
+   "category_id": 1953,
+   "attributes": [
+    {
+     "id": 4675,
+     "value": "Za željezo"
+    },
+    {
+     "id": 4676,
+     "value": "151"
+    },
+    {
+     "id": 4677,
+     "value": "13"
+    }
+   ],
+   "naziv": "Borer za metal HSS / 13x151 mm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "32163": {
+   "category_id": 803,
+   "attributes": [],
+   "naziv": "Agril folija – agrotekstil – paučina / 2,4x10m",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "15137": {
+   "category_id": 1953,
+   "attributes": [
+    {
+     "id": 4675,
+     "value": "Za željezo"
+    },
+    {
+     "id": 4676,
+     "value": "151"
+    },
+    {
+     "id": 4677,
+     "value": "12.0"
+    }
+   ],
+   "naziv": "Borer za metal HSS / 12.0 x 151 mm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "62337": {
+   "category_id": 881,
+   "attributes": [
+    {
+     "id": 6974,
+     "value": "Ostalo"
+    }
+   ],
+   "naziv": "Metalni T-stub za ogradu / 152 cm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "15136": {
+   "category_id": 1953,
+   "attributes": [
+    {
+     "id": 4675,
+     "value": "Za željezo"
+    },
+    {
+     "id": 4676,
+     "value": "142"
+    },
+    {
+     "id": 4677,
+     "value": "11.5"
+    }
+   ],
+   "naziv": "Borer za metal HSS / 11.5x142 mm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "616": {
+   "category_id": 1944,
+   "attributes": [
+    {
+     "id": 7663,
+     "value": "Stolarska"
+    }
+   ],
+   "naziv": "Stega F Tolsen / 50x250 MM",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "61103": {
+   "category_id": 2090,
+   "attributes": [
+    {
+     "id": 5106,
+     "value": "Traka/Rolna"
+    }
+   ],
+   "naziv": "Metar Industrial Tolsen / 5M",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "29423": {
+   "category_id": 794,
+   "attributes": [],
+   "naziv": "Četka za čišćenje dimnjaka / 125mm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "10061": {
+   "category_id": 2492,
+   "attributes": [
+    {
+     "id": 6784,
+     "value": "Za trimere"
+    },
+    {
+     "id": 7683,
+     "value": "Glava za trimere"
+    }
+   ],
+   "naziv": "Glava za trimer Swift Load",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "15135": {
+   "category_id": 1953,
+   "attributes": [
+    {
+     "id": 4675,
+     "value": "Za željezo"
+    },
+    {
+     "id": 4676,
+     "value": "142"
+    },
+    {
+     "id": 4677,
+     "value": "11.0"
+    }
+   ],
+   "naziv": "Borer za metal HSS / 11.0x142 mm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "1507": {
+   "category_id": 2652,
+   "attributes": [
+    {
+     "id": 7008,
+     "value": "PVC"
+    }
+   ],
+   "naziv": "Plastične vezice / 4.8×300 mm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "60714": {
+   "category_id": 1944,
+   "attributes": [
+    {
+     "id": 7663,
+     "value": "Stolarska"
+    }
+   ],
+   "naziv": "Stega F Tolsen / 50x150 MM",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "50023": {
+   "category_id": 881,
+   "attributes": [
+    {
+     "id": 6974,
+     "value": "Vanjska ograda"
+    }
+   ],
+   "naziv": "Mreža aluminijska 16×14 / 16x14mm x1,5m",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "48017": {
+   "category_id": 664,
+   "attributes": [],
+   "naziv": "Pojilica za kantu – perad12,5 cm / Kroner za bušenje rupa na kanti",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "46671": {
+   "category_id": 1840,
+   "attributes": [
+    {
+     "id": 2480,
+     "value": "Strujna"
+    }
+   ],
+   "naziv": "Prekidač Z6 / Dvopolni",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "29422": {
+   "category_id": 794,
+   "attributes": [],
+   "naziv": "Četka za čišćenje dimnjaka / 100mm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "60976": {
+   "category_id": 2632,
+   "attributes": [],
+   "naziv": "Traka čičak obostrana / 20 mm 5m",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "24019": {
+   "category_id": 769,
+   "attributes": [],
+   "naziv": "LED panel ugradbeni clear / 5w kvadratni",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "62079": {
+   "category_id": 2137,
+   "attributes": [
+    {
+     "id": 7421,
+     "value": "Bušilica"
+    }
+   ],
+   "naziv": "Glava za bušilicu metalna",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "61086": {
+   "category_id": 881,
+   "attributes": [
+    {
+     "id": 6974,
+     "value": "Vanjska ograda"
+    }
+   ],
+   "naziv": "Ograda vrtna PVC rolna / 10 cm 9m",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "32162": {
+   "category_id": 803,
+   "attributes": [],
+   "naziv": "Agril folija – agrotekstil – paučina / 1,6x10m",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "29421": {
+   "category_id": 794,
+   "attributes": [],
+   "naziv": "Četka za čišćenje dimnjaka / 80mm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "15134": {
+   "category_id": 1953,
+   "attributes": [
+    {
+     "id": 4675,
+     "value": "Za željezo"
+    },
+    {
+     "id": 4676,
+     "value": "133"
+    },
+    {
+     "id": 4677,
+     "value": "10.0"
+    }
+   ],
+   "naziv": "Borer za metal HSS / 10.0x133 mm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "60963": {
+   "category_id": 769,
+   "attributes": [],
+   "naziv": "LED panel ugradbeni clear / 5W okrugli",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "50022": {
+   "category_id": 881,
+   "attributes": [
+    {
+     "id": 6974,
+     "value": "Vanjska ograda"
+    }
+   ],
+   "naziv": "Mreža aluminijska 16×14 / 16x14mmx1,2m",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "49093": {
+   "category_id": 2632,
+   "attributes": [],
+   "naziv": "Traka za plasteničku foliju / 10 cm x 9m",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "46670": {
+   "category_id": 1840,
+   "attributes": [
+    {
+     "id": 2480,
+     "value": "Strujna"
+    }
+   ],
+   "naziv": "Prekidač Z6 / Jednopolni",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "28015": {
+   "category_id": 803,
+   "attributes": [],
+   "naziv": "Grablje metalne 14 zuba / 3.00 mm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "15133": {
+   "category_id": 1953,
+   "attributes": [
+    {
+     "id": 4675,
+     "value": "Za željezo"
+    },
+    {
+     "id": 4676,
+     "value": "125"
+    },
+    {
+     "id": 4677,
+     "value": "9.5"
+    }
+   ],
+   "naziv": "Borer za metal HSS / 9.5x 125 mm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "61686": {
+   "category_id": 2563,
+   "attributes": [
+    {
+     "id": 6903,
+     "value": "Noževi"
+    }
+   ],
+   "naziv": "Nož Arcos Nova 100mm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "15132": {
+   "category_id": 1953,
+   "attributes": [
+    {
+     "id": 4675,
+     "value": "Za željezo"
+    },
+    {
+     "id": 4676,
+     "value": "125"
+    },
+    {
+     "id": 4677,
+     "value": "9.0"
+    }
+   ],
+   "naziv": "Borer za metal HSS / 9.0x125 mm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "1433": {
+   "category_id": 1126,
+   "attributes": [
+    {
+     "id": 7553,
+     "value": "Ostali alati"
+    }
+   ],
+   "naziv": "Špic zidarski sa gumom / 16×250 mm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "61127": {
+   "category_id": 881,
+   "attributes": [
+    {
+     "id": 6974,
+     "value": "Vanjska ograda"
+    }
+   ],
+   "naziv": "Mreža aluminijska 16×14 / 16x14mmx1m",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "29420": {
+   "category_id": 794,
+   "attributes": [],
+   "naziv": "Četka za čišćenje dimnjaka / 50mm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "28014": {
+   "category_id": 803,
+   "attributes": [],
+   "naziv": "Grablje metalne 14 zuba / 2.0 mm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "306": {
+   "category_id": 2492,
+   "attributes": [
+    {
+     "id": 6784,
+     "value": "Za trimere"
+    },
+    {
+     "id": 7683,
+     "value": "Ostalo"
+    }
+   ],
+   "naziv": "Razvodnik zraka trimera",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "53214": {
+   "category_id": 2090,
+   "attributes": [
+    {
+     "id": 5106,
+     "value": "Traka/Rolna"
+    }
+   ],
+   "naziv": "Metar Industrial Tolsen / 3M",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "46636": {
+   "category_id": 1840,
+   "attributes": [
+    {
+     "id": 2480,
+     "value": "Strujna"
+    }
+   ],
+   "naziv": "Prekidač za svjetlo Genius / dvopolni izmjenični crni",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "46639": {
+   "category_id": 1840,
+   "attributes": [
+    {
+     "id": 2480,
+     "value": "Strujna"
+    }
+   ],
+   "naziv": "Prekidač za svjetlo Genius / dvopolni izmjenični sivi",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "29419": {
+   "category_id": 794,
+   "attributes": [],
+   "naziv": "Četka za čišćenje dimnjaka / 40mm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "46635": {
+   "category_id": 1840,
+   "attributes": [
+    {
+     "id": 2480,
+     "value": "Strujna"
+    }
+   ],
+   "naziv": "Prekidač za svjetlo Genius / dvopolni crni",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "46640": {
+   "category_id": 1840,
+   "attributes": [
+    {
+     "id": 2480,
+     "value": "Strujna"
+    }
+   ],
+   "naziv": "Prekidač za svjetlo Genius / dvopolni sivi",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "1508": {
+   "category_id": 2652,
+   "attributes": [
+    {
+     "id": 7008,
+     "value": "PVC"
+    }
+   ],
+   "naziv": "Plastične vezice / 3.6×200 mm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "40677": {
+   "category_id": 881,
+   "attributes": [
+    {
+     "id": 6974,
+     "value": "Vanjska ograda"
+    }
+   ],
+   "naziv": "Ograda za vrt pvc zid 45×29,5 cm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "40669": {
+   "category_id": 881,
+   "attributes": [
+    {
+     "id": 6974,
+     "value": "Vanjska ograda"
+    }
+   ],
+   "naziv": "Ograda za vrt PVC T Big 73×23 cm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "46633": {
+   "category_id": 1840,
+   "attributes": [
+    {
+     "id": 2480,
+     "value": "Strujna"
+    }
+   ],
+   "naziv": "Prekidač za svjetlo Genius / Jednopolni crni",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "46634": {
+   "category_id": 1840,
+   "attributes": [
+    {
+     "id": 2480,
+     "value": "Strujna"
+    }
+   ],
+   "naziv": "Prekidač za svjetlo Genius / jednopolni izmjenični crni",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "1408": {
+   "category_id": 1837,
+   "attributes": [
+    {
+     "id": 7655,
+     "value": "Ostalo"
+    }
+   ],
+   "naziv": "Držač bitova sa magnetom",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "730": {
+   "category_id": 2533,
+   "attributes": [],
+   "naziv": "Odvijač Tolsen / 8.0x150 mm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "61033": {
+   "category_id": 794,
+   "attributes": [],
+   "naziv": "Četka za čišćenje dimnjaka / 30mm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "15131": {
+   "category_id": 1953,
+   "attributes": [
+    {
+     "id": 4675,
+     "value": "Za željezo"
+    },
+    {
+     "id": 4676,
+     "value": "117"
+    },
+    {
+     "id": 4677,
+     "value": "8.0"
+    }
+   ],
+   "naziv": "Borer za metal HSS / 8.0x117 mm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "49092": {
+   "category_id": 2632,
+   "attributes": [],
+   "naziv": "Traka za plasteničku foliju / 4.8 cm x 9m",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "46637": {
+   "category_id": 1840,
+   "attributes": [
+    {
+     "id": 2480,
+     "value": "Strujna"
+    }
+   ],
+   "naziv": "Prekidač za svjetlo Genius / jednopolni sivi",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "46638": {
+   "category_id": 1840,
+   "attributes": [
+    {
+     "id": 2480,
+     "value": "Strujna"
+    }
+   ],
+   "naziv": "Prekidač za svjetlo Genius / jednopolni izmjenični sivi",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "15130": {
+   "category_id": 1953,
+   "attributes": [
+    {
+     "id": 4675,
+     "value": "Za željezo"
+    },
+    {
+     "id": 4676,
+     "value": "109"
+    },
+    {
+     "id": 4677,
+     "value": "7.5"
+    }
+   ],
+   "naziv": "Borer za metal HSS / 7.5x109 mm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "729": {
+   "category_id": 2533,
+   "attributes": [],
+   "naziv": "Odvijač Tolsen / 6.5x150 mm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "25555": {
+   "category_id": 656,
+   "attributes": [],
+   "naziv": "Elektrošoker ručni",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "15129": {
+   "category_id": 1953,
+   "attributes": [
+    {
+     "id": 4675,
+     "value": "Za željezo"
+    },
+    {
+     "id": 4676,
+     "value": "109"
+    },
+    {
+     "id": 4677,
+     "value": "7.0"
+    }
+   ],
+   "naziv": "Borer za metal HSS / 7.0 x 109 mm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "54678": {
+   "category_id": 803,
+   "attributes": [],
+   "naziv": "Štap za biljke – Kolac za paradajz / 2,0m",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "61032": {
+   "category_id": 794,
+   "attributes": [],
+   "naziv": "Četka za čišćenje dimnjaka / 10mm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "905": {
+   "category_id": 2533,
+   "attributes": [],
+   "naziv": "Set preciznih odvijača 6 dijelni",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "61108": {
+   "category_id": 803,
+   "attributes": [],
+   "naziv": "Štap za biljke – Kolac za paradajz / 1,8m",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "48016": {
+   "category_id": 664,
+   "attributes": [],
+   "naziv": "Pojilica za kantu – perad12,5 cm / Pojilica za kantu 12,5 cm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "15128": {
+   "category_id": 1953,
+   "attributes": [
+    {
+     "id": 4675,
+     "value": "Za željezo"
+    },
+    {
+     "id": 4676,
+     "value": "101"
+    },
+    {
+     "id": 4677,
+     "value": "6.5"
+    }
+   ],
+   "naziv": "Borer za metal HSS / 6.5 x 101 mm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "62126": {
+   "category_id": 2533,
+   "attributes": [],
+   "naziv": "Odvijač Tolsen / 5.5x100 mm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "61107": {
+   "category_id": 803,
+   "attributes": [],
+   "naziv": "Štap za biljke – Kolac za paradajz / 1,5m",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "15127": {
+   "category_id": 1953,
+   "attributes": [
+    {
+     "id": 4675,
+     "value": "Za željezo"
+    },
+    {
+     "id": 4676,
+     "value": "93"
+    },
+    {
+     "id": 4677,
+     "value": "5.5"
+    }
+   ],
+   "naziv": "Borer za metal HSS / 5.5x93 mm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "61106": {
+   "category_id": 803,
+   "attributes": [],
+   "naziv": "Štap za biljke – Kolac za paradajz / 1,2m",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "15126": {
+   "category_id": 1953,
+   "attributes": [
+    {
+     "id": 4675,
+     "value": "Za željezo"
+    },
+    {
+     "id": 4676,
+     "value": "85"
+    },
+    {
+     "id": 4677,
+     "value": "5.0"
+    }
+   ],
+   "naziv": "Borer za metal HSS / 5.0x85 mm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "62125": {
+   "category_id": 2533,
+   "attributes": [],
+   "naziv": "Odvijač Tolsen / 3.0x75 mm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "61677": {
+   "category_id": 1166,
+   "attributes": [],
+   "naziv": "Kuka inox za meso / 5x120mm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "15125": {
+   "category_id": 1953,
+   "attributes": [
+    {
+     "id": 4675,
+     "value": "Za željezo"
+    },
+    {
+     "id": 4676,
+     "value": "80"
+    },
+    {
+     "id": 4677,
+     "value": "4.5"
+    }
+   ],
+   "naziv": "Borer za metal HSS / 4.5x 80 mm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "61676": {
+   "category_id": 1166,
+   "attributes": [],
+   "naziv": "Kuka inox za meso / 4x100mm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "15124": {
+   "category_id": 1953,
+   "attributes": [
+    {
+     "id": 4675,
+     "value": "Za željezo"
+    },
+    {
+     "id": 4676,
+     "value": "75"
+    },
+    {
+     "id": 4677,
+     "value": "4.0"
+    }
+   ],
+   "naziv": "Borer za metal HSS / 4.0 x 75 mm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "61675": {
+   "category_id": 1166,
+   "attributes": [],
+   "naziv": "Kuka inox za meso / 3x60 mm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "15123": {
+   "category_id": 1953,
+   "attributes": [
+    {
+     "id": 4675,
+     "value": "Za željezo"
+    },
+    {
+     "id": 4676,
+     "value": "70"
+    },
+    {
+     "id": 4677,
+     "value": "3.5"
+    }
+   ],
+   "naziv": "Borer za metal HSS / 3.5x70 mm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "15122": {
+   "category_id": 1953,
+   "attributes": [
+    {
+     "id": 4675,
+     "value": "Za željezo"
+    },
+    {
+     "id": 4676,
+     "value": "49"
+    },
+    {
+     "id": 4677,
+     "value": "2.00"
+    }
+   ],
+   "naziv": "Borer za metal HSS / 2.00x49 mm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "17034": {
+   "category_id": 656,
+   "attributes": [],
+   "naziv": "Technovit-2-bond za papke",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "10788": {
+   "category_id": 776,
+   "attributes": [],
+   "naziv": "Električni ventilator okrugli / 200 mm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "60839": {
+   "category_id": 776,
+   "attributes": [],
+   "naziv": "Električni ventilator okrugli / 150 mm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "62361": {
+   "category_id": 859,
+   "attributes": [],
+   "naziv": "Moderan set s dvije fotelje i okruglim stolićem Terra Lounge",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "62358": {
+   "category_id": 859,
+   "attributes": [],
+   "naziv": "Fotelja za ljuljanje sa podesivim naslonom Cloud Lounge",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "11224": {
+   "category_id": 1105,
+   "attributes": [],
+   "naziv": "Sklopiva transportna kolica / 300kg",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "11223": {
+   "category_id": 1105,
+   "attributes": [],
+   "naziv": "Sklopiva transportna kolica / 150kg",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "17744": {
+   "category_id": 803,
+   "attributes": [],
+   "naziv": "Cerada Simplex 80g sa alkama / Cerada 8x10 80 g/m2",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "60625": {
+   "category_id": 803,
+   "attributes": [],
+   "naziv": "Cerada Simplex 80g sa alkama / Cerada 6x8 80 g/m2",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "60624": {
+   "category_id": 803,
+   "attributes": [],
+   "naziv": "Cerada Simplex 80g sa alkama / Cerada 5x6 80 g/m2",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "60623": {
+   "category_id": 803,
+   "attributes": [],
+   "naziv": "Cerada Simplex 80g sa alkama / Cerada 4x5 80 g/m2",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "60622": {
+   "category_id": 803,
+   "attributes": [],
+   "naziv": "Cerada Simplex 80g sa alkama / Cerada 3x4 80 g/m2",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "60621": {
+   "category_id": 803,
+   "attributes": [],
+   "naziv": "Cerada Simplex 80g sa alkama / Cerada 2x3 80 g/m2",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "61671": {
+   "category_id": 1166,
+   "attributes": [],
+   "naziv": "Inox nastavci za punilicu HK (4 komada)",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "1264": {
+   "category_id": 2533,
+   "attributes": [],
+   "naziv": "Set bitova razni 40 dijelni",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "62107": {
+   "category_id": 1098,
+   "attributes": [
+    {
+     "id": 4124,
+     "value": "Ostalo"
+    },
+    {
+     "id": 4125,
+     "value": "Prskalica"
+    }
+   ],
+   "naziv": "Vrtna prskalica ručna – Simplex / 10L",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "62106": {
+   "category_id": 1098,
+   "attributes": [
+    {
+     "id": 4124,
+     "value": "Ostalo"
+    },
+    {
+     "id": 4125,
+     "value": "Prskalica"
+    }
+   ],
+   "naziv": "Vrtna prskalica ručna – Simplex / 8L",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "62105": {
+   "category_id": 1098,
+   "attributes": [
+    {
+     "id": 4124,
+     "value": "Ostalo"
+    },
+    {
+     "id": 4125,
+     "value": "Prskalica"
+    }
+   ],
+   "naziv": "Vrtna prskalica ručna – Simplex / 5L",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "62263": {
+   "category_id": 1103,
+   "attributes": [],
+   "naziv": "Lopata za snijeg SnowLine Max56",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "62265": {
+   "category_id": 1103,
+   "attributes": [],
+   "naziv": "Lopata za snijeg SnowLine Comfort 41",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "62267": {
+   "category_id": 1103,
+   "attributes": [],
+   "naziv": "Lopata za snijeg SnowLine Classic 50",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "62269": {
+   "category_id": 1103,
+   "attributes": [],
+   "naziv": "Lopata za snijeg SnowLine Pro 45",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "11027": {
+   "category_id": 774,
+   "attributes": [],
+   "naziv": "Prenosiva lampa štek sa kablom / 10m",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "11026": {
+   "category_id": 774,
+   "attributes": [],
+   "naziv": "Prenosiva lampa štek sa kablom / 5m",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "60969": {
+   "category_id": 664,
+   "attributes": [],
+   "naziv": "Hranilica pvc za perad / 50x12 cm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "60968": {
+   "category_id": 664,
+   "attributes": [],
+   "naziv": "Hranilica pvc za perad / 50x7 cm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "2785": {
+   "category_id": 664,
+   "attributes": [],
+   "naziv": "Hranilica pvc / 30×7,5 cm",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "61869": {
+   "category_id": 803,
+   "attributes": [],
+   "naziv": "Testera univerzalna Tolsen",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "1450": {
+   "category_id": 1126,
+   "attributes": [
+    {
+     "id": 7553,
+     "value": "Ostali alati"
+    }
+   ],
+   "naziv": "Četka žičana / 5 redova",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "1449": {
+   "category_id": 1126,
+   "attributes": [
+    {
+     "id": 7553,
+     "value": "Ostali alati"
+    }
+   ],
+   "naziv": "Četka žičana / 4 reda",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "1448": {
+   "category_id": 1126,
+   "attributes": [
+    {
+     "id": 7553,
+     "value": "Ostali alati"
+    }
+   ],
+   "naziv": "Četka žičana / 3 reda",
+   "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  }
+ }
+}
