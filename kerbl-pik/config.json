@@ -1,0 +1,30 @@
+{
+  "naziv": "eurogarden.ba -> PIK Kerblshop (dnevna sinhronizacija)",
+  "izvor": "https://eurogarden.ba/wp-json/wc/store/v1/products",
+  "expect_user": 2909151,
+  "expect_username": "Kerblshop",
+  "sku_prefix": "EG",
+  "country_id": 49,
+  "city_id": null,
+  "iskljuci_woo_kategorije": [
+    "atv",
+    "auto-kamera",
+    "auto-oprema",
+    "auto-presvlake",
+    "ciscenje-auto-oprema",
+    "dizalice",
+    "grijalice-i-grijaci-sjedista",
+    "hladnjaci-za-auto",
+    "ostalo-auto-oprema",
+    "prekrivaci-za-auto",
+    "pumpe-i-kompresori",
+    "pumpe-za-pretakanje-goriva",
+    "punjaci-i-kablovi",
+    "radio",
+    "sijalice-i-rasvjeta",
+    "sredstva-za-odrzavanje"
+  ],
+  "max_objava_dnevno": 150,
+  "obnova_dnevno": 20,
+  "obnova_samo_besplatno": true
+}

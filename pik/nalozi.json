@@ -53,9 +53,9 @@
       "izvor": "eurogarden.ba / nmshop.ba",
       "okruzenje": "Kerblshop PIK sync",
       "token": "radi (provjereno 19.12.2026)",
-      "kod": "sesija 'Jasminka · Kerblshop – plugin kloniranje za PIK i OLX'",
-      "dnevnik": "-",
-      "sku": "-",
+      "kod": "kerbl-pik/ (dnevni zakazani zadatak, od 21.12.2026); ranije WP plugin EuroGarden - PIK Sync, nestao sa sajta 2.12.2026",
+      "dnevnik": "kerbl-pik/ledger.jsonl; obnova: kerbl-pik/obnova.jsonl",
+      "sku": "EG-<woo id>",
       "napomena": "4499 aktivnih oglasa, limit ostalo neogranicen; stari token je i u okruzenju Default (eurogarden.ba)"
     },
     {
