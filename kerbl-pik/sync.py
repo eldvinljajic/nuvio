@@ -123,6 +123,8 @@ for p in src:
     if {c['slug'] for c in p['categories']}&EXCL_HARD: continue   # ATV ide na ATVShopBiH, auto oprema na AutoshopX
     if p['type']=='variable':
         vs=[]
+        if any(a.get('value') is None for v in p.get('variations') or [] for a in v.get('attributes') or []):
+            jobs.append((p,p,None,'varijanta bez vrijednosti atributa na eurogarden.ba')); continue
         for v in p.get('variations') or []:
             try: _,vv=woo_get(CFG['izvor']+'/%d'%v['id'])
             except Exception: vs=None; break
