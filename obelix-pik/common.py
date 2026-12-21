@@ -22,3 +22,26 @@ def call(method,path,body=None,retries=4):
             if method=='GET': time.sleep(5*(t+1)); continue
             return 0,{'raw':str(e)}
     return 0,{'raw':'retries exhausted'}
+
+def pages(path):
+    # All pages of a PIK list endpoint (data + meta.last_page).
+    out=[];p=1
+    while True:
+        st,j=call('GET','%s%spage=%d&per_page=100'%(path,'&' if '?' in path else '?',p))
+        if st!=200: return None if p==1 else out
+        out+=j.get('data') or []
+        if p>=int((j.get('meta') or {}).get('last_page') or 1): return out
+        p+=1
+
+def me():
+    st,j=call('GET','/me'); return (j.get('data') or j) if st==200 and isinstance(j,dict) else None
+
+def check_account(cfg):
+    m=me()
+    if not m or m.get('id')!=cfg['expect_user'] or str(m.get('username','')).lower()!=cfg['expect_username'].lower():
+        raise SystemExit('POGRESAN NALOG ILI TOKEN NE RADI: %s'%(str(m)[:200]))
+    return m
+
+def credits(m):
+    try: return float(m.get('credits'))
+    except Exception: return None

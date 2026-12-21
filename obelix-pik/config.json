@@ -1,0 +1,12 @@
+{
+  "naziv": "obelix.ba -> PIK KPonlineshop (dnevna sinhronizacija)",
+  "izvor": "https://obelix.ba/wp-json/wc/store/v1/products",
+  "expect_user": 4368441,
+  "expect_username": "KPonlineshop",
+  "sku_prefix": "OB",
+  "country_id": 49,
+  "city_id": 8,
+  "max_objava_dnevno": 150,
+  "obnova_dnevno": 20,
+  "obnova_samo_besplatno": true
+}
