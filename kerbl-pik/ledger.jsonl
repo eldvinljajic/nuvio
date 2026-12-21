@@ -5,3 +5,942 @@
 {"t": "2026-12-21T13:14:23", "woo": 56265, "event": "image_ok", "listing": 82311350, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/mmexport1770461045164.jpg"}
 {"t": "2026-12-21T13:14:24", "woo": 56265, "event": "publish_response", "listing": 82311350, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
 {"t": "2026-12-21T13:14:25", "woo": 56265, "event": "published_verified", "listing": 82311350}
+{"t": "2026-12-21T13:26:30", "woo": 56243, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 363, "city_id": 8, "country_id": 49, "title": "Čamac aluminijski K470 2.0 mm", "description": "(628 znakova)", "price": 4290.0, "sku_number": "EG-56243"}}
+{"t": "2026-12-21T13:26:31", "woo": 56243, "event": "create_ok", "listing": 82311662}
+{"t": "2026-12-21T13:26:34", "woo": 56243, "event": "image_ok", "listing": 82311662, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/1-4.jpeg"}
+{"t": "2026-12-21T13:26:36", "woo": 56243, "event": "image_ok", "listing": 82311662, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/mmexport1770461020759.jpg"}
+{"t": "2026-12-21T13:26:38", "woo": 56243, "event": "image_ok", "listing": 82311662, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/e51b689d-75c8-42d3-9775-ce9fa75b2f66.png"}
+{"t": "2026-12-21T13:26:40", "woo": 56243, "event": "image_ok", "listing": 82311662, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/ChatGPT-Image-9.-ozu-2026.-12_33_57.png"}
+{"t": "2026-12-21T13:26:42", "woo": 56243, "event": "image_ok", "listing": 82311662, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/ChatGPT-Image-9.-ozu-2026.-12_33_10.png"}
+{"t": "2026-12-21T13:26:44", "woo": 56243, "event": "image_ok", "listing": 82311662, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/cab38b4f-4b7f-404a-8950-46c3d139fa23.png"}
+{"t": "2026-12-21T13:26:46", "woo": 56243, "event": "image_ok", "listing": 82311662, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/5-1.jpeg"}
+{"t": "2026-12-21T13:26:48", "woo": 56243, "event": "image_ok", "listing": 82311662, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/3abb9663-bd1b-42b3-8540-47a0bb790b36.png"}
+{"t": "2026-12-21T13:26:50", "woo": 56243, "event": "image_ok", "listing": 82311662, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/b40a5256-0063-4330-be26-9f23cec233d4.png"}
+{"t": "2026-12-21T13:26:52", "woo": 56243, "event": "image_ok", "listing": 82311662, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/50eeef32-2405-45d8-8d6d-a25a6583c9b5.png"}
+{"t": "2026-12-21T13:26:52", "woo": 56243, "event": "publish_response", "listing": 82311662, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:26:53", "woo": 56243, "event": "published_verified", "listing": 82311662}
+{"t": "2026-12-21T13:26:54", "woo": 56241, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 363, "city_id": 8, "country_id": 49, "title": "Čamac aluminijski K420 2.0 mm", "description": "(935 znakova)", "price": 3790.0, "sku_number": "EG-56241"}}
+{"t": "2026-12-21T13:26:56", "woo": 56241, "event": "create_ok", "listing": 82311671}
+{"t": "2026-12-21T13:26:58", "woo": 56241, "event": "image_ok", "listing": 82311671, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/cab38b4f-4b7f-404a-8950-46c3d139fa23.png"}
+{"t": "2026-12-21T13:27:00", "woo": 56241, "event": "image_ok", "listing": 82311671, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/mmexport1770461020759.jpg"}
+{"t": "2026-12-21T13:27:02", "woo": 56241, "event": "image_ok", "listing": 82311671, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/e51b689d-75c8-42d3-9775-ce9fa75b2f66.png"}
+{"t": "2026-12-21T13:27:05", "woo": 56241, "event": "image_ok", "listing": 82311671, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/ChatGPT-Image-9.-ozu-2026.-12_33_57.png"}
+{"t": "2026-12-21T13:27:07", "woo": 56241, "event": "image_ok", "listing": 82311671, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/ChatGPT-Image-9.-ozu-2026.-12_33_10.png"}
+{"t": "2026-12-21T13:27:08", "woo": 56241, "event": "image_ok", "listing": 82311671, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/5-1.jpeg"}
+{"t": "2026-12-21T13:27:10", "woo": 56241, "event": "image_ok", "listing": 82311671, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/3abb9663-bd1b-42b3-8540-47a0bb790b36.png"}
+{"t": "2026-12-21T13:27:12", "woo": 56241, "event": "image_ok", "listing": 82311671, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/1-4.jpeg"}
+{"t": "2026-12-21T13:27:14", "woo": 56241, "event": "image_ok", "listing": 82311671, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/b40a5256-0063-4330-be26-9f23cec233d4.png"}
+{"t": "2026-12-21T13:27:16", "woo": 56241, "event": "image_ok", "listing": 82311671, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/50eeef32-2405-45d8-8d6d-a25a6583c9b5.png"}
+{"t": "2026-12-21T13:27:16", "woo": 56241, "event": "publish_response", "listing": 82311671, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:27:17", "woo": 56241, "event": "published_verified", "listing": 82311671}
+{"t": "2026-12-21T13:27:19", "woo": 56260, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 363, "city_id": 8, "country_id": 49, "title": "Čamac aluminijski F400 2.0mm", "description": "(671 znakova)", "price": 3700.0, "sku_number": "EG-56260"}}
+{"t": "2026-12-21T13:27:20", "woo": 56260, "event": "create_ok", "listing": 82311677}
+{"t": "2026-12-21T13:27:22", "woo": 56260, "event": "image_ok", "listing": 82311677, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Camac-aluminijski.png"}
+{"t": "2026-12-21T13:27:24", "woo": 56260, "event": "image_ok", "listing": 82311677, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Aluminium-Fishing-Boat-3-8-Meter-3-8m-Aluminum-Boat-2-1.jpg"}
+{"t": "2026-12-21T13:27:25", "woo": 56260, "event": "image_ok", "listing": 82311677, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/mmexport1770461045164.jpg"}
+{"t": "2026-12-21T13:27:26", "woo": 56260, "event": "publish_response", "listing": 82311677, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:27:27", "woo": 56260, "event": "published_verified", "listing": 82311677}
+{"t": "2026-12-21T13:27:28", "woo": 56238, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 363, "city_id": 8, "country_id": 49, "title": "Čamac aluminijski K380 1.50 mm", "description": "(825 znakova)", "price": 2990.0, "sku_number": "EG-56238"}}
+{"t": "2026-12-21T13:27:29", "woo": 56238, "event": "create_ok", "listing": 82311682}
+{"t": "2026-12-21T13:27:32", "woo": 56238, "event": "image_ok", "listing": 82311682, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/3abb9663-bd1b-42b3-8540-47a0bb790b36.png"}
+{"t": "2026-12-21T13:27:34", "woo": 56238, "event": "image_ok", "listing": 82311682, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/mmexport1770461020759.jpg"}
+{"t": "2026-12-21T13:27:36", "woo": 56238, "event": "image_ok", "listing": 82311682, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/e51b689d-75c8-42d3-9775-ce9fa75b2f66.png"}
+{"t": "2026-12-21T13:27:38", "woo": 56238, "event": "image_ok", "listing": 82311682, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/ChatGPT-Image-9.-ozu-2026.-12_33_57.png"}
+{"t": "2026-12-21T13:27:40", "woo": 56238, "event": "image_ok", "listing": 82311682, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/ChatGPT-Image-9.-ozu-2026.-12_33_10.png"}
+{"t": "2026-12-21T13:27:42", "woo": 56238, "event": "image_ok", "listing": 82311682, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/cab38b4f-4b7f-404a-8950-46c3d139fa23.png"}
+{"t": "2026-12-21T13:27:44", "woo": 56238, "event": "image_ok", "listing": 82311682, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/5-1.jpeg"}
+{"t": "2026-12-21T13:27:45", "woo": 56238, "event": "image_ok", "listing": 82311682, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/1-4.jpeg"}
+{"t": "2026-12-21T13:27:47", "woo": 56238, "event": "image_ok", "listing": 82311682, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/b40a5256-0063-4330-be26-9f23cec233d4.png"}
+{"t": "2026-12-21T13:27:49", "woo": 56238, "event": "image_ok", "listing": 82311682, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/50eeef32-2405-45d8-8d6d-a25a6583c9b5.png"}
+{"t": "2026-12-21T13:27:50", "woo": 56238, "event": "publish_response", "listing": 82311682, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:27:51", "woo": 56238, "event": "published_verified", "listing": 82311682}
+{"t": "2026-12-21T13:27:52", "woo": 55910, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 363, "city_id": 8, "country_id": 49, "title": "Čamac FoldaBoat 265", "description": "(851 znakova)", "price": 2499.0, "sku_number": "EG-55910"}}
+{"t": "2026-12-21T13:27:53", "woo": 55910, "event": "create_ok", "listing": 82311691}
+{"t": "2026-12-21T13:27:55", "woo": 55910, "event": "image_ok", "listing": 82311691, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/H1dac738049e643e3a23c9ba22dc3bc94N.jpg"}
+{"t": "2026-12-21T13:27:56", "woo": 55910, "event": "publish_response", "listing": 82311691, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:27:57", "woo": 55910, "event": "published_verified", "listing": 82311691}
+{"t": "2026-12-21T13:27:58", "woo": 43456, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 656, "city_id": 8, "country_id": 49, "attributes": [{"id": 7158, "value": "Prodaja"}], "title": "Pojilica termalna za - Duo 100L", "description": "(1015 znakova)", "price": 1199.0, "sku_number": "EG-43456"}}
+{"t": "2026-12-21T13:27:59", "woo": 43456, "event": "create_ok", "listing": 82311693}
+{"t": "2026-12-21T13:28:01", "woo": 43456, "event": "image_ok", "listing": 82311693, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/207378.jpg"}
+{"t": "2026-12-21T13:28:02", "woo": 43456, "event": "image_ok", "listing": 82311693, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/4275.jpg"}
+{"t": "2026-12-21T13:28:04", "woo": 43456, "event": "image_ok", "listing": 82311693, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/4281.jpg"}
+{"t": "2026-12-21T13:28:05", "woo": 43456, "event": "image_ok", "listing": 82311693, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/207373.jpg"}
+{"t": "2026-12-21T13:28:06", "woo": 43456, "event": "image_ok", "listing": 82311693, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/207375.jpg"}
+{"t": "2026-12-21T13:28:08", "woo": 43456, "event": "image_ok", "listing": 82311693, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/207377.jpg"}
+{"t": "2026-12-21T13:28:08", "woo": 43456, "event": "publish_response", "listing": 82311693, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:28:09", "woo": 43456, "event": "published_verified", "listing": 82311693}
+{"t": "2026-12-21T13:28:10", "woo": 10452, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2074, "city_id": 8, "country_id": 49, "title": "Muzilica dupla muža - Uljna dupla muža inox kanta", "description": "(226 znakova)", "price": 1149.0, "sku_number": "EG-10452"}}
+{"t": "2026-12-21T13:28:11", "woo": 10452, "event": "create_ok", "listing": 82311699}
+{"t": "2026-12-21T13:28:13", "woo": 10452, "event": "image_ok", "listing": 82311699, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/muzilica-uljna-dupla-muza-inox-kanta-40-l-1.jpg"}
+{"t": "2026-12-21T13:28:15", "woo": 10452, "event": "image_ok", "listing": 82311699, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/311984382_3190526394495115_4176109965345793264_n.jpg"}
+{"t": "2026-12-21T13:28:17", "woo": 10452, "event": "image_ok", "listing": 82311699, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/29513068_354824915021323_8580087082393796608_n-scaled-1.jpg"}
+{"t": "2026-12-21T13:28:19", "woo": 10452, "event": "image_ok", "listing": 82311699, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/29497511_354824888354659_5875841339140079616_n-scaled-1.jpg"}
+{"t": "2026-12-21T13:28:20", "woo": 10452, "event": "publish_response", "listing": 82311699, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:28:21", "woo": 10452, "event": "published_verified", "listing": 82311699}
+{"t": "2026-12-21T13:28:22", "woo": 10451, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2074, "city_id": 8, "country_id": 49, "title": "Muzilica dupla muža - Suha dupla muža inox kanta", "description": "(227 znakova)", "price": 1099.0, "sku_number": "EG-10451"}}
+{"t": "2026-12-21T13:28:23", "woo": 10451, "event": "create_ok", "listing": 82311704}
+{"t": "2026-12-21T13:28:25", "woo": 10451, "event": "image_ok", "listing": 82311704, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/muzilica-suha-dupla-muza-inox-kanta-40-l-1.jpg"}
+{"t": "2026-12-21T13:28:26", "woo": 10451, "event": "image_ok", "listing": 82311704, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/311984382_3190526394495115_4176109965345793264_n.jpg"}
+{"t": "2026-12-21T13:28:28", "woo": 10451, "event": "image_ok", "listing": 82311704, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/29513068_354824915021323_8580087082393796608_n-scaled-1.jpg"}
+{"t": "2026-12-21T13:28:31", "woo": 10451, "event": "image_ok", "listing": 82311704, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/29497511_354824888354659_5875841339140079616_n-scaled-1.jpg"}
+{"t": "2026-12-21T13:28:31", "woo": 10451, "event": "publish_response", "listing": 82311704, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:28:32", "woo": 10451, "event": "published_verified", "listing": 82311704}
+{"t": "2026-12-21T13:28:33", "woo": 62475, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 808, "city_id": 8, "country_id": 49, "attributes": [], "title": "Električna pumpa za cirkulaciju i filtraciju vode u bazenu SC400", "description": "(2593 znakova)", "price": 999.0, "sku_number": "EG-62475"}}
+{"t": "2026-12-21T13:28:34", "woo": 62475, "event": "create_ok", "listing": 82311708}
+{"t": "2026-12-21T13:28:36", "woo": 62475, "event": "image_ok", "listing": 82311708, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/pumpa-s.jpg"}
+{"t": "2026-12-21T13:28:37", "woo": 62475, "event": "publish_response", "listing": 82311708, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:28:38", "woo": 62475, "event": "published_verified", "listing": 82311708}
+{"t": "2026-12-21T13:28:39", "woo": 43455, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 656, "city_id": 8, "country_id": 49, "attributes": [{"id": 7158, "value": "Prodaja"}], "title": "Pojilica termalna za - Uno 40L", "description": "(1014 znakova)", "price": 899.0, "sku_number": "EG-43455"}}
+{"t": "2026-12-21T13:28:40", "woo": 43455, "event": "create_ok", "listing": 82311712}
+{"t": "2026-12-21T13:28:42", "woo": 43455, "event": "image_ok", "listing": 82311712, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/207378.jpg"}
+{"t": "2026-12-21T13:28:43", "woo": 43455, "event": "image_ok", "listing": 82311712, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/4275.jpg"}
+{"t": "2026-12-21T13:28:44", "woo": 43455, "event": "image_ok", "listing": 82311712, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/4281.jpg"}
+{"t": "2026-12-21T13:28:46", "woo": 43455, "event": "image_ok", "listing": 82311712, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/207373.jpg"}
+{"t": "2026-12-21T13:28:47", "woo": 43455, "event": "image_ok", "listing": 82311712, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/207375.jpg"}
+{"t": "2026-12-21T13:28:48", "woo": 43455, "event": "image_ok", "listing": 82311712, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/207377.jpg"}
+{"t": "2026-12-21T13:28:49", "woo": 43455, "event": "publish_response", "listing": 82311712, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:28:50", "woo": 43455, "event": "published_verified", "listing": 82311712}
+{"t": "2026-12-21T13:28:51", "woo": 62474, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 808, "city_id": 8, "country_id": 49, "attributes": [], "title": "Električna pumpa za cirkulaciju i filtraciju vode u bazenu SC300", "description": "(1925 znakova)", "price": 799.0, "sku_number": "EG-62474"}}
+{"t": "2026-12-21T13:28:52", "woo": 62474, "event": "create_ok", "listing": 82311717}
+{"t": "2026-12-21T13:28:54", "woo": 62474, "event": "image_ok", "listing": 82311717, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/pumpa-s.jpg"}
+{"t": "2026-12-21T13:28:54", "woo": 62474, "event": "publish_response", "listing": 82311717, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:28:55", "woo": 62474, "event": "published_verified", "listing": 82311717}
+{"t": "2026-12-21T13:28:56", "woo": 62501, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 809, "city_id": 8, "country_id": 49, "title": "Motalica za solarni pokrivač za bazene 7m", "description": "(2921 znakova)", "price": 579.0, "sku_number": "EG-62501"}}
+{"t": "2026-12-21T13:28:57", "woo": 62501, "event": "create_ok", "listing": 82311721}
+{"t": "2026-12-21T13:28:59", "woo": 62501, "event": "image_ok", "listing": 82311721, "url": "https://eurogarden.ba/wp-content/uploads/2026/12/Motalica-za-solarni-pokrivac-za-bazen-4m.webp"}
+{"t": "2026-12-21T13:29:01", "woo": 62501, "event": "image_ok", "listing": 82311721, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Automatic-Solar-Swimming-Pool-Cover-New-Design-Winter-Above-Ground-Inground-Pool-Cover.jpg"}
+{"t": "2026-12-21T13:29:01", "woo": 62501, "event": "publish_response", "listing": 82311721, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:29:02", "woo": 62501, "event": "published_verified", "listing": 82311721}
+{"t": "2026-12-21T13:29:03", "woo": 10727, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1104, "city_id": 8, "country_id": 49, "title": "Električni čuvar 230 V AKO - N5000", "description": "(1492 znakova)", "price": 525.0, "sku_number": "EG-10727"}}
+{"t": "2026-12-21T13:29:04", "woo": 10727, "event": "create_ok", "listing": 82311723}
+{"t": "2026-12-21T13:29:07", "woo": 10727, "event": "image_ok", "listing": 82311723, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Elektricni-pastir-AKO-N5000.png"}
+{"t": "2026-12-21T13:29:08", "woo": 10727, "event": "publish_response", "listing": 82311723, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:29:09", "woo": 10727, "event": "published_verified", "listing": 82311723}
+{"t": "2026-12-21T13:29:10", "woo": 62483, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 809, "city_id": 8, "country_id": 49, "title": "Dozirna pumpa za automatsko doziranje MF100", "description": "(2596 znakova)", "price": 349.0, "sku_number": "EG-62483"}}
+{"t": "2026-12-21T13:29:11", "woo": 62483, "event": "create_ok", "listing": 82311727}
+{"t": "2026-12-21T13:29:14", "woo": 62483, "event": "image_ok", "listing": 82311727, "url": "https://eurogarden.ba/wp-content/uploads/2026/12/Dozirna-pumpa-za-automatsko-doziranje-MF100.png"}
+{"t": "2026-12-21T13:29:14", "woo": 62483, "event": "publish_response", "listing": 82311727, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:29:15", "woo": 62483, "event": "published_verified", "listing": 82311727}
+{"t": "2026-12-21T13:29:16", "woo": 53523, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 773, "city_id": 8, "country_id": 49, "title": "Solarna lampa za osvjetljenje - 530 mm", "description": "(808 znakova)", "price": 329.0, "sku_number": "EG-53523"}}
+{"t": "2026-12-21T13:29:17", "woo": 53523, "event": "create_ok", "listing": 82311729}
+{"t": "2026-12-21T13:29:20", "woo": 53523, "event": "image_ok", "listing": 82311729, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Solarna-lampa-okolo-drveta1.jpg"}
+{"t": "2026-12-21T13:29:21", "woo": 53523, "event": "publish_response", "listing": 82311729, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:29:21", "woo": 53523, "event": "published_verified", "listing": 82311729}
+{"t": "2026-12-21T13:29:22", "woo": 11762, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 656, "city_id": 8, "country_id": 49, "attributes": [{"id": 7158, "value": "Prodaja"}], "title": "Ploča za rezanje papaka sa 3 i 6 - 6", "description": "(291 znakova)", "price": 325.0, "sku_number": "EG-11762"}}
+{"t": "2026-12-21T13:29:24", "woo": 11762, "event": "create_ok", "listing": 82311732}
+{"t": "2026-12-21T13:29:26", "woo": 11762, "event": "image_ok", "listing": 82311732, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/16316.jpg"}
+{"t": "2026-12-21T13:29:27", "woo": 11762, "event": "image_ok", "listing": 82311732, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/16318.jpg"}
+{"t": "2026-12-21T13:29:28", "woo": 11762, "event": "publish_response", "listing": 82311732, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:29:29", "woo": 11762, "event": "published_verified", "listing": 82311732}
+{"t": "2026-12-21T13:29:30", "woo": 60956, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 773, "city_id": 8, "country_id": 49, "title": "Led solarna ulična lampa sa - 800 W", "description": "(389 znakova)", "price": 319.0, "sku_number": "EG-60956"}}
+{"t": "2026-12-21T13:29:31", "woo": 60956, "event": "create_ok", "listing": 82311734}
+{"t": "2026-12-21T13:29:33", "woo": 60956, "event": "image_ok", "listing": 82311734, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Solarna-ulicna-lampa-sa-panelom.jpg"}
+{"t": "2026-12-21T13:29:34", "woo": 60956, "event": "publish_response", "listing": 82311734, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:29:34", "woo": 60956, "event": "published_verified", "listing": 82311734}
+{"t": "2026-12-21T13:29:36", "woo": 53522, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 773, "city_id": 8, "country_id": 49, "title": "Solarna lampa za osvjetljenje - 440 mm", "description": "(808 znakova)", "price": 299.0, "sku_number": "EG-53522"}}
+{"t": "2026-12-21T13:29:37", "woo": 53522, "event": "create_ok", "listing": 82311739}
+{"t": "2026-12-21T13:29:40", "woo": 53522, "event": "image_ok", "listing": 82311739, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Solarna-lampa-okolo-drveta1.jpg"}
+{"t": "2026-12-21T13:29:40", "woo": 53522, "event": "publish_response", "listing": 82311739, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:29:41", "woo": 53522, "event": "published_verified", "listing": 82311739}
+{"t": "2026-12-21T13:29:42", "woo": 10725, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1104, "city_id": 8, "country_id": 49, "title": "Električni čuvar 230 V - N3500", "description": "(1708 znakova)", "price": 299.0, "sku_number": "EG-10725"}}
+{"t": "2026-12-21T13:29:43", "woo": 10725, "event": "create_ok", "listing": 82311742}
+{"t": "2026-12-21T13:29:46", "woo": 10725, "event": "image_ok", "listing": 82311742, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/elektricni-pastir-ako-n-3500-.png"}
+{"t": "2026-12-21T13:29:47", "woo": 10725, "event": "image_ok", "listing": 82311742, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/elektricni-pastir-ako-n-3500-1.jpg"}
+{"t": "2026-12-21T13:29:48", "woo": 10725, "event": "publish_response", "listing": 82311742, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:29:49", "woo": 10725, "event": "published_verified", "listing": 82311742}
+{"t": "2026-12-21T13:29:50", "woo": 10719, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1104, "city_id": 8, "country_id": 49, "title": "Električni čuvar akumulatorski - B340", "description": "(1047 znakova)", "price": 295.0, "sku_number": "EG-10719"}}
+{"t": "2026-12-21T13:29:51", "woo": 10719, "event": "create_ok", "listing": 82311746}
+{"t": "2026-12-21T13:29:54", "woo": 10719, "event": "image_ok", "listing": 82311746, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Elektricni-pastir-Corral-B340.png"}
+{"t": "2026-12-21T13:29:56", "woo": 10719, "event": "image_ok", "listing": 82311746, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Elektricni-pastir-Corral-B340-.png"}
+{"t": "2026-12-21T13:29:56", "woo": 10719, "event": "publish_response", "listing": 82311746, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:29:57", "woo": 10719, "event": "published_verified", "listing": 82311746}
+{"t": "2026-12-21T13:29:58", "woo": 60878, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 773, "city_id": 8, "country_id": 49, "title": "Led solarni reflektor - 600W", "description": "(552 znakova)", "price": 279.0, "sku_number": "EG-60878"}}
+{"t": "2026-12-21T13:30:00", "woo": 60878, "event": "create_ok", "listing": 82311749}
+{"t": "2026-12-21T13:30:02", "woo": 60878, "event": "image_ok", "listing": 82311749, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/83111300_957394431353537_9133233725717348352_o.jpg"}
+{"t": "2026-12-21T13:30:04", "woo": 60878, "event": "image_ok", "listing": 82311749, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/refkletor.jpg"}
+{"t": "2026-12-21T13:30:04", "woo": 60878, "event": "publish_response", "listing": 82311749, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:30:05", "woo": 60878, "event": "published_verified", "listing": 82311749}
+{"t": "2026-12-21T13:30:06", "woo": 19190, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 671, "city_id": 8, "country_id": 49, "title": "Kućica za pse - 100x88x99 cm", "description": "(847 znakova)", "price": 279.0, "sku_number": "EG-19190"}}
+{"t": "2026-12-21T13:30:08", "woo": 19190, "event": "create_ok", "listing": 82311752}
+{"t": "2026-12-21T13:30:10", "woo": 19190, "event": "image_ok", "listing": 82311752, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/82394.jpg"}
+{"t": "2026-12-21T13:30:11", "woo": 19190, "event": "image_ok", "listing": 82311752, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/8239420.jpg"}
+{"t": "2026-12-21T13:30:12", "woo": 19190, "event": "publish_response", "listing": 82311752, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:30:13", "woo": 19190, "event": "published_verified", "listing": 82311752}
+{"t": "2026-12-21T13:30:14", "woo": 60955, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 773, "city_id": 8, "country_id": 49, "title": "Led solarna ulična lampa sa - 600 W", "description": "(389 znakova)", "price": 269.0, "sku_number": "EG-60955"}}
+{"t": "2026-12-21T13:30:15", "woo": 60955, "event": "create_ok", "listing": 82311755}
+{"t": "2026-12-21T13:30:17", "woo": 60955, "event": "image_ok", "listing": 82311755, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Solarna-ulicna-lampa-sa-panelom.jpg"}
+{"t": "2026-12-21T13:30:17", "woo": 60955, "event": "publish_response", "listing": 82311755, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:30:18", "woo": 60955, "event": "published_verified", "listing": 82311755}
+{"t": "2026-12-21T13:30:19", "woo": 60844, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1097, "city_id": 8, "country_id": 49, "attributes": [{"id": 7077, "value": "Prodaja"}], "title": "Mreža za baliranje - 3000m", "description": "(41 znakova)", "price": 265.0, "sku_number": "EG-60844"}}
+{"t": "2026-12-21T13:30:21", "woo": 60844, "event": "create_ok", "listing": 82311758}
+{"t": "2026-12-21T13:30:22", "woo": 60844, "event": "image_ok", "listing": 82311758, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/image.jpg"}
+{"t": "2026-12-21T13:30:24", "woo": 60844, "event": "image_ok", "listing": 82311758, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/img-1713972165-11e24a73832e.jpeg"}
+{"t": "2026-12-21T13:30:24", "woo": 60844, "event": "publish_response", "listing": 82311758, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:30:25", "woo": 60844, "event": "published_verified", "listing": 82311758}
+{"t": "2026-12-21T13:30:26", "woo": 60860, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 656, "city_id": 8, "country_id": 49, "attributes": [{"id": 7158, "value": "Prodaja"}], "title": "Ploča za rezanje papaka sa 3 i 6 - 3", "description": "(291 znakova)", "price": 260.0, "sku_number": "EG-60860"}}
+{"t": "2026-12-21T13:30:28", "woo": 60860, "event": "create_ok", "listing": 82311769}
+{"t": "2026-12-21T13:30:30", "woo": 60860, "event": "image_ok", "listing": 82311769, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/16316.jpg"}
+{"t": "2026-12-21T13:30:31", "woo": 60860, "event": "image_ok", "listing": 82311769, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/16318.jpg"}
+{"t": "2026-12-21T13:30:32", "woo": 60860, "event": "publish_response", "listing": 82311769, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:30:33", "woo": 60860, "event": "published_verified", "listing": 82311769}
+{"t": "2026-12-21T13:30:34", "woo": 25972, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 673, "city_id": 8, "country_id": 49, "title": "Kavez za - 107x74x85 cm - 2 vrata", "description": "(422 znakova)", "price": 249.0, "sku_number": "EG-25972"}}
+{"t": "2026-12-21T13:30:35", "woo": 25972, "event": "create_ok", "listing": 82311771}
+{"t": "2026-12-21T13:30:37", "woo": 25972, "event": "image_ok", "listing": 82311771, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/89018.jpg"}
+{"t": "2026-12-21T13:30:38", "woo": 25972, "event": "image_ok", "listing": 82311771, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/89011.jpg"}
+{"t": "2026-12-21T13:30:40", "woo": 25972, "event": "image_ok", "listing": 82311771, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/172265.jpg"}
+{"t": "2026-12-21T13:30:41", "woo": 25972, "event": "image_ok", "listing": 82311771, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/172269.jpg"}
+{"t": "2026-12-21T13:30:42", "woo": 25972, "event": "image_ok", "listing": 82311771, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/10568.jpg"}
+{"t": "2026-12-21T13:30:43", "woo": 25972, "event": "publish_response", "listing": 82311771, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:30:44", "woo": 25972, "event": "published_verified", "listing": 82311771}
+{"t": "2026-12-21T13:30:45", "woo": 32021, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1727, "city_id": 8, "country_id": 49, "title": "Zamka kavez za štetočine - 150x50x55 cm", "description": "(712 znakova)", "price": 245.0, "sku_number": "EG-32021"}}
+{"t": "2026-12-21T13:30:46", "woo": 32021, "event": "create_ok", "listing": 82311775}
+{"t": "2026-12-21T13:30:49", "woo": 32021, "event": "image_ok", "listing": 82311775, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/71hjC0RdcS.jpg"}
+{"t": "2026-12-21T13:30:49", "woo": 32021, "event": "publish_response", "listing": 82311775, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:30:50", "woo": 32021, "event": "published_verified", "listing": 82311775}
+{"t": "2026-12-21T13:30:51", "woo": 46488, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 671, "city_id": 8, "country_id": 49, "title": "Kućica za psa - 107x88x96.8 cm", "description": "(738 znakova)", "price": 239.0, "sku_number": "EG-46488"}}
+{"t": "2026-12-21T13:30:52", "woo": 46488, "event": "create_ok", "listing": 82311780}
+{"t": "2026-12-21T13:30:55", "woo": 46488, "event": "image_ok", "listing": 82311780, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Kucice-za-pse-Petfang.jpg"}
+{"t": "2026-12-21T13:30:56", "woo": 46488, "event": "image_ok", "listing": 82311780, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Kucica-za-psa-Pet-fang.jpg"}
+{"t": "2026-12-21T13:30:57", "woo": 46488, "event": "publish_response", "listing": 82311780, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:30:58", "woo": 46488, "event": "published_verified", "listing": 82311780}
+{"t": "2026-12-21T13:30:59", "woo": 60877, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 773, "city_id": 8, "country_id": 49, "title": "Led solarni reflektor - 400W", "description": "(552 znakova)", "price": 239.0, "sku_number": "EG-60877"}}
+{"t": "2026-12-21T13:31:00", "woo": 60877, "event": "create_ok", "listing": 82311784}
+{"t": "2026-12-21T13:31:02", "woo": 60877, "event": "image_ok", "listing": 82311784, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/83111300_957394431353537_9133233725717348352_o.jpg"}
+{"t": "2026-12-21T13:31:04", "woo": 60877, "event": "image_ok", "listing": 82311784, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/refkletor.jpg"}
+{"t": "2026-12-21T13:31:05", "woo": 60877, "event": "publish_response", "listing": 82311784, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:31:05", "woo": 60877, "event": "published_verified", "listing": 82311784}
+{"t": "2026-12-21T13:31:07", "woo": 32049, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 773, "city_id": 8, "country_id": 49, "title": "Solarni - 150W", "description": "(31 znakova)", "price": 235.0, "sku_number": "EG-32049"}}
+{"t": "2026-12-21T13:31:08", "woo": 32049, "event": "create_ok", "listing": 82311788}
+{"t": "2026-12-21T13:31:10", "woo": 32049, "event": "image_ok", "listing": 82311788, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Solarnipanel.jpg"}
+{"t": "2026-12-21T13:31:10", "woo": 32049, "event": "publish_response", "listing": 82311788, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:31:11", "woo": 32049, "event": "published_verified", "listing": 82311788}
+{"t": "2026-12-21T13:31:12", "woo": 30281, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 673, "city_id": 8, "country_id": 49, "title": "Žičani box za pse - 122x76x84 cm", "description": "(519 znakova)", "price": 229.0, "sku_number": "EG-30281"}}
+{"t": "2026-12-21T13:31:14", "woo": 30281, "event": "create_ok", "listing": 82311790}
+{"t": "2026-12-21T13:31:15", "woo": 30281, "event": "image_ok", "listing": 82311790, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Zicani-box-za-psa-pawise.jpg"}
+{"t": "2026-12-21T13:31:18", "woo": 30281, "event": "image_ok", "listing": 82311790, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/zicani-box-za-pse.jpg"}
+{"t": "2026-12-21T13:31:18", "woo": 30281, "event": "publish_response", "listing": 82311790, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:31:19", "woo": 30281, "event": "published_verified", "listing": 82311790}
+{"t": "2026-12-21T13:31:20", "woo": 828, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 673, "city_id": 8, "country_id": 49, "title": "Transportni box za pse Gulliver - - Gulliver 7 - 102x72x76 cm", "description": "(587 znakova)", "price": 219.0, "sku_number": "EG-828"}}
+{"t": "2026-12-21T13:31:21", "woo": 828, "event": "create_ok", "listing": 82311794}
+{"t": "2026-12-21T13:31:23", "woo": 828, "event": "image_ok", "listing": 82311794, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/transportni-box-gulliver-iata.jpg"}
+{"t": "2026-12-21T13:31:24", "woo": 828, "event": "publish_response", "listing": 82311794, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:31:25", "woo": 828, "event": "published_verified", "listing": 82311794}
+{"t": "2026-12-21T13:31:26", "woo": 28702, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 673, "city_id": 8, "country_id": 49, "title": "Kavez za - 92x63x74 cm - 2 vrata - kosi", "description": "(428 znakova)", "price": 215.0, "sku_number": "EG-28702"}}
+{"t": "2026-12-21T13:31:27", "woo": 28702, "event": "create_ok", "listing": 82311796}
+{"t": "2026-12-21T13:31:29", "woo": 28702, "event": "image_ok", "listing": 82311796, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/89018.jpg"}
+{"t": "2026-12-21T13:31:30", "woo": 28702, "event": "image_ok", "listing": 82311796, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/89011.jpg"}
+{"t": "2026-12-21T13:31:31", "woo": 28702, "event": "image_ok", "listing": 82311796, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/172265.jpg"}
+{"t": "2026-12-21T13:31:33", "woo": 28702, "event": "image_ok", "listing": 82311796, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/172269.jpg"}
+{"t": "2026-12-21T13:31:34", "woo": 28702, "event": "image_ok", "listing": 82311796, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/10568.jpg"}
+{"t": "2026-12-21T13:31:34", "woo": 28702, "event": "publish_response", "listing": 82311796, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:31:35", "woo": 28702, "event": "published_verified", "listing": 82311796}
+{"t": "2026-12-21T13:31:36", "woo": 25971, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 673, "city_id": 8, "country_id": 49, "title": "Kavez za - 92x63x74 cm - 2 vrata", "description": "(421 znakova)", "price": 215.0, "sku_number": "EG-25971"}}
+{"t": "2026-12-21T13:31:38", "woo": 25971, "event": "create_ok", "listing": 82311799}
+{"t": "2026-12-21T13:31:40", "woo": 25971, "event": "image_ok", "listing": 82311799, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/89018.jpg"}
+{"t": "2026-12-21T13:31:41", "woo": 25971, "event": "image_ok", "listing": 82311799, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/89011.jpg"}
+{"t": "2026-12-21T13:31:42", "woo": 25971, "event": "image_ok", "listing": 82311799, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/172265.jpg"}
+{"t": "2026-12-21T13:31:43", "woo": 25971, "event": "image_ok", "listing": 82311799, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/172269.jpg"}
+{"t": "2026-12-21T13:31:45", "woo": 25971, "event": "image_ok", "listing": 82311799, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/10568.jpg"}
+{"t": "2026-12-21T13:31:45", "woo": 25971, "event": "publish_response", "listing": 82311799, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:31:46", "woo": 25971, "event": "published_verified", "listing": 82311799}
+{"t": "2026-12-21T13:31:47", "woo": 10722, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1104, "city_id": 8, "country_id": 49, "title": "Električni čuvar 230 V - N1200", "description": "(990 znakova)", "price": 210.0, "sku_number": "EG-10722"}}
+{"t": "2026-12-21T13:31:48", "woo": 10722, "event": "create_ok", "listing": 82311809}
+{"t": "2026-12-21T13:31:51", "woo": 10722, "event": "image_ok", "listing": 82311809, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/elektricni-cuvar-230-v-n1200-.png"}
+{"t": "2026-12-21T13:31:53", "woo": 10722, "event": "image_ok", "listing": 82311809, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/elektricni-cuvar-230-v-n1200-1.jpg"}
+{"t": "2026-12-21T13:31:53", "woo": 10722, "event": "publish_response", "listing": 82311809, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:31:54", "woo": 10722, "event": "published_verified", "listing": 82311809}
+{"t": "2026-12-21T13:31:55", "woo": 19189, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 671, "city_id": 8, "country_id": 49, "title": "Kućica za pse - 85x73x80 cm", "description": "(846 znakova)", "price": 205.0, "sku_number": "EG-19189"}}
+{"t": "2026-12-21T13:31:57", "woo": 19189, "event": "create_ok", "listing": 82311812}
+{"t": "2026-12-21T13:31:59", "woo": 19189, "event": "image_ok", "listing": 82311812, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/82394.jpg"}
+{"t": "2026-12-21T13:32:00", "woo": 19189, "event": "image_ok", "listing": 82311812, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/8239420.jpg"}
+{"t": "2026-12-21T13:32:01", "woo": 19189, "event": "publish_response", "listing": 82311812, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:32:02", "woo": 19189, "event": "published_verified", "listing": 82311812}
+{"t": "2026-12-21T13:32:03", "woo": 62472, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 800, "city_id": 8, "country_id": 49, "attributes": [], "title": "Roštilj na ugalj Black Bull", "description": "(1933 znakova)", "price": 199.0, "sku_number": "EG-62472"}}
+{"t": "2026-12-21T13:32:04", "woo": 62472, "event": "create_ok", "listing": 82311814}
+{"t": "2026-12-21T13:32:07", "woo": 62472, "event": "image_ok", "listing": 82311814, "url": "https://eurogarden.ba/wp-content/uploads/2026/12/fa476073-21a2-4f47-80a7-4ea22e9220bd.png"}
+{"t": "2026-12-21T13:32:07", "woo": 62472, "event": "publish_response", "listing": 82311814, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:32:08", "woo": 62472, "event": "published_verified", "listing": 82311814}
+{"t": "2026-12-21T13:32:09", "woo": 61148, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1104, "city_id": 8, "country_id": 49, "title": "Mreža za ovce električnog pastira - dupli - 108 cm x 50m", "description": "(836 znakova)", "price": 199.0, "sku_number": "EG-61148"}}
+{"t": "2026-12-21T13:32:11", "woo": 61148, "event": "create_ok", "listing": 82311817}
+{"t": "2026-12-21T13:32:13", "woo": 61148, "event": "image_ok", "listing": 82311817, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/208491.jpg"}
+{"t": "2026-12-21T13:32:15", "woo": 61148, "event": "image_ok", "listing": 82311817, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/ovce_1080x1080.jpg"}
+{"t": "2026-12-21T13:32:17", "woo": 61148, "event": "image_ok", "listing": 82311817, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/26c39b8e-adc6-4f1a-9777-5d1f4b7517c9.png"}
+{"t": "2026-12-21T13:32:17", "woo": 61148, "event": "publish_response", "listing": 82311817, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:32:18", "woo": 61148, "event": "published_verified", "listing": 82311817}
+{"t": "2026-12-21T13:32:19", "woo": 55124, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 747, "city_id": 8, "country_id": 49, "attributes": [], "title": "Umjetna palma - 240 cm - 15 listova", "description": "(857 znakova)", "price": 199.0, "sku_number": "EG-55124"}}
+{"t": "2026-12-21T13:32:21", "woo": 55124, "event": "create_ok", "listing": 82311821}
+{"t": "2026-12-21T13:32:23", "woo": 55124, "event": "image_ok", "listing": 82311821, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/2-1-5.jpg"}
+{"t": "2026-12-21T13:32:25", "woo": 55124, "event": "image_ok", "listing": 82311821, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Umjetna-palma-Coconut1.jpg"}
+{"t": "2026-12-21T13:32:25", "woo": 55124, "event": "publish_response", "listing": 82311821, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:32:26", "woo": 55124, "event": "published_verified", "listing": 82311821}
+{"t": "2026-12-21T13:32:27", "woo": 60008, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1104, "city_id": 8, "country_id": 49, "title": "Električni pastir TITAN 1500 DUO Kerbl", "description": "(1508 znakova)", "price": 199.0, "sku_number": "EG-60008"}}
+{"t": "2026-12-21T13:32:28", "woo": 60008, "event": "create_ok", "listing": 82311827}
+{"t": "2026-12-21T13:32:31", "woo": 60008, "event": "image_ok", "listing": 82311827, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/9f4b12da-7bd4-4cc1-9971-2cbfc78af982.png"}
+{"t": "2026-12-21T13:32:32", "woo": 60008, "event": "image_ok", "listing": 82311827, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Kerbl-elektricni-pastir-Titan-Duo-1500-1.webp"}
+{"t": "2026-12-21T13:32:33", "woo": 60008, "event": "publish_response", "listing": 82311827, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:32:34", "woo": 60008, "event": "published_verified", "listing": 82311827}
+{"t": "2026-12-21T13:32:35", "woo": 30976, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 673, "city_id": 8, "country_id": 49, "title": "Transportni box za pse Easy-go - XL 97x66x66 cm", "description": "(584 znakova)", "price": 199.0, "sku_number": "EG-30976"}}
+{"t": "2026-12-21T13:32:36", "woo": 30976, "event": "create_ok", "listing": 82311829}
+{"t": "2026-12-21T13:32:38", "woo": 30976, "event": "image_ok", "listing": 82311829, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/8097-1.png"}
+{"t": "2026-12-21T13:32:40", "woo": 30976, "event": "image_ok", "listing": 82311829, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/8097-2.png"}
+{"t": "2026-12-21T13:32:42", "woo": 30976, "event": "image_ok", "listing": 82311829, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/8097-3.png"}
+{"t": "2026-12-21T13:32:43", "woo": 30976, "event": "image_ok", "listing": 82311829, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/8097-4.png"}
+{"t": "2026-12-21T13:32:43", "woo": 30976, "event": "publish_response", "listing": 82311829, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:32:44", "woo": 30976, "event": "published_verified", "listing": 82311829}
+{"t": "2026-12-21T13:32:45", "woo": 60954, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 773, "city_id": 8, "country_id": 49, "title": "Led solarna ulična lampa sa - 300 W", "description": "(553 znakova)", "price": 199.0, "sku_number": "EG-60954"}}
+{"t": "2026-12-21T13:32:47", "woo": 60954, "event": "create_ok", "listing": 82311833}
+{"t": "2026-12-21T13:32:49", "woo": 60954, "event": "image_ok", "listing": 82311833, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Solarna-ulicna-lampa-sa-panelom.jpg"}
+{"t": "2026-12-21T13:32:49", "woo": 60954, "event": "publish_response", "listing": 82311833, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:32:50", "woo": 60954, "event": "published_verified", "listing": 82311833}
+{"t": "2026-12-21T13:32:51", "woo": 23953, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 773, "city_id": 8, "country_id": 49, "title": "Solarna ulična lampa - 1200 W", "description": "(48 znakova)", "price": 199.0, "sku_number": "EG-23953"}}
+{"t": "2026-12-21T13:32:52", "woo": 23953, "event": "create_ok", "listing": 82311836}
+{"t": "2026-12-21T13:32:54", "woo": 23953, "event": "image_ok", "listing": 82311836, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/H3d31835606574e05b9a667b8a9ec7036H.jpg"}
+{"t": "2026-12-21T13:32:55", "woo": 23953, "event": "publish_response", "listing": 82311836, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:32:56", "woo": 23953, "event": "published_verified", "listing": 82311836}
+{"t": "2026-12-21T13:32:57", "woo": 60876, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 773, "city_id": 8, "country_id": 49, "title": "Led solarni reflektor - 300W", "description": "(552 znakova)", "price": 199.0, "sku_number": "EG-60876"}}
+{"t": "2026-12-21T13:32:58", "woo": 60876, "event": "create_ok", "listing": 82311840}
+{"t": "2026-12-21T13:33:00", "woo": 60876, "event": "image_ok", "listing": 82311840, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/83111300_957394431353537_9133233725717348352_o.jpg"}
+{"t": "2026-12-21T13:33:02", "woo": 60876, "event": "image_ok", "listing": 82311840, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/refkletor.jpg"}
+{"t": "2026-12-21T13:33:03", "woo": 60876, "event": "publish_response", "listing": 82311840, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:33:03", "woo": 60876, "event": "published_verified", "listing": 82311840}
+{"t": "2026-12-21T13:33:04", "woo": 10466, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 773, "city_id": 8, "country_id": 49, "title": "Reflektor - 100W", "description": "(73 znakova)", "price": 199.0, "sku_number": "EG-10466"}}
+{"t": "2026-12-21T13:33:06", "woo": 10466, "event": "create_ok", "listing": 82311844}
+{"t": "2026-12-21T13:33:08", "woo": 10466, "event": "image_ok", "listing": 82311844, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Solarni-reflektor.jpg"}
+{"t": "2026-12-21T13:33:08", "woo": 10466, "event": "publish_response", "listing": 82311844, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:33:09", "woo": 10466, "event": "published_verified", "listing": 82311844}
+{"t": "2026-12-21T13:33:10", "woo": 30280, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 673, "city_id": 8, "country_id": 49, "title": "Žičani box za pse - 107.5x71.5x79 cm", "description": "(523 znakova)", "price": 195.0, "sku_number": "EG-30280"}}
+{"t": "2026-12-21T13:33:12", "woo": 30280, "event": "create_ok", "listing": 82311847}
+{"t": "2026-12-21T13:33:13", "woo": 30280, "event": "image_ok", "listing": 82311847, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Zicani-box-za-psa-pawise.jpg"}
+{"t": "2026-12-21T13:33:15", "woo": 30280, "event": "image_ok", "listing": 82311847, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/zicani-box-za-pse.jpg"}
+{"t": "2026-12-21T13:33:16", "woo": 30280, "event": "publish_response", "listing": 82311847, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:33:17", "woo": 30280, "event": "published_verified", "listing": 82311847}
+{"t": "2026-12-21T13:33:18", "woo": 18405, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 673, "city_id": 8, "country_id": 49, "title": "Putna kutija za pse - 91x63x63 cm", "description": "(893 znakova)", "price": 195.0, "sku_number": "EG-18405"}}
+{"t": "2026-12-21T13:33:19", "woo": 18405, "event": "create_ok", "listing": 82311853}
+{"t": "2026-12-21T13:33:21", "woo": 18405, "event": "image_ok", "listing": 82311853, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/New-Project-2020-02-25T152201.043.png"}
+{"t": "2026-12-21T13:33:23", "woo": 18405, "event": "image_ok", "listing": 82311853, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/New-Project-2020-02-25T152239.988.png"}
+{"t": "2026-12-21T13:33:24", "woo": 18405, "event": "image_ok", "listing": 82311853, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/New-Project-2020-02-25T152220.586.png"}
+{"t": "2026-12-21T13:33:24", "woo": 18405, "event": "publish_response", "listing": 82311853, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:33:25", "woo": 18405, "event": "published_verified", "listing": 82311853}
+{"t": "2026-12-21T13:33:26", "woo": 51172, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1104, "city_id": 8, "country_id": 49, "title": "Mreža za ovce - električni čuvar - 108 cm 50m", "description": "(838 znakova)", "price": 189.0, "sku_number": "EG-51172"}}
+{"t": "2026-12-21T13:33:28", "woo": 51172, "event": "create_ok", "listing": 82311856}
+{"t": "2026-12-21T13:33:30", "woo": 51172, "event": "image_ok", "listing": 82311856, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Mreza-za-ovce-kerbl-elektricna.jpg"}
+{"t": "2026-12-21T13:33:31", "woo": 51172, "event": "image_ok", "listing": 82311856, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Mreza-kerbl-elektricni-pastir.jpg"}
+{"t": "2026-12-21T13:33:33", "woo": 51172, "event": "image_ok", "listing": 82311856, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Mreza-kerbl.jpg"}
+{"t": "2026-12-21T13:33:34", "woo": 51172, "event": "image_ok", "listing": 82311856, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Mreza-za-ovce-kerbl-elektricna-1.jpg"}
+{"t": "2026-12-21T13:33:36", "woo": 51172, "event": "image_ok", "listing": 82311856, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Mreza-za-ovce-Kerbl-pastir.jpg"}
+{"t": "2026-12-21T13:33:37", "woo": 51172, "event": "image_ok", "listing": 82311856, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Mreza-za-ovce-Kerbl.jpg"}
+{"t": "2026-12-21T13:33:38", "woo": 51172, "event": "publish_response", "listing": 82311856, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:33:39", "woo": 51172, "event": "published_verified", "listing": 82311856}
+{"t": "2026-12-21T13:33:40", "woo": 62129, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 673, "city_id": 8, "country_id": 49, "title": "Transportni box za pse Gulliver - - Gulliver 6 - 92x64x66 cm", "description": "(586 znakova)", "price": 189.0, "sku_number": "EG-62129"}}
+{"t": "2026-12-21T13:33:41", "woo": 62129, "event": "create_ok", "listing": 82311862}
+{"t": "2026-12-21T13:33:43", "woo": 62129, "event": "image_ok", "listing": 82311862, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/transportni-box-gulliver-iata.jpg"}
+{"t": "2026-12-21T13:33:43", "woo": 62129, "event": "publish_response", "listing": 82311862, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:33:44", "woo": 62129, "event": "published_verified", "listing": 82311862}
+{"t": "2026-12-21T13:33:45", "woo": 61147, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1104, "city_id": 8, "country_id": 49, "title": "Mreža za ovce električnog pastira - dupli - 90 cm x 50m", "description": "(835 znakova)", "price": 179.0, "sku_number": "EG-61147"}}
+{"t": "2026-12-21T13:33:47", "woo": 61147, "event": "create_ok", "listing": 82311865}
+{"t": "2026-12-21T13:33:49", "woo": 61147, "event": "image_ok", "listing": 82311865, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/208491.jpg"}
+{"t": "2026-12-21T13:33:51", "woo": 61147, "event": "image_ok", "listing": 82311865, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/ovce_1080x1080.jpg"}
+{"t": "2026-12-21T13:33:53", "woo": 61147, "event": "image_ok", "listing": 82311865, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/26c39b8e-adc6-4f1a-9777-5d1f4b7517c9.png"}
+{"t": "2026-12-21T13:33:53", "woo": 61147, "event": "publish_response", "listing": 82311865, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:33:54", "woo": 61147, "event": "published_verified", "listing": 82311865}
+{"t": "2026-12-21T13:33:55", "woo": 55123, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 747, "city_id": 8, "country_id": 49, "attributes": [], "title": "Umjetna palma - 210 cm - 12 listova", "description": "(857 znakova)", "price": 179.0, "sku_number": "EG-55123"}}
+{"t": "2026-12-21T13:33:57", "woo": 55123, "event": "create_ok", "listing": 82311869}
+{"t": "2026-12-21T13:33:59", "woo": 55123, "event": "image_ok", "listing": 82311869, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/2-1-5.jpg"}
+{"t": "2026-12-21T13:34:00", "woo": 55123, "event": "image_ok", "listing": 82311869, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Umjetna-palma-Coconut1.jpg"}
+{"t": "2026-12-21T13:34:01", "woo": 55123, "event": "publish_response", "listing": 82311869, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:34:02", "woo": 55123, "event": "published_verified", "listing": 82311869}
+{"t": "2026-12-21T13:34:03", "woo": 55115, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 747, "city_id": 8, "country_id": 49, "attributes": [], "title": "Umjetna palma - 240 cm - 15 listova", "description": "(848 znakova)", "price": 179.0, "sku_number": "EG-55115"}}
+{"t": "2026-12-21T13:34:04", "woo": 55115, "event": "create_ok", "listing": 82311871}
+{"t": "2026-12-21T13:34:06", "woo": 55115, "event": "image_ok", "listing": 82311871, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Umjetna-palma-Natural1.webp"}
+{"t": "2026-12-21T13:34:06", "woo": 55115, "event": "publish_response", "listing": 82311871, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:34:07", "woo": 55115, "event": "published_verified", "listing": 82311871}
+{"t": "2026-12-21T13:34:08", "woo": 61089, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1104, "city_id": 8, "country_id": 49, "title": "Mreža električnog pastira za ovce Titan - 108 cm x 50m", "description": "(1071 znakova)", "price": 179.0, "sku_number": "EG-61089"}}
+{"t": "2026-12-21T13:34:09", "woo": 61089, "event": "create_ok", "listing": 82311874}
+{"t": "2026-12-21T13:34:12", "woo": 61089, "event": "image_ok", "listing": 82311874, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/175917.jpg"}
+{"t": "2026-12-21T13:34:13", "woo": 61089, "event": "image_ok", "listing": 82311874, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/152092.jpg"}
+{"t": "2026-12-21T13:34:14", "woo": 61089, "event": "image_ok", "listing": 82311874, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/177867.jpg"}
+{"t": "2026-12-21T13:34:16", "woo": 61089, "event": "image_ok", "listing": 82311874, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/177868.jpg"}
+{"t": "2026-12-21T13:34:16", "woo": 61089, "event": "publish_response", "listing": 82311874, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:34:17", "woo": 61089, "event": "published_verified", "listing": 82311874}
+{"t": "2026-12-21T13:34:18", "woo": 41325, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 671, "city_id": 8, "country_id": 49, "title": "Kućica za pse - L 100x88x99 cm", "description": "(1543 znakova)", "price": 179.0, "sku_number": "EG-41325"}}
+{"t": "2026-12-21T13:34:19", "woo": 41325, "event": "create_ok", "listing": 82311880}
+{"t": "2026-12-21T13:34:22", "woo": 41325, "event": "image_ok", "listing": 82311880, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/kucica-za-pse-NMPet.png"}
+{"t": "2026-12-21T13:34:25", "woo": 41325, "event": "image_ok", "listing": 82311880, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/kucica-za-pse-kuca.png"}
+{"t": "2026-12-21T13:34:26", "woo": 41325, "event": "image_ok", "listing": 82311880, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/1000065172.jpg"}
+{"t": "2026-12-21T13:34:29", "woo": 41325, "event": "image_ok", "listing": 82311880, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/kucica-za-pse-kuca-nmpet.png"}
+{"t": "2026-12-21T13:34:29", "woo": 41325, "event": "publish_response", "listing": 82311880, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:34:30", "woo": 41325, "event": "published_verified", "listing": 82311880}
+{"t": "2026-12-21T13:34:32", "woo": 30975, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 673, "city_id": 8, "country_id": 49, "title": "Transportni box za pse Easy-go - L 82x59x59 cm", "description": "(583 znakova)", "price": 179.0, "sku_number": "EG-30975"}}
+{"t": "2026-12-21T13:34:33", "woo": 30975, "event": "create_ok", "listing": 82311889}
+{"t": "2026-12-21T13:34:35", "woo": 30975, "event": "image_ok", "listing": 82311889, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/8097-1.png"}
+{"t": "2026-12-21T13:34:36", "woo": 30975, "event": "image_ok", "listing": 82311889, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/8097-2.png"}
+{"t": "2026-12-21T13:34:38", "woo": 30975, "event": "image_ok", "listing": 82311889, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/8097-3.png"}
+{"t": "2026-12-21T13:34:39", "woo": 30975, "event": "image_ok", "listing": 82311889, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/8097-4.png"}
+{"t": "2026-12-21T13:34:40", "woo": 30975, "event": "publish_response", "listing": 82311889, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:34:41", "woo": 30975, "event": "published_verified", "listing": 82311889}
+{"t": "2026-12-21T13:34:42", "woo": 60846, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1097, "city_id": 8, "country_id": 49, "attributes": [{"id": 7077, "value": "Prodaja"}], "title": "Agri folija za baliranje - 750 mm x 1500 m x 25 my", "description": "(545 znakova)", "price": 179.0, "sku_number": "EG-60846"}}
+{"t": "2026-12-21T13:34:43", "woo": 60846, "event": "create_ok", "listing": 82311892}
+{"t": "2026-12-21T13:34:45", "woo": 60846, "event": "image_ok", "listing": 82311892, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Agri-folija-Ulith2.png"}
+{"t": "2026-12-21T13:34:46", "woo": 60846, "event": "image_ok", "listing": 82311892, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Agri-folija-Ulith.png"}
+{"t": "2026-12-21T13:34:47", "woo": 60846, "event": "publish_response", "listing": 82311892, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:34:48", "woo": 60846, "event": "published_verified", "listing": 82311892}
+{"t": "2026-12-21T13:34:49", "woo": 60843, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1097, "city_id": 8, "country_id": 49, "attributes": [{"id": 7077, "value": "Prodaja"}], "title": "Mreža za baliranje - 2000m", "description": "(41 znakova)", "price": 177.0, "sku_number": "EG-60843"}}
+{"t": "2026-12-21T13:34:50", "woo": 60843, "event": "create_ok", "listing": 82311896}
+{"t": "2026-12-21T13:34:52", "woo": 60843, "event": "image_ok", "listing": 82311896, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/image.jpg"}
+{"t": "2026-12-21T13:34:53", "woo": 60843, "event": "image_ok", "listing": 82311896, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/img-1713972165-11e24a73832e.jpeg"}
+{"t": "2026-12-21T13:34:54", "woo": 60843, "event": "publish_response", "listing": 82311896, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:34:55", "woo": 60843, "event": "published_verified", "listing": 82311896}
+{"t": "2026-12-21T13:34:56", "woo": 61128, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1104, "city_id": 8, "country_id": 49, "title": "Mreža za ovce - električni čuvar - 90 cm 50m", "description": "(837 znakova)", "price": 169.0, "sku_number": "EG-61128"}}
+{"t": "2026-12-21T13:34:57", "woo": 61128, "event": "create_ok", "listing": 82311902}
+{"t": "2026-12-21T13:34:59", "woo": 61128, "event": "image_ok", "listing": 82311902, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Mreza-za-ovce-kerbl-elektricna.jpg"}
+{"t": "2026-12-21T13:35:01", "woo": 61128, "event": "image_ok", "listing": 82311902, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Mreza-kerbl-elektricni-pastir.jpg"}
+{"t": "2026-12-21T13:35:02", "woo": 61128, "event": "image_ok", "listing": 82311902, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Mreza-kerbl.jpg"}
+{"t": "2026-12-21T13:35:04", "woo": 61128, "event": "image_ok", "listing": 82311902, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Mreza-za-ovce-kerbl-elektricna-1.jpg"}
+{"t": "2026-12-21T13:35:06", "woo": 61128, "event": "image_ok", "listing": 82311902, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Mreza-za-ovce-Kerbl-pastir.jpg"}
+{"t": "2026-12-21T13:35:07", "woo": 61128, "event": "image_ok", "listing": 82311902, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Mreza-za-ovce-Kerbl.jpg"}
+{"t": "2026-12-21T13:35:08", "woo": 61128, "event": "publish_response", "listing": 82311902, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:35:09", "woo": 61128, "event": "published_verified", "listing": 82311902}
+{"t": "2026-12-21T13:35:10", "woo": 49847, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 671, "city_id": 8, "country_id": 49, "title": "Ograda za psa NMPet - 6 - 100x120 cm x 6 panela", "description": "(710 znakova)", "price": 169.0, "sku_number": "EG-49847"}}
+{"t": "2026-12-21T13:35:11", "woo": 49847, "event": "create_ok", "listing": 82311907}
+{"t": "2026-12-21T13:35:13", "woo": 49847, "event": "image_ok", "listing": 82311907, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Ograda-za-psa-NMPet.webp"}
+{"t": "2026-12-21T13:35:15", "woo": 49847, "event": "image_ok", "listing": 82311907, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Ograda-za-psa-NMPet1.webp"}
+{"t": "2026-12-21T13:35:16", "woo": 49847, "event": "image_ok", "listing": 82311907, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Ograda-za-psa-NMPet2.webp"}
+{"t": "2026-12-21T13:35:17", "woo": 49847, "event": "image_ok", "listing": 82311907, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Ograda-za-psa-NMPet3.webp"}
+{"t": "2026-12-21T13:35:18", "woo": 49847, "event": "publish_response", "listing": 82311907, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:35:19", "woo": 49847, "event": "published_verified", "listing": 82311907}
+{"t": "2026-12-21T13:35:20", "woo": 46487, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 671, "city_id": 8, "country_id": 49, "title": "Kućica za psa - 83.8x69x76 cm", "description": "(737 znakova)", "price": 169.0, "sku_number": "EG-46487"}}
+{"t": "2026-12-21T13:35:21", "woo": 46487, "event": "create_ok", "listing": 82311912}
+{"t": "2026-12-21T13:35:24", "woo": 46487, "event": "image_ok", "listing": 82311912, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Kucice-za-pse-Petfang.jpg"}
+{"t": "2026-12-21T13:35:25", "woo": 46487, "event": "image_ok", "listing": 82311912, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Kucica-za-psa-Pet-fang.jpg"}
+{"t": "2026-12-21T13:35:26", "woo": 46487, "event": "publish_response", "listing": 82311912, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:35:27", "woo": 46487, "event": "published_verified", "listing": 82311912}
+{"t": "2026-12-21T13:35:28", "woo": 61088, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1104, "city_id": 8, "country_id": 49, "title": "Mreža električnog pastira za ovce Titan - 90 cm x 50m", "description": "(1070 znakova)", "price": 169.0, "sku_number": "EG-61088"}}
+{"t": "2026-12-21T13:35:29", "woo": 61088, "event": "create_ok", "listing": 82311913}
+{"t": "2026-12-21T13:35:31", "woo": 61088, "event": "image_ok", "listing": 82311913, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/175917.jpg"}
+{"t": "2026-12-21T13:35:32", "woo": 61088, "event": "image_ok", "listing": 82311913, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/152092.jpg"}
+{"t": "2026-12-21T13:35:33", "woo": 61088, "event": "image_ok", "listing": 82311913, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/177867.jpg"}
+{"t": "2026-12-21T13:35:34", "woo": 61088, "event": "image_ok", "listing": 82311913, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/177868.jpg"}
+{"t": "2026-12-21T13:35:35", "woo": 61088, "event": "publish_response", "listing": 82311913, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:35:36", "woo": 61088, "event": "published_verified", "listing": 82311913}
+{"t": "2026-12-21T13:35:37", "woo": 32806, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 773, "city_id": 8, "country_id": 49, "title": "Solarni - 100W", "description": "(31 znakova)", "price": 169.0, "sku_number": "EG-32806"}}
+{"t": "2026-12-21T13:35:38", "woo": 32806, "event": "create_ok", "listing": 82311920}
+{"t": "2026-12-21T13:35:40", "woo": 32806, "event": "image_ok", "listing": 82311920, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Solarnipanel.jpg"}
+{"t": "2026-12-21T13:35:41", "woo": 32806, "event": "publish_response", "listing": 82311920, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:35:42", "woo": 32806, "event": "published_verified", "listing": 82311920}
+{"t": "2026-12-21T13:35:43", "woo": 23952, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 773, "city_id": 8, "country_id": 49, "title": "Solarna ulična lampa - 1000 W", "description": "(48 znakova)", "price": 169.0, "sku_number": "EG-23952"}}
+{"t": "2026-12-21T13:35:44", "woo": 23952, "event": "create_ok", "listing": 82311922}
+{"t": "2026-12-21T13:35:46", "woo": 23952, "event": "image_ok", "listing": 82311922, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/H3d31835606574e05b9a667b8a9ec7036H.jpg"}
+{"t": "2026-12-21T13:35:46", "woo": 23952, "event": "publish_response", "listing": 82311922, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:35:47", "woo": 23952, "event": "published_verified", "listing": 82311922}
+{"t": "2026-12-21T13:35:48", "woo": 18404, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 673, "city_id": 8, "country_id": 49, "title": "Putna kutija za pse - 81x58x58 cm", "description": "(893 znakova)", "price": 169.0, "sku_number": "EG-18404"}}
+{"t": "2026-12-21T13:35:50", "woo": 18404, "event": "create_ok", "listing": 82311925}
+{"t": "2026-12-21T13:35:52", "woo": 18404, "event": "image_ok", "listing": 82311925, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/New-Project-2020-02-25T152201.043.png"}
+{"t": "2026-12-21T13:35:53", "woo": 18404, "event": "image_ok", "listing": 82311925, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/New-Project-2020-02-25T152239.988.png"}
+{"t": "2026-12-21T13:35:55", "woo": 18404, "event": "image_ok", "listing": 82311925, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/New-Project-2020-02-25T152220.586.png"}
+{"t": "2026-12-21T13:35:55", "woo": 18404, "event": "publish_response", "listing": 82311925, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:35:56", "woo": 18404, "event": "published_verified", "listing": 82311925}
+{"t": "2026-12-21T13:35:57", "woo": 41353, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 764, "city_id": 8, "country_id": 49, "attributes": [], "title": "Zidna lampa - 200 cm 46W", "description": "(620 znakova)", "price": 159.0, "sku_number": "EG-41353"}}
+{"t": "2026-12-21T13:35:58", "woo": 41353, "event": "create_ok", "listing": 82311930}
+{"t": "2026-12-21T13:36:00", "woo": 41353, "event": "image_ok", "listing": 82311930, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/zidna-lampa-greenhouse.jpg"}
+{"t": "2026-12-21T13:36:02", "woo": 41353, "event": "image_ok", "listing": 82311930, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/zidna-lampa.webp"}
+{"t": "2026-12-21T13:36:03", "woo": 41353, "event": "publish_response", "listing": 82311930, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:36:03", "woo": 41353, "event": "published_verified", "listing": 82311930}
+{"t": "2026-12-21T13:36:04", "woo": 55122, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 747, "city_id": 8, "country_id": 49, "attributes": [], "title": "Umjetna palma - 180 cm - 12 listova", "description": "(857 znakova)", "price": 149.0, "sku_number": "EG-55122"}}
+{"t": "2026-12-21T13:36:06", "woo": 55122, "event": "create_ok", "listing": 82311934}
+{"t": "2026-12-21T13:36:08", "woo": 55122, "event": "image_ok", "listing": 82311934, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/2-1-5.jpg"}
+{"t": "2026-12-21T13:36:09", "woo": 55122, "event": "image_ok", "listing": 82311934, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Umjetna-palma-Coconut1.jpg"}
+{"t": "2026-12-21T13:36:10", "woo": 55122, "event": "publish_response", "listing": 82311934, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:36:11", "woo": 55122, "event": "published_verified", "listing": 82311934}
+{"t": "2026-12-21T13:36:12", "woo": 41324, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 671, "city_id": 8, "country_id": 49, "title": "Kućica za pse - M 85x73x80 cm", "description": "(1542 znakova)", "price": 149.0, "sku_number": "EG-41324"}}
+{"t": "2026-12-21T13:36:13", "woo": 41324, "event": "create_ok", "listing": 82311938}
+{"t": "2026-12-21T13:36:16", "woo": 41324, "event": "image_ok", "listing": 82311938, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/kucica-za-pse-NMPet.png"}
+{"t": "2026-12-21T13:36:19", "woo": 41324, "event": "image_ok", "listing": 82311938, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/kucica-za-pse-kuca.png"}
+{"t": "2026-12-21T13:36:20", "woo": 41324, "event": "image_ok", "listing": 82311938, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/1000065172.jpg"}
+{"t": "2026-12-21T13:36:22", "woo": 41324, "event": "image_ok", "listing": 82311938, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/kucica-za-pse-kuca-nmpet.png"}
+{"t": "2026-12-21T13:36:23", "woo": 41324, "event": "publish_response", "listing": 82311938, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:36:24", "woo": 41324, "event": "published_verified", "listing": 82311938}
+{"t": "2026-12-21T13:36:25", "woo": 30974, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 673, "city_id": 8, "country_id": 49, "title": "Transportni box za pse Easy-go - M 66x45x45 cm", "description": "(583 znakova)", "price": 149.0, "sku_number": "EG-30974"}}
+{"t": "2026-12-21T13:36:26", "woo": 30974, "event": "create_ok", "listing": 82311946}
+{"t": "2026-12-21T13:36:28", "woo": 30974, "event": "image_ok", "listing": 82311946, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/8097-1.png"}
+{"t": "2026-12-21T13:36:30", "woo": 30974, "event": "image_ok", "listing": 82311946, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/8097-2.png"}
+{"t": "2026-12-21T13:36:31", "woo": 30974, "event": "image_ok", "listing": 82311946, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/8097-3.png"}
+{"t": "2026-12-21T13:36:33", "woo": 30974, "event": "image_ok", "listing": 82311946, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/8097-4.png"}
+{"t": "2026-12-21T13:36:33", "woo": 30974, "event": "publish_response", "listing": 82311946, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:36:34", "woo": 30974, "event": "published_verified", "listing": 82311946}
+{"t": "2026-12-21T13:36:35", "woo": 32020, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1727, "city_id": 8, "country_id": 49, "title": "Zamka kavez za štetočine - 108x40x45 cm", "description": "(712 znakova)", "price": 149.0, "sku_number": "EG-32020"}}
+{"t": "2026-12-21T13:36:37", "woo": 32020, "event": "create_ok", "listing": 82311951}
+{"t": "2026-12-21T13:36:39", "woo": 32020, "event": "image_ok", "listing": 82311951, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/71hjC0RdcS.jpg"}
+{"t": "2026-12-21T13:36:39", "woo": 32020, "event": "publish_response", "listing": 82311951, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:36:40", "woo": 32020, "event": "published_verified", "listing": 82311951}
+{"t": "2026-12-21T13:36:42", "woo": 62128, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 673, "city_id": 8, "country_id": 49, "title": "Transportni box za pse Gulliver - - Gulliver 5 - 81x61x60 cm", "description": "(586 znakova)", "price": 149.0, "sku_number": "EG-62128"}}
+{"t": "2026-12-21T13:36:43", "woo": 62128, "event": "create_ok", "listing": 82311955}
+{"t": "2026-12-21T13:36:45", "woo": 62128, "event": "image_ok", "listing": 82311955, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/transportni-box-gulliver-iata.jpg"}
+{"t": "2026-12-21T13:36:45", "woo": 62128, "event": "publish_response", "listing": 82311955, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:36:46", "woo": 62128, "event": "published_verified", "listing": 82311955}
+{"t": "2026-12-21T13:36:47", "woo": 60845, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1097, "city_id": 8, "country_id": 49, "attributes": [{"id": 7077, "value": "Prodaja"}], "title": "Agri folija za baliranje - 500 mm x 1800 m x 25 my", "description": "(545 znakova)", "price": 145.0, "sku_number": "EG-60845"}}
+{"t": "2026-12-21T13:36:48", "woo": 60845, "event": "create_ok", "listing": 82311957}
+{"t": "2026-12-21T13:36:50", "woo": 60845, "event": "image_ok", "listing": 82311957, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Agri-folija-Ulith2.png"}
+{"t": "2026-12-21T13:36:52", "woo": 60845, "event": "image_ok", "listing": 82311957, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Agri-folija-Ulith.png"}
+{"t": "2026-12-21T13:36:52", "woo": 60845, "event": "publish_response", "listing": 82311957, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:36:53", "woo": 60845, "event": "published_verified", "listing": 82311957}
+{"t": "2026-12-21T13:36:54", "woo": 55114, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 747, "city_id": 8, "country_id": 49, "attributes": [], "title": "Umjetna palma - 210 cm - 12 listova", "description": "(848 znakova)", "price": 139.0, "sku_number": "EG-55114"}}
+{"t": "2026-12-21T13:36:55", "woo": 55114, "event": "create_ok", "listing": 82311960}
+{"t": "2026-12-21T13:36:57", "woo": 55114, "event": "image_ok", "listing": 82311960, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Umjetna-palma-Natural1.webp"}
+{"t": "2026-12-21T13:36:58", "woo": 55114, "event": "publish_response", "listing": 82311960, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:36:59", "woo": 55114, "event": "published_verified", "listing": 82311960}
+{"t": "2026-12-21T13:37:00", "woo": 55078, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 773, "city_id": 8, "country_id": 49, "title": "Solarna LED COB traka sa solarnim - 20m", "description": "(1050 znakova)", "price": 139.0, "sku_number": "EG-55078"}}
+{"t": "2026-12-21T13:37:01", "woo": 55078, "event": "create_ok", "listing": 82311962}
+{"t": "2026-12-21T13:37:03", "woo": 55078, "event": "image_ok", "listing": 82311962, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/S6de0caddcb314d4c8cf90a5a7c2c0cd5W.webp"}
+{"t": "2026-12-21T13:37:04", "woo": 55078, "event": "publish_response", "listing": 82311962, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:37:05", "woo": 55078, "event": "published_verified", "listing": 82311962}
+{"t": "2026-12-21T13:37:06", "woo": 35796, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 695, "city_id": 8, "country_id": 49, "attributes": [], "title": "Kavez za glodavce - 101x43x51 cm", "description": "(449 znakova)", "price": 139.0, "sku_number": "EG-35796"}}
+{"t": "2026-12-21T13:37:07", "woo": 35796, "event": "create_ok", "listing": 82311964}
+{"t": "2026-12-21T13:37:09", "woo": 35796, "event": "image_ok", "listing": 82311964, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/39063-scaled-1.jpg"}
+{"t": "2026-12-21T13:37:10", "woo": 35796, "event": "publish_response", "listing": 82311964, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:37:11", "woo": 35796, "event": "published_verified", "listing": 82311964}
+{"t": "2026-12-21T13:37:12", "woo": 30279, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 673, "city_id": 8, "country_id": 49, "title": "Žičani box za pse - 92x57x63 cm", "description": "(518 znakova)", "price": 139.0, "sku_number": "EG-30279"}}
+{"t": "2026-12-21T13:37:13", "woo": 30279, "event": "create_ok", "listing": 82311971}
+{"t": "2026-12-21T13:37:15", "woo": 30279, "event": "image_ok", "listing": 82311971, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Zicani-box-za-psa-pawise.jpg"}
+{"t": "2026-12-21T13:37:17", "woo": 30279, "event": "image_ok", "listing": 82311971, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/zicani-box-za-pse.jpg"}
+{"t": "2026-12-21T13:37:17", "woo": 30279, "event": "publish_response", "listing": 82311971, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:37:18", "woo": 30279, "event": "published_verified", "listing": 82311971}
+{"t": "2026-12-21T13:37:19", "woo": 60953, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 773, "city_id": 8, "country_id": 49, "title": "Solarna ulična lampa - 800 W", "description": "(46 znakova)", "price": 139.0, "sku_number": "EG-60953"}}
+{"t": "2026-12-21T13:37:21", "woo": 60953, "event": "create_ok", "listing": 82311974}
+{"t": "2026-12-21T13:37:22", "woo": 60953, "event": "image_ok", "listing": 82311974, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/H3d31835606574e05b9a667b8a9ec7036H.jpg"}
+{"t": "2026-12-21T13:37:23", "woo": 60953, "event": "publish_response", "listing": 82311974, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:37:24", "woo": 60953, "event": "published_verified", "listing": 82311974}
+{"t": "2026-12-21T13:37:25", "woo": 18403, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 673, "city_id": 8, "country_id": 49, "title": "Putna kutija za pse - 70x52x52 cm", "description": "(893 znakova)", "price": 139.0, "sku_number": "EG-18403"}}
+{"t": "2026-12-21T13:37:26", "woo": 18403, "event": "create_ok", "listing": 82311976}
+{"t": "2026-12-21T13:37:28", "woo": 18403, "event": "image_ok", "listing": 82311976, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/New-Project-2020-02-25T152201.043.png"}
+{"t": "2026-12-21T13:37:30", "woo": 18403, "event": "image_ok", "listing": 82311976, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/New-Project-2020-02-25T152239.988.png"}
+{"t": "2026-12-21T13:37:31", "woo": 18403, "event": "image_ok", "listing": 82311976, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/New-Project-2020-02-25T152220.586.png"}
+{"t": "2026-12-21T13:37:32", "woo": 18403, "event": "publish_response", "listing": 82311976, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:37:33", "woo": 18403, "event": "published_verified", "listing": 82311976}
+{"t": "2026-12-21T13:37:34", "woo": 60837, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 773, "city_id": 8, "country_id": 49, "title": "Reflektor solarni - 150W", "description": "(153 znakova)", "price": 139.0, "sku_number": "EG-60837"}}
+{"t": "2026-12-21T13:37:35", "woo": 60837, "event": "create_ok", "listing": 82311980}
+{"t": "2026-12-21T13:37:37", "woo": 60837, "event": "image_ok", "listing": 82311980, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/reflektor-solarni.jpg"}
+{"t": "2026-12-21T13:37:38", "woo": 60837, "event": "publish_response", "listing": 82311980, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:37:39", "woo": 60837, "event": "published_verified", "listing": 82311980}
+{"t": "2026-12-21T13:37:40", "woo": 18373, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 673, "city_id": 8, "country_id": 49, "title": "Bazen za psa - 160x30 cm", "description": "(712 znakova)", "price": 135.0, "sku_number": "EG-18373"}}
+{"t": "2026-12-21T13:37:41", "woo": 18373, "event": "create_ok", "listing": 82311983}
+{"t": "2026-12-21T13:37:43", "woo": 18373, "event": "image_ok", "listing": 82311983, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/80750-1-1.jpg"}
+{"t": "2026-12-21T13:37:45", "woo": 18373, "event": "image_ok", "listing": 82311983, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/823981-1.jpg"}
+{"t": "2026-12-21T13:37:46", "woo": 18373, "event": "image_ok", "listing": 82311983, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/823982-1.jpg"}
+{"t": "2026-12-21T13:37:47", "woo": 18373, "event": "publish_response", "listing": 82311983, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:37:48", "woo": 18373, "event": "published_verified", "listing": 82311983}
+{"t": "2026-12-21T13:37:49", "woo": 10465, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 773, "city_id": 8, "country_id": 49, "title": "Reflektor - 60W", "description": "(72 znakova)", "price": 130.0, "sku_number": "EG-10465"}}
+{"t": "2026-12-21T13:37:50", "woo": 10465, "event": "create_ok", "listing": 82311986}
+{"t": "2026-12-21T13:37:52", "woo": 10465, "event": "image_ok", "listing": 82311986, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Solarni-reflektor.jpg"}
+{"t": "2026-12-21T13:37:52", "woo": 10465, "event": "publish_response", "listing": 82311986, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:37:53", "woo": 10465, "event": "published_verified", "listing": 82311986}
+{"t": "2026-12-21T13:37:54", "woo": 49846, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 671, "city_id": 8, "country_id": 49, "title": "Ograda za psa NMPet - 6 - 80x100 cm x 6 panela", "description": "(709 znakova)", "price": 129.0, "sku_number": "EG-49846"}}
+{"t": "2026-12-21T13:37:56", "woo": 49846, "event": "create_ok", "listing": 82311989}
+{"t": "2026-12-21T13:37:58", "woo": 49846, "event": "image_ok", "listing": 82311989, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Ograda-za-psa-NMPet.webp"}
+{"t": "2026-12-21T13:37:59", "woo": 49846, "event": "image_ok", "listing": 82311989, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Ograda-za-psa-NMPet1.webp"}
+{"t": "2026-12-21T13:38:01", "woo": 49846, "event": "image_ok", "listing": 82311989, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Ograda-za-psa-NMPet2.webp"}
+{"t": "2026-12-21T13:38:02", "woo": 49846, "event": "image_ok", "listing": 82311989, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Ograda-za-psa-NMPet3.webp"}
+{"t": "2026-12-21T13:38:03", "woo": 49846, "event": "publish_response", "listing": 82311989, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:38:04", "woo": 49846, "event": "published_verified", "listing": 82311989}
+{"t": "2026-12-21T13:38:05", "woo": 24198, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 673, "city_id": 8, "country_id": 49, "title": "Krevet za pse - 90x59 cm", "description": "(956 znakova)", "price": 129.0, "sku_number": "EG-24198"}}
+{"t": "2026-12-21T13:38:06", "woo": 24198, "event": "create_ok", "listing": 82311993}
+{"t": "2026-12-21T13:38:08", "woo": 24198, "event": "image_ok", "listing": 82311993, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/166733.jpg"}
+{"t": "2026-12-21T13:38:09", "woo": 24198, "event": "image_ok", "listing": 82311993, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/166392.jpg"}
+{"t": "2026-12-21T13:38:10", "woo": 24198, "event": "image_ok", "listing": 82311993, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/166397.jpg"}
+{"t": "2026-12-21T13:38:11", "woo": 24198, "event": "image_ok", "listing": 82311993, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/167227.jpg"}
+{"t": "2026-12-21T13:38:12", "woo": 24198, "event": "publish_response", "listing": 82311993, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:38:13", "woo": 24198, "event": "published_verified", "listing": 82311993}
+{"t": "2026-12-21T13:38:14", "woo": 62127, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 673, "city_id": 8, "country_id": 49, "title": "Transportni box za pse Gulliver - - Gulliver 4 - 71x51x50 cm", "description": "(586 znakova)", "price": 129.0, "sku_number": "EG-62127"}}
+{"t": "2026-12-21T13:38:15", "woo": 62127, "event": "create_ok", "listing": 82311998}
+{"t": "2026-12-21T13:38:17", "woo": 62127, "event": "image_ok", "listing": 82311998, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/transportni-box-gulliver-iata.jpg"}
+{"t": "2026-12-21T13:38:18", "woo": 62127, "event": "publish_response", "listing": 82311998, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:38:18", "woo": 62127, "event": "published_verified", "listing": 82311998}
+{"t": "2026-12-21T13:38:20", "woo": 41352, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 764, "city_id": 8, "country_id": 49, "attributes": [], "title": "Zidna lampa - 150 cm 30W", "description": "(620 znakova)", "price": 125.0, "sku_number": "EG-41352"}}
+{"t": "2026-12-21T13:38:21", "woo": 41352, "event": "create_ok", "listing": 82312001}
+{"t": "2026-12-21T13:38:23", "woo": 41352, "event": "image_ok", "listing": 82312001, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/zidna-lampa-greenhouse.jpg"}
+{"t": "2026-12-21T13:38:25", "woo": 41352, "event": "image_ok", "listing": 82312001, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/zidna-lampa.webp"}
+{"t": "2026-12-21T13:38:25", "woo": 41352, "event": "publish_response", "listing": 82312001, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:38:26", "woo": 41352, "event": "published_verified", "listing": 82312001}
+{"t": "2026-12-21T13:38:27", "woo": 30278, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 673, "city_id": 8, "country_id": 49, "title": "Žičani box za pse - 78x48x55 cm", "description": "(518 znakova)", "price": 125.0, "sku_number": "EG-30278"}}
+{"t": "2026-12-21T13:38:29", "woo": 30278, "event": "create_ok", "listing": 82312008}
+{"t": "2026-12-21T13:38:30", "woo": 30278, "event": "image_ok", "listing": 82312008, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Zicani-box-za-psa-pawise.jpg"}
+{"t": "2026-12-21T13:38:32", "woo": 30278, "event": "image_ok", "listing": 82312008, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/zicani-box-za-pse.jpg"}
+{"t": "2026-12-21T13:38:33", "woo": 30278, "event": "publish_response", "listing": 82312008, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:38:34", "woo": 30278, "event": "published_verified", "listing": 82312008}
+{"t": "2026-12-21T13:38:35", "woo": 62348, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2359, "city_id": 8, "country_id": 49, "attributes": [], "title": "Ručna presa za voće i topionik voska 12 L - HM003", "description": "(567 znakova)", "price": 119.0, "sku_number": "EG-62348"}}
+{"t": "2026-12-21T13:38:36", "woo": 62348, "event": "create_ok", "listing": 82312011}
+{"t": "2026-12-21T13:38:39", "woo": 62348, "event": "image_ok", "listing": 82312011, "url": "https://eurogarden.ba/wp-content/uploads/2026/12/Rucna-presa-za-voce-topionik-voska.png"}
+{"t": "2026-12-21T13:38:39", "woo": 62348, "event": "publish_response", "listing": 82312011, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:38:40", "woo": 62348, "event": "published_verified", "listing": 82312011}
+{"t": "2026-12-21T13:38:41", "woo": 55121, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 747, "city_id": 8, "country_id": 49, "attributes": [], "title": "Umjetna palma - 150 cm - 9 listova", "description": "(856 znakova)", "price": 119.0, "sku_number": "EG-55121"}}
+{"t": "2026-12-21T13:38:43", "woo": 55121, "event": "create_ok", "listing": 82312013}
+{"t": "2026-12-21T13:38:45", "woo": 55121, "event": "image_ok", "listing": 82312013, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/2-1-5.jpg"}
+{"t": "2026-12-21T13:38:46", "woo": 55121, "event": "image_ok", "listing": 82312013, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Umjetna-palma-Coconut1.jpg"}
+{"t": "2026-12-21T13:38:47", "woo": 55121, "event": "publish_response", "listing": 82312013, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:38:48", "woo": 55121, "event": "published_verified", "listing": 82312013}
+{"t": "2026-12-21T13:38:49", "woo": 25970, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 673, "city_id": 8, "country_id": 49, "title": "Kavez za - 63x48x57 cm- 1 vrata", "description": "(420 znakova)", "price": 119.0, "sku_number": "EG-25970"}}
+{"t": "2026-12-21T13:38:50", "woo": 25970, "event": "create_ok", "listing": 82312017}
+{"t": "2026-12-21T13:38:52", "woo": 25970, "event": "image_ok", "listing": 82312017, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/89018.jpg"}
+{"t": "2026-12-21T13:38:53", "woo": 25970, "event": "image_ok", "listing": 82312017, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/89011.jpg"}
+{"t": "2026-12-21T13:38:55", "woo": 25970, "event": "image_ok", "listing": 82312017, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/172265.jpg"}
+{"t": "2026-12-21T13:38:56", "woo": 25970, "event": "image_ok", "listing": 82312017, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/172269.jpg"}
+{"t": "2026-12-21T13:38:57", "woo": 25970, "event": "image_ok", "listing": 82312017, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/10568.jpg"}
+{"t": "2026-12-21T13:38:58", "woo": 25970, "event": "publish_response", "listing": 82312017, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:38:59", "woo": 25970, "event": "published_verified", "listing": 82312017}
+{"t": "2026-12-21T13:39:00", "woo": 55191, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 747, "city_id": 8, "country_id": 49, "attributes": [], "title": "Umjetni bor - čempres u - 120 cm", "description": "(809 znakova)", "price": 115.0, "sku_number": "EG-55191"}}
+{"t": "2026-12-21T13:39:01", "woo": 55191, "event": "create_ok", "listing": 82312022}
+{"t": "2026-12-21T13:39:04", "woo": 55191, "event": "image_ok", "listing": 82312022, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Northlight-4-Unlit-Artificial-Potted-Two-Tone-Cypress-Tree_864c1e8e-e34a-43c6-a50c-7ee18fb1bd1d.f4b685bf5db83b82fe9de296081325d5.webp"}
+{"t": "2026-12-21T13:39:04", "woo": 55191, "event": "publish_response", "listing": 82312022, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:39:05", "woo": 55191, "event": "published_verified", "listing": 82312022}
+{"t": "2026-12-21T13:39:06", "woo": 10464, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 773, "city_id": 8, "country_id": 49, "title": "Reflektor - 40W", "description": "(72 znakova)", "price": 115.0, "sku_number": "EG-10464"}}
+{"t": "2026-12-21T13:39:07", "woo": 10464, "event": "create_ok", "listing": 82312024}
+{"t": "2026-12-21T13:39:09", "woo": 10464, "event": "image_ok", "listing": 82312024, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Solarni-reflektor.jpg"}
+{"t": "2026-12-21T13:39:10", "woo": 10464, "event": "publish_response", "listing": 82312024, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:39:11", "woo": 10464, "event": "published_verified", "listing": 82312024}
+{"t": "2026-12-21T13:39:12", "woo": 55105, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 747, "city_id": 8, "country_id": 49, "attributes": [], "title": "Umjetno drvce Tea - 150 cm", "description": "(893 znakova)", "price": 110.0, "sku_number": "EG-55105"}}
+{"t": "2026-12-21T13:39:13", "woo": 55105, "event": "create_ok", "listing": 82312029}
+{"t": "2026-12-21T13:39:15", "woo": 55105, "event": "image_ok", "listing": 82312029, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Umjetno-drvce-Tea-Rose.jpg"}
+{"t": "2026-12-21T13:39:16", "woo": 55105, "event": "publish_response", "listing": 82312029, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:39:17", "woo": 55105, "event": "published_verified", "listing": 82312029}
+{"t": "2026-12-21T13:39:18", "woo": 55113, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 747, "city_id": 8, "country_id": 49, "attributes": [], "title": "Umjetna palma - 180 cm - 12 listova", "description": "(848 znakova)", "price": 109.0, "sku_number": "EG-55113"}}
+{"t": "2026-12-21T13:39:19", "woo": 55113, "event": "create_ok", "listing": 82312031}
+{"t": "2026-12-21T13:39:21", "woo": 55113, "event": "image_ok", "listing": 82312031, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Umjetna-palma-Natural1.webp"}
+{"t": "2026-12-21T13:39:21", "woo": 55113, "event": "publish_response", "listing": 82312031, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:39:22", "woo": 55113, "event": "published_verified", "listing": 82312031}
+{"t": "2026-12-21T13:39:23", "woo": 19206, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 673, "city_id": 8, "country_id": 49, "title": "Ležaljka za pse Oxford - 120x85 cm / Siva", "description": "(543 znakova)", "price": 109.0, "sku_number": "EG-19206"}}
+{"t": "2026-12-21T13:39:25", "woo": 19206, "event": "create_ok", "listing": 82312035}
+{"t": "2026-12-21T13:39:27", "woo": 19206, "event": "image_ok", "listing": 82312035, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/80435.jpg"}
+{"t": "2026-12-21T13:39:28", "woo": 19206, "event": "image_ok", "listing": 82312035, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/84993-1.jpg"}
+{"t": "2026-12-21T13:39:29", "woo": 19206, "event": "image_ok", "listing": 82312035, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/849921.jpg"}
+{"t": "2026-12-21T13:39:30", "woo": 19206, "event": "publish_response", "listing": 82312035, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:39:31", "woo": 19206, "event": "published_verified", "listing": 82312035}
+{"t": "2026-12-21T13:39:32", "woo": 19208, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 673, "city_id": 8, "country_id": 49, "title": "Ležaljka za pse Oxford - 120x85 cm / Svijetlo plava", "description": "(553 znakova)", "price": 109.0, "sku_number": "EG-19208"}}
+{"t": "2026-12-21T13:39:33", "woo": 19208, "event": "create_ok", "listing": 82312037}
+{"t": "2026-12-21T13:39:35", "woo": 19208, "event": "image_ok", "listing": 82312037, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/8043730-1.jpg"}
+{"t": "2026-12-21T13:39:37", "woo": 19208, "event": "image_ok", "listing": 82312037, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/84993-1.jpg"}
+{"t": "2026-12-21T13:39:38", "woo": 19208, "event": "image_ok", "listing": 82312037, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/849921.jpg"}
+{"t": "2026-12-21T13:39:38", "woo": 19208, "event": "publish_response", "listing": 82312037, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:39:40", "woo": 19208, "event": "published_verified", "listing": 82312037}
+{"t": "2026-12-21T13:39:41", "woo": 55165, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 747, "city_id": 8, "country_id": 49, "attributes": [], "title": "Umjetno ukrasno spiralno - 120 cm", "description": "(821 znakova)", "price": 99.0, "sku_number": "EG-55165"}}
+{"t": "2026-12-21T13:39:42", "woo": 55165, "event": "create_ok", "listing": 82312043}
+{"t": "2026-12-21T13:39:44", "woo": 55165, "event": "image_ok", "listing": 82312043, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Umjetno-ukrasno-spiralno-drvce.jpg"}
+{"t": "2026-12-21T13:39:45", "woo": 55165, "event": "image_ok", "listing": 82312043, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Umjetno-ukrasno-spiralno-drvce1.jpg"}
+{"t": "2026-12-21T13:39:46", "woo": 55165, "event": "publish_response", "listing": 82312043, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:39:47", "woo": 55165, "event": "published_verified", "listing": 82312043}
+{"t": "2026-12-21T13:39:48", "woo": 35978, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 673, "city_id": 8, "country_id": 49, "title": "Bazen za pse Chill Out - L 160x30 cm", "description": "(582 znakova)", "price": 99.0, "sku_number": "EG-35978"}}
+{"t": "2026-12-21T13:39:49", "woo": 35978, "event": "create_ok", "listing": 82312048}
+{"t": "2026-12-21T13:39:51", "woo": 35978, "event": "image_ok", "listing": 82312048, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/8001.png"}
+{"t": "2026-12-21T13:39:51", "woo": 35978, "event": "publish_response", "listing": 82312048, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:39:52", "woo": 35978, "event": "published_verified", "listing": 82312048}
+{"t": "2026-12-21T13:39:54", "woo": 35795, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 695, "city_id": 8, "country_id": 49, "attributes": [], "title": "Kavez za glodavce - 71x43x40 cm", "description": "(448 znakova)", "price": 99.0, "sku_number": "EG-35795"}}
+{"t": "2026-12-21T13:39:55", "woo": 35795, "event": "create_ok", "listing": 82312050}
+{"t": "2026-12-21T13:39:57", "woo": 35795, "event": "image_ok", "listing": 82312050, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/39063-scaled-1.jpg"}
+{"t": "2026-12-21T13:39:58", "woo": 35795, "event": "publish_response", "listing": 82312050, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:39:59", "woo": 35795, "event": "published_verified", "listing": 82312050}
+{"t": "2026-12-21T13:40:00", "woo": 35611, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 673, "city_id": 8, "country_id": 49, "title": "Bazen za pse - 160x30 cm", "description": "(270 znakova)", "price": 99.0, "sku_number": "EG-35611"}}
+{"t": "2026-12-21T13:40:01", "woo": 35611, "event": "create_ok", "listing": 82312053}
+{"t": "2026-12-21T13:40:03", "woo": 35611, "event": "image_ok", "listing": 82312053, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Bazen-za-psa-pawise.jpg"}
+{"t": "2026-12-21T13:40:04", "woo": 35611, "event": "publish_response", "listing": 82312053, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:40:05", "woo": 35611, "event": "published_verified", "listing": 82312053}
+{"t": "2026-12-21T13:40:06", "woo": 30983, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 673, "city_id": 8, "country_id": 49, "title": "Sklopivi krevetić za pse - L 109x70x7 cm", "description": "(525 znakova)", "price": 99.0, "sku_number": "EG-30983"}}
+{"t": "2026-12-21T13:40:07", "woo": 30983, "event": "create_ok", "listing": 82312057}
+{"t": "2026-12-21T13:40:09", "woo": 30983, "event": "image_ok", "listing": 82312057, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/8101-2.png"}
+{"t": "2026-12-21T13:40:10", "woo": 30983, "event": "image_ok", "listing": 82312057, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/8101-1.png"}
+{"t": "2026-12-21T13:40:12", "woo": 30983, "event": "image_ok", "listing": 82312057, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/8101-3.png"}
+{"t": "2026-12-21T13:40:12", "woo": 30983, "event": "publish_response", "listing": 82312057, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:40:13", "woo": 30983, "event": "published_verified", "listing": 82312057}
+{"t": "2026-12-21T13:40:14", "woo": 24197, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 673, "city_id": 8, "country_id": 49, "title": "Krevet za pse - 78x58 cm", "description": "(956 znakova)", "price": 99.0, "sku_number": "EG-24197"}}
+{"t": "2026-12-21T13:40:16", "woo": 24197, "event": "create_ok", "listing": 82312059}
+{"t": "2026-12-21T13:40:17", "woo": 24197, "event": "image_ok", "listing": 82312059, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/166733.jpg"}
+{"t": "2026-12-21T13:40:18", "woo": 24197, "event": "image_ok", "listing": 82312059, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/166392.jpg"}
+{"t": "2026-12-21T13:40:20", "woo": 24197, "event": "image_ok", "listing": 82312059, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/166397.jpg"}
+{"t": "2026-12-21T13:40:21", "woo": 24197, "event": "image_ok", "listing": 82312059, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/167227.jpg"}
+{"t": "2026-12-21T13:40:22", "woo": 24197, "event": "publish_response", "listing": 82312059, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:40:23", "woo": 24197, "event": "published_verified", "listing": 82312059}
+{"t": "2026-12-21T13:40:24", "woo": 32448, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 802, "city_id": 8, "country_id": 49, "title": "Crijevo vrtno - 5/8 50m", "description": "(422 znakova)", "price": 99.0, "sku_number": "EG-32448"}}
+{"t": "2026-12-21T13:40:25", "woo": 32448, "event": "create_ok", "listing": 82312067}
+{"t": "2026-12-21T13:40:27", "woo": 32448, "event": "image_ok", "listing": 82312067, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/crijevo-vrtno-gardenest.jpg"}
+{"t": "2026-12-21T13:40:28", "woo": 32448, "event": "image_ok", "listing": 82312067, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/2e0179986422c25964de92cfd67bfc35.jpg"}
+{"t": "2026-12-21T13:40:29", "woo": 32448, "event": "image_ok", "listing": 82312067, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/012e98c5b9bbe6e82e7f37dbeb9c3804.jpg"}
+{"t": "2026-12-21T13:40:30", "woo": 32448, "event": "publish_response", "listing": 82312067, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:40:31", "woo": 32448, "event": "published_verified", "listing": 82312067}
+{"t": "2026-12-21T13:40:32", "woo": 60836, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 773, "city_id": 8, "country_id": 49, "title": "Reflektor solarni - 90W", "description": "(152 znakova)", "price": 99.0, "sku_number": "EG-60836"}}
+{"t": "2026-12-21T13:40:33", "woo": 60836, "event": "create_ok", "listing": 82312072}
+{"t": "2026-12-21T13:40:36", "woo": 60836, "event": "image_ok", "listing": 82312072, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/reflektor-solarni.jpg"}
+{"t": "2026-12-21T13:40:36", "woo": 60836, "event": "publish_response", "listing": 82312072, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:40:37", "woo": 60836, "event": "published_verified", "listing": 82312072}
+{"t": "2026-12-21T13:40:38", "woo": 10470, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2074, "city_id": 8, "country_id": 49, "title": "Sisne gume komplet - Crna", "description": "(338 znakova)", "price": 99.0, "sku_number": "EG-10470"}}
+{"t": "2026-12-21T13:40:39", "woo": 10470, "event": "create_ok", "listing": 82312075}
+{"t": "2026-12-21T13:40:41", "woo": 10470, "event": "image_ok", "listing": 82312075, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/sisne-gume-komplet-inox-crni.jpg"}
+{"t": "2026-12-21T13:40:43", "woo": 10470, "event": "image_ok", "listing": 82312075, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/sisne-gume-komplet-inox-crveni.jpg"}
+{"t": "2026-12-21T13:40:43", "woo": 10470, "event": "publish_response", "listing": 82312075, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:40:44", "woo": 10470, "event": "published_verified", "listing": 82312075}
+{"t": "2026-12-21T13:40:45", "woo": 62477, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 809, "city_id": 8, "country_id": 49, "title": "Zidni regulator nivoa vode u bazenu RO-07", "description": "(2041 znakova)", "price": 95.0, "sku_number": "EG-62477"}}
+{"t": "2026-12-21T13:40:46", "woo": 62477, "event": "create_ok", "listing": 82312078}
+{"t": "2026-12-21T13:40:49", "woo": 62477, "event": "image_ok", "listing": 82312078, "url": "https://eurogarden.ba/wp-content/uploads/2026/12/Zidni-regulator-nivoa-vode-u-bazenu1.png"}
+{"t": "2026-12-21T13:40:50", "woo": 62477, "event": "publish_response", "listing": 82312078, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:40:51", "woo": 62477, "event": "published_verified", "listing": 82312078}
+{"t": "2026-12-21T13:40:52", "woo": 55498, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1727, "city_id": 8, "country_id": 49, "title": "Uv lampa protiv muha - 40W", "description": "(457 znakova)", "price": 95.0, "sku_number": "EG-55498"}}
+{"t": "2026-12-21T13:40:53", "woo": 55498, "event": "create_ok", "listing": 82312081}
+{"t": "2026-12-21T13:40:55", "woo": 55498, "event": "image_ok", "listing": 82312081, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Uv-lampa-protiv-muha-solarna.jpg"}
+{"t": "2026-12-21T13:40:56", "woo": 55498, "event": "image_ok", "listing": 82312081, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Uv-lampa.webp"}
+{"t": "2026-12-21T13:40:57", "woo": 55498, "event": "publish_response", "listing": 82312081, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:40:58", "woo": 55498, "event": "published_verified", "listing": 82312081}
+{"t": "2026-12-21T13:40:59", "woo": 55100, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 747, "city_id": 8, "country_id": 49, "attributes": [], "title": "Umjetna - 150 cm", "description": "(730 znakova)", "price": 95.0, "sku_number": "EG-55100"}}
+{"t": "2026-12-21T13:41:00", "woo": 55100, "event": "create_ok", "listing": 82312084}
+{"t": "2026-12-21T13:41:02", "woo": 55100, "event": "image_ok", "listing": 82312084, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Umjetna-maslina.jpg"}
+{"t": "2026-12-21T13:41:05", "woo": 55100, "event": "image_ok", "listing": 82312084, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/8226df7d12bc1b1b663e2089c161ea2.jpg"}
+{"t": "2026-12-21T13:41:05", "woo": 55100, "event": "publish_response", "listing": 82312084, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:41:06", "woo": 55100, "event": "published_verified", "listing": 82312084}
+{"t": "2026-12-21T13:41:07", "woo": 61043, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 673, "city_id": 8, "country_id": 49, "title": "Žičani box za pse - 62x43.5x50 cm", "description": "(520 znakova)", "price": 95.0, "sku_number": "EG-61043"}}
+{"t": "2026-12-21T13:41:09", "woo": 61043, "event": "create_ok", "listing": 82312087}
+{"t": "2026-12-21T13:41:10", "woo": 61043, "event": "image_ok", "listing": 82312087, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Zicani-box-za-psa-pawise.jpg"}
+{"t": "2026-12-21T13:41:12", "woo": 61043, "event": "image_ok", "listing": 82312087, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/zicani-box-za-pse.jpg"}
+{"t": "2026-12-21T13:41:13", "woo": 61043, "event": "publish_response", "listing": 82312087, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:41:14", "woo": 61043, "event": "published_verified", "listing": 82312087}
+{"t": "2026-12-21T13:41:15", "woo": 19207, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 673, "city_id": 8, "country_id": 49, "title": "Ležaljka za pse Oxford - 120x85 cm / Braon", "description": "(544 znakova)", "price": 95.0, "sku_number": "EG-19207"}}
+{"t": "2026-12-21T13:41:16", "woo": 19207, "event": "create_ok", "listing": 82312091}
+{"t": "2026-12-21T13:41:18", "woo": 19207, "event": "image_ok", "listing": 82312091, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/84993.jpg"}
+{"t": "2026-12-21T13:41:20", "woo": 19207, "event": "image_ok", "listing": 82312091, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/84993-1.jpg"}
+{"t": "2026-12-21T13:41:21", "woo": 19207, "event": "image_ok", "listing": 82312091, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/849921.jpg"}
+{"t": "2026-12-21T13:41:21", "woo": 19207, "event": "publish_response", "listing": 82312091, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:41:22", "woo": 19207, "event": "published_verified", "listing": 82312091}
+{"t": "2026-12-21T13:41:23", "woo": 56136, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 773, "city_id": 8, "country_id": 49, "title": "Led solarni reflektor - 500W", "description": "(781 znakova)", "price": 89.0, "sku_number": "EG-56136"}}
+{"t": "2026-12-21T13:41:25", "woo": 56136, "event": "create_ok", "listing": 82312094}
+{"t": "2026-12-21T13:41:27", "woo": 56136, "event": "image_ok", "listing": 82312094, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/actualpro.foco-proyector-solar-50w.jpg"}
+{"t": "2026-12-21T13:41:29", "woo": 56136, "event": "image_ok", "listing": 82312094, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Led-solarni-reflektor-EcoLed.png"}
+{"t": "2026-12-21T13:41:29", "woo": 56136, "event": "publish_response", "listing": 82312094, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:41:30", "woo": 56136, "event": "published_verified", "listing": 82312094}
+{"t": "2026-12-21T13:41:31", "woo": 55211, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 747, "city_id": 8, "country_id": 49, "attributes": [], "title": "Umjetno stablo - 150 cm", "description": "(489 znakova)", "price": 89.0, "sku_number": "EG-55211"}}
+{"t": "2026-12-21T13:41:32", "woo": 55211, "event": "create_ok", "listing": 82312095}
+{"t": "2026-12-21T13:41:35", "woo": 55211, "event": "image_ok", "listing": 82312095, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Factory-Price-Outdoor-Decorative-Real-Touch-Artificial-Camellia-Sinensis-Plants-UV-Resistance-Plastic-Teabush-Tea-Tree.jpg"}
+{"t": "2026-12-21T13:41:36", "woo": 55211, "event": "publish_response", "listing": 82312095, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:41:36", "woo": 55211, "event": "published_verified", "listing": 82312095}
+{"t": "2026-12-21T13:41:37", "woo": 55133, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 747, "city_id": 8, "country_id": 49, "attributes": [], "title": "Umjetna biljka - 150 cm", "description": "(1087 znakova)", "price": 89.0, "sku_number": "EG-55133"}}
+{"t": "2026-12-21T13:41:38", "woo": 55133, "event": "create_ok", "listing": 82312099}
+{"t": "2026-12-21T13:41:42", "woo": 55133, "event": "image_ok", "listing": 82312099, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Umjetna-biljka-Yucca-1.jpg"}
+{"t": "2026-12-21T13:41:44", "woo": 55133, "event": "image_ok", "listing": 82312099, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Umjetna-biljka-Yucca.jpg"}
+{"t": "2026-12-21T13:41:44", "woo": 55133, "event": "publish_response", "listing": 82312099, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:41:45", "woo": 55133, "event": "published_verified", "listing": 82312099}
+{"t": "2026-12-21T13:41:46", "woo": 55120, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 747, "city_id": 8, "country_id": 49, "attributes": [], "title": "Umjetna palma - 120 cm - 6 listova", "description": "(856 znakova)", "price": 89.0, "sku_number": "EG-55120"}}
+{"t": "2026-12-21T13:41:48", "woo": 55120, "event": "create_ok", "listing": 82312106}
+{"t": "2026-12-21T13:41:50", "woo": 55120, "event": "image_ok", "listing": 82312106, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/2-1-5.jpg"}
+{"t": "2026-12-21T13:41:51", "woo": 55120, "event": "image_ok", "listing": 82312106, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Umjetna-palma-Coconut1.jpg"}
+{"t": "2026-12-21T13:41:52", "woo": 55120, "event": "publish_response", "listing": 82312106, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:41:53", "woo": 55120, "event": "published_verified", "listing": 82312106}
+{"t": "2026-12-21T13:41:54", "woo": 49845, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 671, "city_id": 8, "country_id": 49, "title": "Ograda za psa NMPet - 6 - M 80x80 cm x 6 panela", "description": "(710 znakova)", "price": 89.0, "sku_number": "EG-49845"}}
+{"t": "2026-12-21T13:41:55", "woo": 49845, "event": "create_ok", "listing": 82312111}
+{"t": "2026-12-21T13:41:57", "woo": 49845, "event": "image_ok", "listing": 82312111, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Ograda-za-psa-NMPet.webp"}
+{"t": "2026-12-21T13:41:59", "woo": 49845, "event": "image_ok", "listing": 82312111, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Ograda-za-psa-NMPet1.webp"}
+{"t": "2026-12-21T13:42:00", "woo": 49845, "event": "image_ok", "listing": 82312111, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Ograda-za-psa-NMPet2.webp"}
+{"t": "2026-12-21T13:42:02", "woo": 49845, "event": "image_ok", "listing": 82312111, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Ograda-za-psa-NMPet3.webp"}
+{"t": "2026-12-21T13:42:03", "woo": 49845, "event": "publish_response", "listing": 82312111, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:42:03", "woo": 49845, "event": "published_verified", "listing": 82312111}
+{"t": "2026-12-21T13:42:04", "woo": 29378, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1727, "city_id": 8, "country_id": 49, "title": "Zamka kavez za štetočine - 79x28x33 cm", "description": "(711 znakova)", "price": 89.0, "sku_number": "EG-29378"}}
+{"t": "2026-12-21T13:42:06", "woo": 29378, "event": "create_ok", "listing": 82312115}
+{"t": "2026-12-21T13:42:08", "woo": 29378, "event": "image_ok", "listing": 82312115, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/71hjC0RdcS.jpg"}
+{"t": "2026-12-21T13:42:09", "woo": 29378, "event": "publish_response", "listing": 82312115, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:42:10", "woo": 29378, "event": "published_verified", "listing": 82312115}
+{"t": "2026-12-21T13:42:11", "woo": 32048, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 773, "city_id": 8, "country_id": 49, "title": "Solarni - 50W", "description": "(29 znakova)", "price": 89.0, "sku_number": "EG-32048"}}
+{"t": "2026-12-21T13:42:12", "woo": 32048, "event": "create_ok", "listing": 82312118}
+{"t": "2026-12-21T13:42:14", "woo": 32048, "event": "image_ok", "listing": 82312118, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Solarnipanel.jpg"}
+{"t": "2026-12-21T13:42:15", "woo": 32048, "event": "publish_response", "listing": 82312118, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:42:15", "woo": 32048, "event": "published_verified", "listing": 82312118}
+{"t": "2026-12-21T13:42:16", "woo": 18372, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 673, "city_id": 8, "country_id": 49, "title": "Bazen za psa - 120x30 cm", "description": "(712 znakova)", "price": 89.0, "sku_number": "EG-18372"}}
+{"t": "2026-12-21T13:42:18", "woo": 18372, "event": "create_ok", "listing": 82312123}
+{"t": "2026-12-21T13:42:20", "woo": 18372, "event": "image_ok", "listing": 82312123, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/80750-1-1.jpg"}
+{"t": "2026-12-21T13:42:21", "woo": 18372, "event": "image_ok", "listing": 82312123, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/823981-1.jpg"}
+{"t": "2026-12-21T13:42:23", "woo": 18372, "event": "image_ok", "listing": 82312123, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/823982-1.jpg"}
+{"t": "2026-12-21T13:42:23", "woo": 18372, "event": "publish_response", "listing": 82312123, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:42:24", "woo": 18372, "event": "published_verified", "listing": 82312123}
+{"t": "2026-12-21T13:42:25", "woo": 2465, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1104, "city_id": 8, "country_id": 49, "title": "Pocinčani žičani - 1000m", "description": "(44 znakova)", "price": 89.0, "sku_number": "EG-2465"}}
+{"t": "2026-12-21T13:42:26", "woo": 2465, "event": "create_ok", "listing": 82312129}
+{"t": "2026-12-21T13:42:28", "woo": 2465, "event": "image_ok", "listing": 82312129, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/pocincani-zicani-oplet.png"}
+{"t": "2026-12-21T13:42:28", "woo": 2465, "event": "publish_response", "listing": 82312129, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:42:29", "woo": 2465, "event": "published_verified", "listing": 82312129}
+{"t": "2026-12-21T13:42:31", "woo": 10468, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2074, "city_id": 8, "country_id": 49, "title": "Sisne gume komplet - Plava", "description": "(339 znakova)", "price": 89.0, "sku_number": "EG-10468"}}
+{"t": "2026-12-21T13:42:32", "woo": 10468, "event": "create_ok", "listing": 82312131}
+{"t": "2026-12-21T13:42:33", "woo": 10468, "event": "image_ok", "listing": 82312131, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/sisne-gume-komplet-inox-plavi-1.jpg"}
+{"t": "2026-12-21T13:42:35", "woo": 10468, "event": "image_ok", "listing": 82312131, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/sisne-gume-komplet-inox-crveni.jpg"}
+{"t": "2026-12-21T13:42:35", "woo": 10468, "event": "publish_response", "listing": 82312131, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:42:37", "woo": 10468, "event": "published_verified", "listing": 82312131}
+{"t": "2026-12-21T13:42:37", "woo": 10469, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2074, "city_id": 8, "country_id": 49, "title": "Sisne gume komplet - Crvena", "description": "(340 znakova)", "price": 89.0, "sku_number": "EG-10469"}}
+{"t": "2026-12-21T13:42:39", "woo": 10469, "event": "create_ok", "listing": 82312134}
+{"t": "2026-12-21T13:42:40", "woo": 10469, "event": "image_ok", "listing": 82312134, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/sisne-gume-komplet-inox-crveni-1.jpg"}
+{"t": "2026-12-21T13:42:42", "woo": 10469, "event": "image_ok", "listing": 82312134, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/sisne-gume-komplet-inox-crveni.jpg"}
+{"t": "2026-12-21T13:42:42", "woo": 10469, "event": "publish_response", "listing": 82312134, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:42:43", "woo": 10469, "event": "published_verified", "listing": 82312134}
+{"t": "2026-12-21T13:42:44", "woo": 55497, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1727, "city_id": 8, "country_id": 49, "title": "Uv lampa protiv muha - 30 W", "description": "(458 znakova)", "price": 85.0, "sku_number": "EG-55497"}}
+{"t": "2026-12-21T13:42:46", "woo": 55497, "event": "create_ok", "listing": 82312139}
+{"t": "2026-12-21T13:42:48", "woo": 55497, "event": "image_ok", "listing": 82312139, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Uv-lampa-protiv-muha-solarna.jpg"}
+{"t": "2026-12-21T13:42:49", "woo": 55497, "event": "image_ok", "listing": 82312139, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Uv-lampa.webp"}
+{"t": "2026-12-21T13:42:50", "woo": 55497, "event": "publish_response", "listing": 82312139, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:42:51", "woo": 55497, "event": "published_verified", "listing": 82312139}
+{"t": "2026-12-21T13:42:52", "woo": 55077, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 773, "city_id": 8, "country_id": 49, "title": "Solarna LED COB traka sa solarnim - 10m", "description": "(1050 znakova)", "price": 85.0, "sku_number": "EG-55077"}}
+{"t": "2026-12-21T13:42:53", "woo": 55077, "event": "create_ok", "listing": 82312142}
+{"t": "2026-12-21T13:42:55", "woo": 55077, "event": "image_ok", "listing": 82312142, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/S6de0caddcb314d4c8cf90a5a7c2c0cd5W.webp"}
+{"t": "2026-12-21T13:42:56", "woo": 55077, "event": "publish_response", "listing": 82312142, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:42:57", "woo": 55077, "event": "published_verified", "listing": 82312142}
+{"t": "2026-12-21T13:42:58", "woo": 41351, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 764, "city_id": 8, "country_id": 49, "attributes": [], "title": "Zidna lampa - 100 cm 23W", "description": "(620 znakova)", "price": 85.0, "sku_number": "EG-41351"}}
+{"t": "2026-12-21T13:42:59", "woo": 41351, "event": "create_ok", "listing": 82312146}
+{"t": "2026-12-21T13:43:01", "woo": 41351, "event": "image_ok", "listing": 82312146, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/zidna-lampa-greenhouse.jpg"}
+{"t": "2026-12-21T13:43:02", "woo": 41351, "event": "image_ok", "listing": 82312146, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/zidna-lampa.webp"}
+{"t": "2026-12-21T13:43:03", "woo": 41351, "event": "publish_response", "listing": 82312146, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:43:04", "woo": 41351, "event": "published_verified", "listing": 82312146}
+{"t": "2026-12-21T13:43:05", "woo": 61068, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 673, "city_id": 8, "country_id": 49, "title": "Bazen za pse Chill Out - M 120x30 cm", "description": "(582 znakova)", "price": 85.0, "sku_number": "EG-61068"}}
+{"t": "2026-12-21T13:43:06", "woo": 61068, "event": "create_ok", "listing": 82312150}
+{"t": "2026-12-21T13:43:08", "woo": 61068, "event": "image_ok", "listing": 82312150, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/8001.png"}
+{"t": "2026-12-21T13:43:09", "woo": 61068, "event": "publish_response", "listing": 82312150, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:43:10", "woo": 61068, "event": "published_verified", "listing": 82312150}
+{"t": "2026-12-21T13:43:11", "woo": 10635, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 802, "city_id": 8, "country_id": 49, "title": "Crijevo sa kapaljkama - 16mm 20cm", "description": "(218 znakova)", "price": 85.0, "sku_number": "EG-10635"}}
+{"t": "2026-12-21T13:43:12", "woo": 10635, "event": "create_ok", "listing": 82312153}
+{"t": "2026-12-21T13:43:14", "woo": 10635, "event": "image_ok", "listing": 82312153, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/crijevo-bez-kapaljki.jpg"}
+{"t": "2026-12-21T13:43:14", "woo": 10635, "event": "publish_response", "listing": 82312153, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:43:15", "woo": 10635, "event": "published_verified", "listing": 82312153}
+{"t": "2026-12-21T13:43:16", "woo": 49609, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 802, "city_id": 8, "country_id": 49, "title": "Motalica sa crijevom AquaFlex - 1/2 40M", "description": "(659 znakova)", "price": 80.0, "sku_number": "EG-49609"}}
+{"t": "2026-12-21T13:43:18", "woo": 49609, "event": "create_ok", "listing": 82312155}
+{"t": "2026-12-21T13:43:20", "woo": 49609, "event": "image_ok", "listing": 82312155, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/motalica-za-crijevo-AquaFlex-NM1.webp"}
+{"t": "2026-12-21T13:43:21", "woo": 49609, "event": "image_ok", "listing": 82312155, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/motalica-za-crijevo-AquaFlex-NM.jpg"}
+{"t": "2026-12-21T13:43:22", "woo": 49609, "event": "image_ok", "listing": 82312155, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/motalica-za-crijevo-AquaFlex.jpg"}
+{"t": "2026-12-21T13:43:23", "woo": 49609, "event": "publish_response", "listing": 82312155, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:43:24", "woo": 49609, "event": "published_verified", "listing": 82312155}
+{"t": "2026-12-21T13:43:25", "woo": 10636, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 802, "city_id": 8, "country_id": 49, "title": "Crijevo sa kapaljkama - 16mm 33cm", "description": "(218 znakova)", "price": 80.0, "sku_number": "EG-10636"}}
+{"t": "2026-12-21T13:43:26", "woo": 10636, "event": "create_ok", "listing": 82312161}
+{"t": "2026-12-21T13:43:28", "woo": 10636, "event": "image_ok", "listing": 82312161, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/crijevo-bez-kapaljki.jpg"}
+{"t": "2026-12-21T13:43:28", "woo": 10636, "event": "publish_response", "listing": 82312161, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:43:29", "woo": 10636, "event": "published_verified", "listing": 82312161}
+{"t": "2026-12-21T13:43:31", "woo": 55132, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 747, "city_id": 8, "country_id": 49, "attributes": [], "title": "Umjetna biljka - 120 cm", "description": "(1087 znakova)", "price": 79.0, "sku_number": "EG-55132"}}
+{"t": "2026-12-21T13:43:32", "woo": 55132, "event": "create_ok", "listing": 82312163}
+{"t": "2026-12-21T13:43:34", "woo": 55132, "event": "image_ok", "listing": 82312163, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Umjetna-biljka-Yucca-1.jpg"}
+{"t": "2026-12-21T13:43:36", "woo": 55132, "event": "image_ok", "listing": 82312163, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Umjetna-biljka-Yucca.jpg"}
+{"t": "2026-12-21T13:43:36", "woo": 55132, "event": "publish_response", "listing": 82312163, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:43:37", "woo": 55132, "event": "published_verified", "listing": 82312163}
+{"t": "2026-12-21T13:43:38", "woo": 55112, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 747, "city_id": 8, "country_id": 49, "attributes": [], "title": "Umjetna palma - 150 cm - 9 listova", "description": "(847 znakova)", "price": 79.0, "sku_number": "EG-55112"}}
+{"t": "2026-12-21T13:43:39", "woo": 55112, "event": "create_ok", "listing": 82312166}
+{"t": "2026-12-21T13:43:41", "woo": 55112, "event": "image_ok", "listing": 82312166, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Umjetna-palma-Natural1.webp"}
+{"t": "2026-12-21T13:43:42", "woo": 55112, "event": "publish_response", "listing": 82312166, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:43:43", "woo": 55112, "event": "published_verified", "listing": 82312166}
+{"t": "2026-12-21T13:43:44", "woo": 55104, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 747, "city_id": 8, "country_id": 49, "attributes": [], "title": "Umjetno drvce Tea - 120 cm", "description": "(893 znakova)", "price": 79.0, "sku_number": "EG-55104"}}
+{"t": "2026-12-21T13:43:45", "woo": 55104, "event": "create_ok", "listing": 82312169}
+{"t": "2026-12-21T13:43:47", "woo": 55104, "event": "image_ok", "listing": 82312169, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Umjetno-drvce-Tea-Rose.jpg"}
+{"t": "2026-12-21T13:43:48", "woo": 55104, "event": "publish_response", "listing": 82312169, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:43:49", "woo": 55104, "event": "published_verified", "listing": 82312169}
+{"t": "2026-12-21T13:43:50", "woo": 55099, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 747, "city_id": 8, "country_id": 49, "attributes": [], "title": "Umjetna - 120 cm", "description": "(730 znakova)", "price": 79.0, "sku_number": "EG-55099"}}
+{"t": "2026-12-21T13:43:51", "woo": 55099, "event": "create_ok", "listing": 82312173}
+{"t": "2026-12-21T13:43:54", "woo": 55099, "event": "image_ok", "listing": 82312173, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Umjetna-maslina.jpg"}
+{"t": "2026-12-21T13:43:58", "woo": 55099, "event": "image_ok", "listing": 82312173, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/8226df7d12bc1b1b663e2089c161ea2.jpg"}
+{"t": "2026-12-21T13:43:58", "woo": 55099, "event": "publish_response", "listing": 82312173, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:43:59", "woo": 55099, "event": "published_verified", "listing": 82312173}
+{"t": "2026-12-21T13:44:00", "woo": 61111, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 802, "city_id": 8, "country_id": 49, "title": "Motalica sa crijevom - 1/2 - 25m", "description": "(410 znakova)", "price": 79.0, "sku_number": "EG-61111"}}
+{"t": "2026-12-21T13:44:03", "woo": 61111, "event": "create_ok", "listing": 82312179}
+{"t": "2026-12-21T13:44:04", "woo": 61111, "event": "image_ok", "listing": 82312179, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Motalica-sa-crijevom.jpg"}
+{"t": "2026-12-21T13:44:05", "woo": 61111, "event": "publish_response", "listing": 82312179, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:44:06", "woo": 61111, "event": "published_verified", "listing": 82312179}
+{"t": "2026-12-21T13:44:07", "woo": 35610, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 673, "city_id": 8, "country_id": 49, "title": "Bazen za pse - 120x30 cm", "description": "(270 znakova)", "price": 79.0, "sku_number": "EG-35610"}}
+{"t": "2026-12-21T13:44:08", "woo": 35610, "event": "create_ok", "listing": 82312180}
+{"t": "2026-12-21T13:44:10", "woo": 35610, "event": "image_ok", "listing": 82312180, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Bazen-za-psa-pawise.jpg"}
+{"t": "2026-12-21T13:44:10", "woo": 35610, "event": "publish_response", "listing": 82312180, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:44:11", "woo": 35610, "event": "published_verified", "listing": 82312180}
+{"t": "2026-12-21T13:44:12", "woo": 30982, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 673, "city_id": 8, "country_id": 49, "title": "Sklopivi krevetić za pse - M 93x57x7 cm", "description": "(524 znakova)", "price": 79.0, "sku_number": "EG-30982"}}
+{"t": "2026-12-21T13:44:14", "woo": 30982, "event": "create_ok", "listing": 82312184}
+{"t": "2026-12-21T13:44:16", "woo": 30982, "event": "image_ok", "listing": 82312184, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/8101-2.png"}
+{"t": "2026-12-21T13:44:17", "woo": 30982, "event": "image_ok", "listing": 82312184, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/8101-1.png"}
+{"t": "2026-12-21T13:44:19", "woo": 30982, "event": "image_ok", "listing": 82312184, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/8101-3.png"}
+{"t": "2026-12-21T13:44:19", "woo": 30982, "event": "publish_response", "listing": 82312184, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:44:20", "woo": 30982, "event": "published_verified", "listing": 82312184}
+{"t": "2026-12-21T13:44:21", "woo": 19203, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 673, "city_id": 8, "country_id": 49, "title": "Ležaljka za pse Oxford - 100x70 cm / Siva", "description": "(543 znakova)", "price": 79.0, "sku_number": "EG-19203"}}
+{"t": "2026-12-21T13:44:22", "woo": 19203, "event": "create_ok", "listing": 82312187}
+{"t": "2026-12-21T13:44:24", "woo": 19203, "event": "image_ok", "listing": 82312187, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/80435.jpg"}
+{"t": "2026-12-21T13:44:26", "woo": 19203, "event": "image_ok", "listing": 82312187, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/84993-1.jpg"}
+{"t": "2026-12-21T13:44:27", "woo": 19203, "event": "image_ok", "listing": 82312187, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/849921.jpg"}
+{"t": "2026-12-21T13:44:28", "woo": 19203, "event": "publish_response", "listing": 82312187, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:44:29", "woo": 19203, "event": "published_verified", "listing": 82312187}
+{"t": "2026-12-21T13:44:30", "woo": 19205, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 673, "city_id": 8, "country_id": 49, "title": "Ležaljka za pse Oxford - 100x70 cm / Svijetlo plava", "description": "(553 znakova)", "price": 79.0, "sku_number": "EG-19205"}}
+{"t": "2026-12-21T13:44:31", "woo": 19205, "event": "create_ok", "listing": 82312195}
+{"t": "2026-12-21T13:44:33", "woo": 19205, "event": "image_ok", "listing": 82312195, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/8043730.jpg"}
+{"t": "2026-12-21T13:44:34", "woo": 19205, "event": "image_ok", "listing": 82312195, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/84993-1.jpg"}
+{"t": "2026-12-21T13:44:36", "woo": 19205, "event": "image_ok", "listing": 82312195, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/849921.jpg"}
+{"t": "2026-12-21T13:44:36", "woo": 19205, "event": "publish_response", "listing": 82312195, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:44:37", "woo": 19205, "event": "published_verified", "listing": 82312195}
+{"t": "2026-12-21T13:44:38", "woo": 10463, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 773, "city_id": 8, "country_id": 49, "title": "Reflektor - 25W", "description": "(72 znakova)", "price": 79.0, "sku_number": "EG-10463"}}
+{"t": "2026-12-21T13:44:39", "woo": 10463, "event": "create_ok", "listing": 82312198}
+{"t": "2026-12-21T13:44:41", "woo": 10463, "event": "image_ok", "listing": 82312198, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Solarni-reflektor.jpg"}
+{"t": "2026-12-21T13:44:42", "woo": 10463, "event": "publish_response", "listing": 82312198, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:44:43", "woo": 10463, "event": "published_verified", "listing": 82312198}
+{"t": "2026-12-21T13:44:44", "woo": 10446, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 773, "city_id": 8, "country_id": 49, "title": "Led solarna ulična lampa - 60W", "description": "(191 znakova)", "price": 79.0, "sku_number": "EG-10446"}}
+{"t": "2026-12-21T13:44:45", "woo": 10446, "event": "create_ok", "listing": 82312200}
+{"t": "2026-12-21T13:44:48", "woo": 10446, "event": "image_ok", "listing": 82312200, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Solarna-ulicna-lampa-mini.jpg"}
+{"t": "2026-12-21T13:44:48", "woo": 10446, "event": "publish_response", "listing": 82312200, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:44:49", "woo": 10446, "event": "published_verified", "listing": 82312200}
+{"t": "2026-12-21T13:44:50", "woo": 2427, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1104, "city_id": 8, "country_id": 49, "title": "Baterija za električne - 9 V, 175 Ah", "description": "(49 znakova)", "price": 76.0, "sku_number": "EG-2427"}}
+{"t": "2026-12-21T13:44:51", "woo": 2427, "event": "create_ok", "listing": 82312202}
+{"t": "2026-12-21T13:44:53", "woo": 2427, "event": "image_ok", "listing": 82312202, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/baterije-za-elektricne-cuvare.png"}
+{"t": "2026-12-21T13:44:54", "woo": 2427, "event": "publish_response", "listing": 82312202, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:44:55", "woo": 2427, "event": "published_verified", "listing": 82312202}
+{"t": "2026-12-21T13:44:56", "woo": 55496, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1727, "city_id": 8, "country_id": 49, "title": "Uv lampa protiv muha - 20 W", "description": "(458 znakova)", "price": 75.0, "sku_number": "EG-55496"}}
+{"t": "2026-12-21T13:44:57", "woo": 55496, "event": "create_ok", "listing": 82312203}
+{"t": "2026-12-21T13:45:00", "woo": 55496, "event": "image_failed", "listing": 82312203, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Uv-lampa-protiv-muha-solarna.jpg", "http": 502, "response": {"type": "https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-502/", "title": "Error 502: Bad gateway", "status": 502, "detail": "The origin web server returned an invalid or incomplete response to Cloudflare. This typically indicates the origin is overloaded or misconfigured.", "instance": "a6d753134d9e29bb", "error_code": 502, "error_name": "origin_bad_gateway", "error_category": "origin", "ray_id": "a6d753134d9e29bb", "timestamp": "2026-12-21T13:45:00Z", "zone": "api.olx.ba", "cloudflare_error": true, "retryable": true, "retry_after": 60, "owner_action_required": true, "what_you_should_do": "**Wait and retry.** Back off for at least 60 seconds. If the error persists, the website operator should check their origin server health and configuration.", "footer": "This error was generated by Cloudflare on behalf of the website owner."}}
+{"t": "2026-12-21T13:45:02", "woo": 55496, "event": "image_ok", "listing": 82312203, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Uv-lampa.webp"}
+{"t": "2026-12-21T13:45:03", "woo": 55496, "event": "publish_response", "listing": 82312203, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:45:04", "woo": 55496, "event": "published_verified", "listing": 82312203}
+{"t": "2026-12-21T13:45:05", "woo": 55190, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 747, "city_id": 8, "country_id": 49, "attributes": [], "title": "Umjetni bor - čempres u - 90 cm", "description": "(808 znakova)", "price": 75.0, "sku_number": "EG-55190"}}
+{"t": "2026-12-21T13:45:06", "woo": 55190, "event": "create_ok", "listing": 82312208}
+{"t": "2026-12-21T13:45:08", "woo": 55190, "event": "image_ok", "listing": 82312208, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Northlight-4-Unlit-Artificial-Potted-Two-Tone-Cypress-Tree_864c1e8e-e34a-43c6-a50c-7ee18fb1bd1d.f4b685bf5db83b82fe9de296081325d5.webp"}
+{"t": "2026-12-21T13:45:08", "woo": 55190, "event": "publish_response", "listing": 82312208, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:45:09", "woo": 55190, "event": "published_verified", "listing": 82312208}
+{"t": "2026-12-21T13:45:10", "woo": 55164, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 747, "city_id": 8, "country_id": 49, "attributes": [], "title": "Umjetno ukrasno spiralno - 100 cm", "description": "(821 znakova)", "price": 75.0, "sku_number": "EG-55164"}}
+{"t": "2026-12-21T13:45:11", "woo": 55164, "event": "create_ok", "listing": 82312210}
+{"t": "2026-12-21T13:45:14", "woo": 55164, "event": "image_ok", "listing": 82312210, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Umjetno-ukrasno-spiralno-drvce.jpg"}
+{"t": "2026-12-21T13:45:15", "woo": 55164, "event": "image_ok", "listing": 82312210, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Umjetno-ukrasno-spiralno-drvce1.jpg"}
+{"t": "2026-12-21T13:45:15", "woo": 55164, "event": "publish_response", "listing": 82312210, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:45:16", "woo": 55164, "event": "published_verified", "listing": 82312210}
+{"t": "2026-12-21T13:45:18", "woo": 55210, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 747, "city_id": 8, "country_id": 49, "attributes": [], "title": "Umjetno stablo - 120 cm", "description": "(489 znakova)", "price": 73.0, "sku_number": "EG-55210"}}
+{"t": "2026-12-21T13:45:19", "woo": 55210, "event": "create_ok", "listing": 82312214}
+{"t": "2026-12-21T13:45:21", "woo": 55210, "event": "image_ok", "listing": 82312214, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Factory-Price-Outdoor-Decorative-Real-Touch-Artificial-Camellia-Sinensis-Plants-UV-Resistance-Plastic-Teabush-Tea-Tree.jpg"}
+{"t": "2026-12-21T13:45:22", "woo": 55210, "event": "publish_response", "listing": 82312214, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:45:23", "woo": 55210, "event": "published_verified", "listing": 82312214}
+{"t": "2026-12-21T13:45:24", "woo": 24196, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 673, "city_id": 8, "country_id": 49, "title": "Krevet za pse - 61x48 cm", "description": "(956 znakova)", "price": 73.0, "sku_number": "EG-24196"}}
+{"t": "2026-12-21T13:45:25", "woo": 24196, "event": "create_ok", "listing": 82312217}
+{"t": "2026-12-21T13:45:27", "woo": 24196, "event": "image_ok", "listing": 82312217, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/166733.jpg"}
+{"t": "2026-12-21T13:45:28", "woo": 24196, "event": "image_ok", "listing": 82312217, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/166392.jpg"}
+{"t": "2026-12-21T13:45:29", "woo": 24196, "event": "image_ok", "listing": 82312217, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/166397.jpg"}
+{"t": "2026-12-21T13:45:30", "woo": 24196, "event": "image_ok", "listing": 82312217, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/167227.jpg"}
+{"t": "2026-12-21T13:45:31", "woo": 24196, "event": "publish_response", "listing": 82312217, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:45:32", "woo": 24196, "event": "published_verified", "listing": 82312217}
+{"t": "2026-12-21T13:45:33", "woo": 24178, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 673, "city_id": 8, "country_id": 49, "title": "Ležaljka za psa - 117x75 cm", "description": "(472 znakova)", "price": 70.0, "sku_number": "EG-24178"}}
+{"t": "2026-12-21T13:45:34", "woo": 24178, "event": "create_ok", "listing": 82312221}
+{"t": "2026-12-21T13:45:36", "woo": 24178, "event": "image_ok", "listing": 82312221, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/109021.jpg"}
+{"t": "2026-12-21T13:45:37", "woo": 24178, "event": "image_ok", "listing": 82312221, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/108923.jpg"}
+{"t": "2026-12-21T13:45:37", "woo": 24178, "event": "publish_response", "listing": 82312221, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:45:38", "woo": 24178, "event": "published_verified", "listing": 82312221}
+{"t": "2026-12-21T13:45:39", "woo": 56135, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 773, "city_id": 8, "country_id": 49, "title": "Led solarni reflektor - 300W", "description": "(781 znakova)", "price": 69.0, "sku_number": "EG-56135"}}
+{"t": "2026-12-21T13:45:41", "woo": 56135, "event": "create_ok", "listing": 82312224}
+{"t": "2026-12-21T13:45:43", "woo": 56135, "event": "image_ok", "listing": 82312224, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/actualpro.foco-proyector-solar-50w.jpg"}
+{"t": "2026-12-21T13:45:44", "woo": 56135, "event": "image_ok", "listing": 82312224, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Led-solarni-reflektor-EcoLed.png"}
+{"t": "2026-12-21T13:45:45", "woo": 56135, "event": "publish_response", "listing": 82312224, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:45:46", "woo": 56135, "event": "published_verified", "listing": 82312224}
+{"t": "2026-12-21T13:45:47", "woo": 41350, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 764, "city_id": 8, "country_id": 49, "attributes": [], "title": "Zidna lampa - 80 cm 19W", "description": "(619 znakova)", "price": 69.0, "sku_number": "EG-41350"}}
+{"t": "2026-12-21T13:45:48", "woo": 41350, "event": "create_ok", "listing": 82312228}
+{"t": "2026-12-21T13:45:50", "woo": 41350, "event": "image_ok", "listing": 82312228, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/zidna-lampa-greenhouse.jpg"}
+{"t": "2026-12-21T13:45:51", "woo": 41350, "event": "image_ok", "listing": 82312228, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/zidna-lampa.webp"}
+{"t": "2026-12-21T13:45:52", "woo": 41350, "event": "publish_response", "listing": 82312228, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:45:53", "woo": 41350, "event": "published_verified", "listing": 82312228}
+{"t": "2026-12-21T13:45:54", "woo": 61031, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1727, "city_id": 8, "country_id": 49, "title": "Zamka kavez za štetočine - 66x23x26 cm", "description": "(711 znakova)", "price": 69.0, "sku_number": "EG-61031"}}
+{"t": "2026-12-21T13:45:55", "woo": 61031, "event": "create_ok", "listing": 82312230}
+{"t": "2026-12-21T13:45:58", "woo": 61031, "event": "image_ok", "listing": 82312230, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/71hjC0RdcS.jpg"}
+{"t": "2026-12-21T13:45:58", "woo": 61031, "event": "publish_response", "listing": 82312230, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:45:59", "woo": 61031, "event": "published_verified", "listing": 82312230}
+{"t": "2026-12-21T13:46:00", "woo": 24215, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 673, "city_id": 8, "country_id": 49, "title": "Krevet za kućne ljubimce - 71x64 cm", "description": "(294 znakova)", "price": 69.0, "sku_number": "EG-24215"}}
+{"t": "2026-12-21T13:46:02", "woo": 24215, "event": "create_ok", "listing": 82312233}
+{"t": "2026-12-21T13:46:03", "woo": 24215, "event": "image_failed", "listing": 82312233, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/166399.jpg", "http": 502, "response": {"type": "https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-502/", "title": "Error 502: Bad gateway", "status": 502, "detail": "The origin web server returned an invalid or incomplete response to Cloudflare. This typically indicates the origin is overloaded or misconfigured.", "instance": "a6d754a7a9b529bb", "error_code": 502, "error_name": "origin_bad_gateway", "error_category": "origin", "ray_id": "a6d754a7a9b529bb", "timestamp": "2026-12-21T13:46:03Z", "zone": "api.olx.ba", "cloudflare_error": true, "retryable": true, "retry_after": 60, "owner_action_required": true, "what_you_should_do": "**Wait and retry.** Back off for at least 60 seconds. If the error persists, the website operator should check their origin server health and configuration.", "footer": "This error was generated by Cloudflare on behalf of the website owner."}}
+{"t": "2026-12-21T13:46:05", "woo": 24215, "event": "image_ok", "listing": 82312233, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/166393.jpg"}
+{"t": "2026-12-21T13:46:05", "woo": 24215, "event": "publish_response", "listing": 82312233, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:46:06", "woo": 24215, "event": "published_verified", "listing": 82312233}
+{"t": "2026-12-21T13:46:07", "woo": 60960, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 769, "city_id": 8, "country_id": 49, "attributes": [], "title": "LED traka set 5050 RGB - 20m 30led/m", "description": "(153 znakova)", "price": 69.0, "sku_number": "EG-60960"}}
+{"t": "2026-12-21T13:46:09", "woo": 60960, "event": "create_ok", "listing": 82312236}
+{"t": "2026-12-21T13:46:11", "woo": 60960, "event": "image_ok", "listing": 82312236, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/71m0hkvK7ZL._AC_SL1200_.jpg"}
+{"t": "2026-12-21T13:46:12", "woo": 60960, "event": "image_ok", "listing": 82312236, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/spgHvWPcyyB2Gd6XtVoWgb.jpg"}
+{"t": "2026-12-21T13:46:14", "woo": 60960, "event": "image_ok", "listing": 82312236, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Govee-Lights-Strips.jpg"}
+{"t": "2026-12-21T13:46:15", "woo": 60960, "event": "image_ok", "listing": 82312236, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/color.jpg"}
+{"t": "2026-12-21T13:46:17", "woo": 60960, "event": "image_ok", "listing": 82312236, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/rgb-led-tape-5_1.jpg"}
+{"t": "2026-12-21T13:46:17", "woo": 60960, "event": "publish_response", "listing": 82312236, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:46:18", "woo": 60960, "event": "published_verified", "listing": 82312236}
