@@ -21,18 +21,29 @@ M=check_account(CFG); CR0=credits(M); L0=limits()
 if not L0: log('stop',razlog='limiti obnove nisu procitani'); sys.exit(4)
 free=int(L0['free_limit'])-int(L0['free_count'])
 print('Krediti',CR0,'| besplatne obnove:',L0)
-done_today={r['listing'] for r in map(json.loads,open(LEDGER)) if r['event']=='refresh_ok' and r['t'].startswith(TODAY)} if os.path.exists(LEDGER) else set()
+# PIK dozvoljava obnovu istog oglasa najvise svakih 7 dana. Zato se ide niz listu od najskupljeg i preskacu se
+# oglasi obnovljeni (ili odbijeni s porukom o 7 dana) u zadnjih 7 dana, dok se ne obnovi N oglasa.
+WEEK=time.strftime('%Y-%m-%dT%H:%M:%S',time.gmtime(time.time()-7*86400))
+recent=set(); done_today=0
+if os.path.exists(LEDGER):
+    for r in map(json.loads,open(LEDGER)):
+        if r['t']<WEEK: continue
+        if r['event']=='refresh_ok':
+            recent.add(int(r['listing'])); done_today+=r['t'].startswith(TODAY)
+        elif r['event']=='refresh_failed' and '7 dana' in json.dumps(r.get('response'),ensure_ascii=False): recent.add(int(r['listing']))
 rows=pages('/users/%s/listings'%CFG['expect_username']) or []
 def price(x):
     try: return float(x.get('price') or 0)
     except Exception: return 0
-top=[x for x in sorted(rows,key=price,reverse=True) if int(x['id']) not in done_today][:max(0,min(N,free)-len(done_today))]
-print('Za obnovu danas:',len(top),'(trazeno',N,', besplatno preostalo',free,')')
+want=max(0,min(N,free)-done_today)
+top=[x for x in sorted(rows,key=price,reverse=True) if int(x['id']) not in recent][:want*3]
+print('Kandidata:',len(top),'| cilj danas:',want,'(trazeno',N,', besplatno preostalo',free,')')
 if not A.live:
     for x in top: print('PROBA',x['id'],price(x),x.get('title'))
     sys.exit(0)
 ok=0
 for i,x in enumerate(top):
+    if ok>=want: break
     L=limits()
     if not L or int(L['free_count'])>=int(L['free_limit']): log('stop',razlog='nema vise besplatnih obnova',limits=L); break
     st,j=call('PUT','/listings/%s/refresh'%x['id'],{})
