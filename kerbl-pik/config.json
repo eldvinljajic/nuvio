@@ -24,7 +24,7 @@
     "sijalice-i-rasvjeta",
     "sredstva-za-odrzavanje"
   ],
-  "max_objava_dnevno": 150,
+  "max_objava_dnevno": 350,
   "obnova_dnevno": 20,
   "obnova_samo_besplatno": true
 }
