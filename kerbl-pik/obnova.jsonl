@@ -1,0 +1,20 @@
+{"t": "2026-12-21T12:49:49", "event": "refresh_failed", "listing": 75142705, "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Oglas moze biti obnovljen svakih 7 dana"}}}
+{"t": "2026-12-21T12:49:51", "event": "refresh_failed", "listing": 64001295, "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Oglas moze biti obnovljen svakih 7 dana"}}}
+{"t": "2026-12-21T12:49:53", "event": "refresh_failed", "listing": 72097421, "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Oglas moze biti obnovljen svakih 7 dana"}}}
+{"t": "2026-12-21T12:49:55", "event": "refresh_failed", "listing": 73540780, "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Oglas moze biti obnovljen svakih 7 dana"}}}
+{"t": "2026-12-21T12:49:58", "event": "refresh_failed", "listing": 77385394, "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Oglas moze biti obnovljen svakih 7 dana"}}}
+{"t": "2026-12-21T12:50:00", "event": "refresh_failed", "listing": 77385367, "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Oglas moze biti obnovljen svakih 7 dana"}}}
+{"t": "2026-12-21T12:50:02", "event": "refresh_failed", "listing": 75542936, "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Oglas moze biti obnovljen svakih 7 dana"}}}
+{"t": "2026-12-21T12:50:06", "event": "refresh_ok", "listing": 81325067, "title": "Vanbrodski motor FINETEC JPT15", "price": 2449.0, "free_count": 4217, "paid_count": 0, "credits": 4236.0}
+{"t": "2026-12-21T12:50:09", "event": "refresh_failed", "listing": 82252211, "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Oglas moze biti obnovljen svakih 7 dana"}}}
+{"t": "2026-12-21T12:50:11", "event": "refresh_failed", "listing": 75803974, "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Oglas moze biti obnovljen svakih 7 dana"}}}
+{"t": "2026-12-21T12:50:13", "event": "refresh_failed", "listing": 72097396, "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Oglas moze biti obnovljen svakih 7 dana"}}}
+{"t": "2026-12-21T12:50:15", "event": "refresh_failed", "listing": 65569820, "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Oglas moze biti obnovljen svakih 7 dana"}}}
+{"t": "2026-12-21T12:50:17", "event": "refresh_failed", "listing": 64001444, "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Oglas moze biti obnovljen svakih 7 dana"}}}
+{"t": "2026-12-21T12:50:20", "event": "refresh_failed", "listing": 72097363, "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Oglas moze biti obnovljen svakih 7 dana"}}}
+{"t": "2026-12-21T12:50:22", "event": "refresh_failed", "listing": 75806427, "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Oglas moze biti obnovljen svakih 7 dana"}}}
+{"t": "2026-12-21T12:50:24", "event": "refresh_failed", "listing": 64007473, "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Oglas moze biti obnovljen svakih 7 dana"}}}
+{"t": "2026-12-21T12:50:26", "event": "refresh_failed", "listing": 75803901, "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Oglas moze biti obnovljen svakih 7 dana"}}}
+{"t": "2026-12-21T12:50:28", "event": "refresh_failed", "listing": 67859179, "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Oglas moze biti obnovljen svakih 7 dana"}}}
+{"t": "2026-12-21T12:50:33", "event": "refresh_ok", "listing": 64170945, "title": "Agregat Tolsen 8 kW", "price": 1599.0, "free_count": 4218, "paid_count": 0, "credits": 4236.0}
+{"t": "2026-12-21T12:50:35", "event": "refresh_failed", "listing": 73562405, "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Oglas moze biti obnovljen svakih 7 dana"}}}

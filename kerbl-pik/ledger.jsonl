@@ -1,0 +1,7 @@
+{"t": "2026-12-21T13:14:16", "woo": 56265, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 363, "city_id": 8, "country_id": 49, "title": "Čamac aluminijski F470 2.00mm", "description": "(695 znakova)", "price": 4290.0, "sku_number": "EG-56265"}}
+{"t": "2026-12-21T13:14:17", "woo": 56265, "event": "create_ok", "listing": 82311350}
+{"t": "2026-12-21T13:14:20", "woo": 56265, "event": "image_ok", "listing": 82311350, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Camac-aluminijski.png"}
+{"t": "2026-12-21T13:14:21", "woo": 56265, "event": "image_ok", "listing": 82311350, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Aluminium-Fishing-Boat-3-8-Meter-3-8m-Aluminum-Boat-2-1.jpg"}
+{"t": "2026-12-21T13:14:23", "woo": 56265, "event": "image_ok", "listing": 82311350, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/mmexport1770461045164.jpg"}
+{"t": "2026-12-21T13:14:24", "woo": 56265, "event": "publish_response", "listing": 82311350, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-21T13:14:25", "woo": 56265, "event": "published_verified", "listing": 82311350}
