@@ -72,3 +72,41 @@
 {"t": "2026-12-21T13:50:01", "event": "refresh_failed", "listing": 69207684, "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Oglas moze biti obnovljen svakih 7 dana"}}}
 {"t": "2026-12-21T13:50:04", "event": "refresh_failed", "listing": 64052744, "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Oglas moze biti obnovljen svakih 7 dana"}}}
 {"t": "2026-12-21T13:50:08", "event": "refresh_ok", "listing": 81344536, "title": "Muzilica za krave suha inox kanta 30L Simplex", "price": 1039.0, "free_count": 4229, "paid_count": 0, "credits": 4236.0}
+{"t": "2026-12-22T06:28:24", "event": "refresh_failed", "listing": 82311708, "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Oglas moze biti obnovljen svakih 7 dana"}}}
+{"t": "2026-12-22T06:28:26", "event": "refresh_failed", "listing": 72098253, "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Oglas moze biti obnovljen svakih 7 dana"}}}
+{"t": "2026-12-22T06:28:28", "event": "refresh_failed", "listing": 64775367, "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Oglas moze biti obnovljen svakih 7 dana"}}}
+{"t": "2026-12-22T06:28:31", "event": "refresh_failed", "listing": 64254418, "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Oglas moze biti obnovljen svakih 7 dana"}}}
+{"t": "2026-12-22T06:28:35", "event": "refresh_ok", "listing": 73562345, "title": "Vrtni set stol +6 stolica Teak Comfort", "price": 999.0, "free_count": 4230, "paid_count": 0, "credits": 4236.0}
+{"t": "2026-12-22T06:28:39", "event": "refresh_ok", "listing": 75679080, "title": "Vrtni set stol +6 stolica Teak Comfort", "price": 999.0, "free_count": 4231, "paid_count": 0, "credits": 4236.0}
+{"t": "2026-12-22T06:28:44", "event": "refresh_ok", "listing": 72757098, "title": "Vrtni set stol +6 stolica Teak Comfort", "price": 999.0, "free_count": 4232, "paid_count": 0, "credits": 4236.0}
+{"t": "2026-12-22T06:28:48", "event": "refresh_ok", "listing": 74189004, "title": "Solarni čuvar pastir Corral S15", "price": 999.0, "free_count": 4233, "paid_count": 0, "credits": 4236.0}
+{"t": "2026-12-22T06:28:52", "event": "refresh_ok", "listing": 81300061, "title": "Motorna freza za snijeg Simplex SX55 163 cm - 56 cm", "price": 999.0, "free_count": 4234, "paid_count": 0, "credits": 4236.0}
+{"t": "2026-12-22T06:28:57", "event": "refresh_ok", "listing": 74147155, "title": "Električni ATV quad za djecu 500W Explorer", "price": 990.0, "free_count": 4235, "paid_count": 0, "credits": 4236.0}
+{"t": "2026-12-22T06:28:59", "event": "refresh_failed", "listing": 65805093, "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Oglas moze biti obnovljen svakih 7 dana"}}}
+{"t": "2026-12-22T06:29:01", "event": "refresh_failed", "listing": 64254551, "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Oglas moze biti obnovljen svakih 7 dana"}}}
+{"t": "2026-12-22T06:29:04", "event": "refresh_failed", "listing": 64775124, "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Oglas moze biti obnovljen svakih 7 dana"}}}
+{"t": "2026-12-22T06:29:06", "event": "refresh_failed", "listing": 67716323, "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Oglas moze biti obnovljen svakih 7 dana"}}}
+{"t": "2026-12-22T06:29:08", "event": "refresh_failed", "listing": 67694397, "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Oglas moze biti obnovljen svakih 7 dana"}}}
+{"t": "2026-12-22T06:29:10", "event": "refresh_failed", "listing": 69436567, "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Oglas moze biti obnovljen svakih 7 dana"}}}
+{"t": "2026-12-22T06:29:12", "event": "refresh_failed", "listing": 82311712, "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Oglas moze biti obnovljen svakih 7 dana"}}}
+{"t": "2026-12-22T06:29:14", "event": "refresh_failed", "listing": 67716362, "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Oglas moze biti obnovljen svakih 7 dana"}}}
+{"t": "2026-12-22T06:29:17", "event": "refresh_failed", "listing": 64169202, "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Oglas moze biti obnovljen svakih 7 dana"}}}
+{"t": "2026-12-22T06:29:19", "event": "refresh_failed", "listing": 81377211, "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Oglas moze biti obnovljen svakih 7 dana"}}}
+{"t": "2026-12-22T06:29:23", "event": "refresh_ok", "listing": 67716377, "title": "Muzilica za koze suha inox kanta 25L Simplex", "price": 889.0, "free_count": 4236, "paid_count": 0, "credits": 4236.0}
+{"t": "2026-12-22T06:29:28", "event": "refresh_ok", "listing": 74147173, "title": "Mašina za šišanje ovaca", "price": 849.0, "free_count": 4237, "paid_count": 0, "credits": 4236.0}
+{"t": "2026-12-22T06:29:32", "event": "refresh_ok", "listing": 74146828, "title": "Mašina za šišanje ovaca Aesculap Econom Nova Kerbl", "price": 849.0, "free_count": 4238, "paid_count": 0, "credits": 4236.0}
+{"t": "2026-12-22T06:29:36", "event": "refresh_ok", "listing": 81376934, "title": "Motorna kosilica samohodna Simplex LM46Z-2Ld", "price": 829.0, "free_count": 4239, "paid_count": 0, "credits": 4236.0}
+{"t": "2026-12-22T06:29:41", "event": "refresh_ok", "listing": 64254040, "title": "Muzilica uljna bez kante", "price": 825.0, "free_count": 4240, "paid_count": 0, "credits": 4236.0}
+{"t": "2026-12-22T06:29:43", "event": "refresh_failed", "listing": 82311717, "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Oglas moze biti obnovljen svakih 7 dana"}}}
+{"t": "2026-12-22T06:29:45", "event": "refresh_failed", "listing": 81348289, "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Oglas moze biti obnovljen svakih 7 dana"}}}
+{"t": "2026-12-22T06:29:48", "event": "refresh_failed", "listing": 67755915, "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Oglas moze biti obnovljen svakih 7 dana"}}}
+{"t": "2026-12-22T06:29:52", "event": "refresh_ok", "listing": 79888931, "title": "Bluetooth zvučnik DM12 2V 2202 100W,", "price": 799.0, "free_count": 4241, "paid_count": 0, "credits": 4236.0}
+{"t": "2026-12-22T06:29:56", "event": "refresh_ok", "listing": 79888982, "title": "Bluetooth zvučnik DM12 201", "price": 799.0, "free_count": 4242, "paid_count": 0, "credits": 4236.0}
+{"t": "2026-12-22T06:30:01", "event": "refresh_ok", "listing": 78440101, "title": "Barski set Milano stol + 8 stolica 200x40x100 cm", "price": 749.0, "free_count": 4243, "paid_count": 0, "credits": 4236.0}
+{"t": "2026-12-22T06:30:05", "event": "refresh_ok", "listing": 64192982, "title": "Pokrivač za rolo bale Protex Ulith", "price": 725.0, "free_count": 4244, "paid_count": 0, "credits": 4236.0}
+{"t": "2026-12-22T06:30:07", "event": "refresh_failed", "listing": 73562485, "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Oglas moze biti obnovljen svakih 7 dana"}}}
+{"t": "2026-12-22T06:30:12", "event": "refresh_ok", "listing": 74242830, "title": "Mašina za šišanje ovaca Farmclipper aku", "price": 699.0, "free_count": 4245, "paid_count": 0, "credits": 4236.0}
+{"t": "2026-12-22T06:30:16", "event": "refresh_ok", "listing": 73540825, "title": "Ležaljke Daylight set 2 ležaljke + stol", "price": 699.0, "free_count": 4246, "paid_count": 0, "credits": 4236.0}
+{"t": "2026-12-22T06:30:21", "event": "refresh_ok", "listing": 67557698, "title": "Mašina za šišanje ovaca Farmclipper aku", "price": 699.0, "free_count": 4247, "paid_count": 0, "credits": 4236.0}
+{"t": "2026-12-22T06:30:25", "event": "refresh_ok", "listing": 78440136, "title": "Solarni čuvar AKO SunPower S1000", "price": 699.0, "free_count": 4248, "paid_count": 0, "credits": 4236.0}
+{"t": "2026-12-22T06:30:29", "event": "refresh_ok", "listing": 78072309, "title": "Solarni čuvar AKO SunPower S1000", "price": 699.0, "free_count": 4249, "paid_count": 0, "credits": 4236.0}
