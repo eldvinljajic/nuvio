@@ -35836,3 +35836,122 @@
 {"t": "2026-12-07T13:39:00", "woo": 271, "event": "create_rejected", "http": 422, "response": {"error": {"type": "validation_failed", "status": 422, "message": "Podaci koje ste poslali nisu potpuni ili su u neispravnom formatu.", "errors": {"6784": "Namjena - Obavezno polje nedostaje", "7683": "Vrsta dijelova - Obavezno polje nedostaje"}}}}
 {"t": "2026-12-07T13:39:00", "woo": 265, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2492, "city_id": 8, "country_id": 49, "attributes": [], "title": "Glava za trimer Garden Load & Go zelena", "description": "(519 znakova)", "price": 9.9, "sku_number": "OB-265"}}
 {"t": "2026-12-07T13:39:01", "woo": 265, "event": "create_rejected", "http": 422, "response": {"error": {"type": "validation_failed", "status": 422, "message": "Podaci koje ste poslali nisu potpuni ili su u neispravnom formatu.", "errors": {"6784": "Namjena - Obavezno polje nedostaje", "7683": "Vrsta dijelova - Obavezno polje nedostaje"}}}}
+{"t": "2026-12-22T12:58:36", "woo": 61713, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 799, "city_id": 8, "country_id": 49, "attributes": [{"id": 7462, "value": "Vrtne garniture"}], "title": "Vrtna garnitura Bellagio 6+1", "description": "(2574 znakova)", "price": 1879.0, "sku_number": "OB-61713"}}
+{"t": "2026-12-22T12:58:37", "woo": 61713, "event": "create_ok", "listing": 82341764}
+{"t": "2026-12-22T12:58:40", "woo": 61713, "event": "image_ok", "listing": 82341764, "url": "https://obelix.ba/wp-content/uploads/2026/12/Vrtna-garnitura-Bellagio-61.png"}
+{"t": "2026-12-22T12:58:41", "woo": 61713, "event": "image_ok", "listing": 82341764, "url": "https://obelix.ba/wp-content/uploads/2026/12/Vrtna-garnitura-Bellagio-61-2.webp"}
+{"t": "2026-12-22T12:58:43", "woo": 61713, "event": "image_ok", "listing": 82341764, "url": "https://obelix.ba/wp-content/uploads/2026/12/Vrtna-garnitura-Bellagio-61-3.webp"}
+{"t": "2026-12-22T12:58:44", "woo": 61713, "event": "image_ok", "listing": 82341764, "url": "https://obelix.ba/wp-content/uploads/2026/12/Vrtna-garnitura-Bellagio-61-4.webp"}
+{"t": "2026-12-22T12:58:45", "woo": 61713, "event": "image_ok", "listing": 82341764, "url": "https://obelix.ba/wp-content/uploads/2026/12/Vrtna-garnitura-Bellagio-61-5.webp"}
+{"t": "2026-12-22T12:58:46", "woo": 61713, "event": "image_ok", "listing": 82341764, "url": "https://obelix.ba/wp-content/uploads/2026/12/Vrtna-garnitura-Bellagio-61-6.webp"}
+{"t": "2026-12-22T12:58:47", "woo": 61713, "event": "image_ok", "listing": 82341764, "url": "https://obelix.ba/wp-content/uploads/2026/12/Vrtna-garnitura-Bellagio-61-7.webp"}
+{"t": "2026-12-22T12:58:48", "woo": 61713, "event": "publish_response", "listing": 82341764, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-22T12:58:49", "woo": 61713, "event": "published_verified", "listing": 82341764}
+{"t": "2026-12-22T12:59:16", "woo": 61786, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 799, "city_id": 8, "country_id": 49, "attributes": [{"id": 7462, "value": "Ostalo"}], "title": "Vrtni sklopivi stol Costa Bianca 150 cm", "description": "(434 znakova)", "price": 69.0, "sku_number": "OB-61786"}}
+{"t": "2026-12-22T12:59:17", "woo": 61786, "event": "create_ok", "listing": 82341792}
+{"t": "2026-12-22T12:59:19", "woo": 61786, "event": "image_ok", "listing": 82341792, "url": "https://obelix.ba/wp-content/uploads/2026/12/Vrtni-sklopivi-stol-Costa-Bianca-150-cm.webp"}
+{"t": "2026-12-22T12:59:20", "woo": 61786, "event": "publish_response", "listing": 82341792, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-22T12:59:21", "woo": 61786, "event": "published_verified", "listing": 82341792}
+{"t": "2026-12-22T12:59:21", "woo": 61789, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 799, "city_id": 8, "country_id": 49, "attributes": [{"id": 7462, "value": "Vrtne stolice"}], "title": "Plastična hoklica stolica", "description": "(368 znakova)", "price": 13.0, "sku_number": "OB-61789"}}
+{"t": "2026-12-22T12:59:22", "woo": 61789, "event": "create_ok", "listing": 82341797}
+{"t": "2026-12-22T12:59:23", "woo": 61789, "event": "image_ok", "listing": 82341797, "url": "https://obelix.ba/wp-content/uploads/2026/12/Hf3ef0f8e4b5340a4984fbe306f2c8437c.jpg"}
+{"t": "2026-12-22T12:59:24", "woo": 61789, "event": "publish_response", "listing": 82341797, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-22T12:59:25", "woo": 61789, "event": "published_verified", "listing": 82341797}
+{"t": "2026-12-22T12:59:25", "woo": 61794, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 859, "city_id": 8, "country_id": 49, "title": "Fotelja za ljuljanje sa podesivim naslonom Cloud Lounge", "description": "(584 znakova)", "price": 189.0, "sku_number": "OB-61794"}}
+{"t": "2026-12-22T12:59:26", "woo": 61794, "event": "create_ok", "listing": 82341800}
+{"t": "2026-12-22T12:59:28", "woo": 61794, "event": "image_ok", "listing": 82341800, "url": "https://obelix.ba/wp-content/uploads/2026/12/01-cloud-lounge-glavna.webp"}
+{"t": "2026-12-22T12:59:29", "woo": 61794, "event": "image_ok", "listing": 82341800, "url": "https://obelix.ba/wp-content/uploads/2026/12/Fotelja-za-ljuljanje-Cloud-Lounge-dd.png"}
+{"t": "2026-12-22T12:59:31", "woo": 61794, "event": "image_ok", "listing": 82341800, "url": "https://obelix.ba/wp-content/uploads/2026/12/Fotelja-za-ljuljanje-Cloud-Lounge-s.png"}
+{"t": "2026-12-22T12:59:32", "woo": 61794, "event": "image_ok", "listing": 82341800, "url": "https://obelix.ba/wp-content/uploads/2026/12/Fotelja-za-ljuljanje-Cloud-Lounge.png"}
+{"t": "2026-12-22T12:59:33", "woo": 61794, "event": "publish_response", "listing": 82341800, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-22T12:59:34", "woo": 61794, "event": "published_verified", "listing": 82341800}
+{"t": "2026-12-22T12:59:34", "woo": 61797, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 859, "city_id": 8, "country_id": 49, "title": "Moderan set s dvije fotelje i okruglim stolićem Terra Lounge", "description": "(571 znakova)", "price": 335.0, "sku_number": "OB-61797"}}
+{"t": "2026-12-22T12:59:35", "woo": 61797, "event": "create_ok", "listing": 82341806}
+{"t": "2026-12-22T12:59:37", "woo": 61797, "event": "image_ok", "listing": 82341806, "url": "https://obelix.ba/wp-content/uploads/2026/12/d4c07abb-59ce-4447-90b7-4647c9a08e24.jpg"}
+{"t": "2026-12-22T12:59:38", "woo": 61797, "event": "image_ok", "listing": 82341806, "url": "https://obelix.ba/wp-content/uploads/2026/12/Hce10ba3f25f7468c83b21de44a06990cD.jpg"}
+{"t": "2026-12-22T12:59:38", "woo": 61797, "event": "publish_response", "listing": 82341806, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-22T12:59:39", "woo": 61797, "event": "published_verified", "listing": 82341806}
+{"t": "2026-12-22T12:59:40", "woo": 61799, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 859, "city_id": 8, "country_id": 49, "title": "Fotelja okretna Lawrence", "description": "(497 znakova)", "price": 279.0, "sku_number": "OB-61799"}}
+{"t": "2026-12-22T12:59:41", "woo": 61799, "event": "create_ok", "listing": 82341811}
+{"t": "2026-12-22T12:59:43", "woo": 61799, "event": "image_ok", "listing": 82341811, "url": "https://obelix.ba/wp-content/uploads/2026/12/chai11.png"}
+{"t": "2026-12-22T12:59:44", "woo": 61799, "event": "publish_response", "listing": 82341811, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-22T12:59:45", "woo": 61799, "event": "published_verified", "listing": 82341811}
+{"t": "2026-12-22T12:59:45", "woo": 61824, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 799, "city_id": 8, "country_id": 49, "attributes": [{"id": 7462, "value": "Vrtne stolice"}], "title": "Vrtna stolica Riviera s jastucima - 56 x 53 x 76 cm", "description": "(500 znakova)", "price": 129.0, "sku_number": "OB-61824"}}
+{"t": "2026-12-22T12:59:46", "woo": 61824, "event": "create_ok", "listing": 82341815}
+{"t": "2026-12-22T12:59:48", "woo": 61824, "event": "image_ok", "listing": 82341815, "url": "https://obelix.ba/wp-content/uploads/2026/12/Vrtna-stolica-Riviera.png"}
+{"t": "2026-12-22T12:59:49", "woo": 61824, "event": "image_ok", "listing": 82341815, "url": "https://obelix.ba/wp-content/uploads/2026/12/H008132eedaf14e2ba84e4377a6739c9ae.jpg"}
+{"t": "2026-12-22T12:59:49", "woo": 61824, "event": "publish_response", "listing": 82341815, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-22T12:59:50", "woo": 61824, "event": "published_verified", "listing": 82341815}
+{"t": "2026-12-22T12:59:50", "woo": 61898, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 799, "city_id": 8, "country_id": 49, "attributes": [{"id": 7462, "value": "Vrtne garniture"}], "title": "Vrtna garnitura Costa Verde 6+1", "description": "(2307 znakova)", "price": 999.0, "sku_number": "OB-61898"}}
+{"t": "2026-12-22T12:59:52", "woo": 61898, "event": "create_ok", "listing": 82341818}
+{"t": "2026-12-22T12:59:53", "woo": 61898, "event": "image_ok", "listing": 82341818, "url": "https://obelix.ba/wp-content/uploads/2026/12/Vrtna-garnitura-Costa-Verde.webp"}
+{"t": "2026-12-22T12:59:54", "woo": 61898, "event": "image_ok", "listing": 82341818, "url": "https://obelix.ba/wp-content/uploads/2026/12/Vrtna-garnitura-Costa-Verde-61.jpg"}
+{"t": "2026-12-22T12:59:55", "woo": 61898, "event": "publish_response", "listing": 82341818, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-22T12:59:56", "woo": 61898, "event": "published_verified", "listing": 82341818}
+{"t": "2026-12-22T12:59:56", "woo": 61901, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 799, "city_id": 8, "country_id": 49, "attributes": [{"id": 7462, "value": "Vrtne garniture"}], "title": "Vrtna garnitura Bella Vista", "description": "(2610 znakova)", "price": 2199.0, "sku_number": "OB-61901"}}
+{"t": "2026-12-22T12:59:57", "woo": 61901, "event": "create_ok", "listing": 82341820}
+{"t": "2026-12-22T12:59:59", "woo": 61901, "event": "image_ok", "listing": 82341820, "url": "https://obelix.ba/wp-content/uploads/2026/12/Vrtna-garnitura-Bella-Vista-2.png"}
+{"t": "2026-12-22T13:00:00", "woo": 61901, "event": "image_ok", "listing": 82341820, "url": "https://obelix.ba/wp-content/uploads/2026/12/Vrtna-garnitura-Bella-Vista-1.png"}
+{"t": "2026-12-22T13:00:01", "woo": 61901, "event": "publish_response", "listing": 82341820, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-22T13:00:03", "woo": 61901, "event": "published_verified", "listing": 82341820}
+{"t": "2026-12-22T13:00:04", "woo": 61914, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 799, "city_id": 8, "country_id": 49, "attributes": [{"id": 7462, "value": "Vrtne garniture"}], "title": "Vrtna garnitura Palmera", "description": "(1435 znakova)", "price": 2499.0, "sku_number": "OB-61914"}}
+{"t": "2026-12-22T13:00:06", "woo": 61914, "event": "create_ok", "listing": 82341825}
+{"t": "2026-12-22T13:00:08", "woo": 61914, "event": "image_ok", "listing": 82341825, "url": "https://obelix.ba/wp-content/uploads/2026/12/Vrtna-garnitura-Palmera-2s.png"}
+{"t": "2026-12-22T13:00:09", "woo": 61914, "event": "image_ok", "listing": 82341825, "url": "https://obelix.ba/wp-content/uploads/2026/12/Vrtna-garnitura-Palmera-1.jpg"}
+{"t": "2026-12-22T13:00:10", "woo": 61914, "event": "image_ok", "listing": 82341825, "url": "https://obelix.ba/wp-content/uploads/2026/12/Vrtna-garnitura-Palmera-2.jpg"}
+{"t": "2026-12-22T13:00:12", "woo": 61914, "event": "image_ok", "listing": 82341825, "url": "https://obelix.ba/wp-content/uploads/2026/12/Vrtna-garnitura-Palmera-s.png"}
+{"t": "2026-12-22T13:00:12", "woo": 61914, "event": "publish_response", "listing": 82341825, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-22T13:00:13", "woo": 61914, "event": "published_verified", "listing": 82341825}
+{"t": "2026-12-22T13:00:13", "woo": 61917, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 799, "city_id": 8, "country_id": 49, "attributes": [{"id": 7462, "value": "Vrtne garniture"}], "title": "Vrtni set Costa Verde 5 dijelni T612", "description": "(2073 znakova)", "price": 399.0, "sku_number": "OB-61917"}}
+{"t": "2026-12-22T13:00:14", "woo": 61917, "event": "create_ok", "listing": 82341830}
+{"t": "2026-12-22T13:00:16", "woo": 61917, "event": "image_ok", "listing": 82341830, "url": "https://obelix.ba/wp-content/uploads/2026/12/Vrtni-set-Costa-Verde-5-dijelni.png"}
+{"t": "2026-12-22T13:00:17", "woo": 61917, "event": "publish_response", "listing": 82341830, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-22T13:00:18", "woo": 61917, "event": "published_verified", "listing": 82341830}
+{"t": "2026-12-22T13:00:18", "woo": 61919, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 799, "city_id": 8, "country_id": 49, "attributes": [{"id": 7462, "value": "Ostalo"}], "title": "Ležaljka Costa Verde T614", "description": "(2026 znakova)", "price": 399.0, "sku_number": "OB-61919"}}
+{"t": "2026-12-22T13:00:19", "woo": 61919, "event": "create_ok", "listing": 82341833}
+{"t": "2026-12-22T13:00:21", "woo": 61919, "event": "image_ok", "listing": 82341833, "url": "https://obelix.ba/wp-content/uploads/2026/12/Lezaljka-Costa-Verde-T614.png"}
+{"t": "2026-12-22T13:00:21", "woo": 61919, "event": "publish_response", "listing": 82341833, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-22T13:00:23", "woo": 61919, "event": "published_verified", "listing": 82341833}
+{"t": "2026-12-22T13:00:23", "woo": 61922, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 799, "city_id": 8, "country_id": 49, "attributes": [{"id": 7462, "value": "Vrtne stolice"}], "title": "Vrtna fotelja za ljuljanje Malibu s tendom", "description": "(2386 znakova)", "price": 895.0, "sku_number": "OB-61922"}}
+{"t": "2026-12-22T13:00:24", "woo": 61922, "event": "create_ok", "listing": 82341835}
+{"t": "2026-12-22T13:00:26", "woo": 61922, "event": "image_ok", "listing": 82341835, "url": "https://obelix.ba/wp-content/uploads/2026/12/Vrtna-fotelja-za-ljuljanje-Malibu-s-tendom-s.png"}
+{"t": "2026-12-22T13:00:27", "woo": 61922, "event": "image_ok", "listing": 82341835, "url": "https://obelix.ba/wp-content/uploads/2026/12/Vrtna-fotelja-za-ljuljanje-Malibu-s-tendom.png"}
+{"t": "2026-12-22T13:00:28", "woo": 61922, "event": "publish_response", "listing": 82341835, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-22T13:00:29", "woo": 61922, "event": "published_verified", "listing": 82341835}
+{"t": "2026-12-22T13:00:30", "woo": 61925, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 799, "city_id": 8, "country_id": 49, "attributes": [{"id": 7462, "value": "Vrtne garniture"}], "title": "Vrtni set Malibu Lounge - 4 dijelni set", "description": "(2653 znakova)", "price": 2699.0, "sku_number": "OB-61925"}}
+{"t": "2026-12-22T13:00:31", "woo": 61925, "event": "create_ok", "listing": 82341844}
+{"t": "2026-12-22T13:00:33", "woo": 61925, "event": "image_ok", "listing": 82341844, "url": "https://obelix.ba/wp-content/uploads/2026/12/Vrtni-set-Malibu-Lounge-%E2%80%93-4-dijela-s.png"}
+{"t": "2026-12-22T13:00:34", "woo": 61925, "event": "image_ok", "listing": 82341844, "url": "https://obelix.ba/wp-content/uploads/2026/12/Vrtni-set-Malibu-Lounge-%E2%80%93-4-dijela.png"}
+{"t": "2026-12-22T13:00:35", "woo": 61925, "event": "publish_response", "listing": 82341844, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-22T13:00:36", "woo": 61925, "event": "published_verified", "listing": 82341844}
+{"t": "2026-12-22T13:00:36", "woo": 61927, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 799, "city_id": 8, "country_id": 49, "attributes": [{"id": 7462, "value": "Vrtne garniture"}], "title": "Vrtni set Malibu Dining - 5-dijelna garnitura za 4 osobe", "description": "(2648 znakova)", "price": 2499.0, "sku_number": "OB-61927"}}
+{"t": "2026-12-22T13:00:37", "woo": 61927, "event": "create_ok", "listing": 82341848}
+{"t": "2026-12-22T13:00:39", "woo": 61927, "event": "image_ok", "listing": 82341848, "url": "https://obelix.ba/wp-content/uploads/2026/12/Vrtni-set-Malibu-Dining-%E2%80%93-5-dijelova.png"}
+{"t": "2026-12-22T13:00:40", "woo": 61927, "event": "publish_response", "listing": 82341848, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-22T13:00:41", "woo": 61927, "event": "published_verified", "listing": 82341848}
+{"t": "2026-12-22T13:00:41", "woo": 61930, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 799, "city_id": 8, "country_id": 49, "attributes": [{"id": 7462, "value": "Ostalo"}], "title": "Vrtna ležaljka Miami s točkovima i podesivim naslonom", "description": "(2181 znakova)", "price": 179.0, "sku_number": "OB-61930"}}
+{"t": "2026-12-22T13:00:42", "woo": 61930, "event": "create_ok", "listing": 82341849}
+{"t": "2026-12-22T13:00:44", "woo": 61930, "event": "image_ok", "listing": 82341849, "url": "https://obelix.ba/wp-content/uploads/2026/12/Aluminijska-lezaljka-Miami-s.png"}
+{"t": "2026-12-22T13:00:45", "woo": 61930, "event": "image_ok", "listing": 82341849, "url": "https://obelix.ba/wp-content/uploads/2026/12/Aluminijska-lezaljka-Miami.png"}
+{"t": "2026-12-22T13:00:45", "woo": 61930, "event": "publish_response", "listing": 82341849, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-22T13:00:46", "woo": 61930, "event": "published_verified", "listing": 82341849}
+{"t": "2026-12-22T13:00:46", "woo": 61934, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 799, "city_id": 8, "country_id": 49, "attributes": [{"id": 7462, "value": "Ostalo"}], "title": "Vrtna ležaljka Bali s podesivim naslonom", "description": "(2437 znakova)", "price": 549.0, "sku_number": "OB-61934"}}
+{"t": "2026-12-22T13:00:48", "woo": 61934, "event": "create_ok", "listing": 82341851}
+{"t": "2026-12-22T13:00:50", "woo": 61934, "event": "image_ok", "listing": 82341851, "url": "https://obelix.ba/wp-content/uploads/2026/12/Vrtna-lezaljka-NMGarden-Bali-s-podesivim-naslonom-i-jastukom.png"}
+{"t": "2026-12-22T13:00:50", "woo": 61934, "event": "publish_response", "listing": 82341851, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-22T13:00:51", "woo": 61934, "event": "published_verified", "listing": 82341851}
+{"t": "2026-12-22T13:00:52", "woo": 61936, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 799, "city_id": 8, "country_id": 49, "attributes": [{"id": 7462, "value": "Ostalo"}], "title": "Vrtna ležaljka Daytona s podesivim naslonom", "description": "(2274 znakova)", "price": 229.0, "sku_number": "OB-61936"}}
+{"t": "2026-12-22T13:00:53", "woo": 61936, "event": "create_ok", "listing": 82341856}
+{"t": "2026-12-22T13:00:55", "woo": 61936, "event": "image_ok", "listing": 82341856, "url": "https://obelix.ba/wp-content/uploads/2026/12/Vrtna-lezaljka-Daytona-s-podesivim-naslonom-i-rukonaslonima.png"}
+{"t": "2026-12-22T13:00:56", "woo": 61936, "event": "publish_response", "listing": 82341856, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-22T13:00:57", "woo": 61936, "event": "published_verified", "listing": 82341856}
+{"t": "2026-12-22T13:00:57", "woo": 61938, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 799, "city_id": 8, "country_id": 49, "attributes": [{"id": 7462, "value": "Vrtne garniture"}], "title": "Vrtna garnitura Hampton - 5 dijelni set", "description": "(2853 znakova)", "price": 3199.0, "sku_number": "OB-61938"}}
+{"t": "2026-12-22T13:00:58", "woo": 61938, "event": "create_ok", "listing": 82341857}
+{"t": "2026-12-22T13:01:00", "woo": 61938, "event": "image_ok", "listing": 82341857, "url": "https://obelix.ba/wp-content/uploads/2026/12/Vrtna-garnitura-Hampton-%E2%80%93-5-dijelova.png"}
+{"t": "2026-12-22T13:01:00", "woo": 61938, "event": "publish_response", "listing": 82341857, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-22T13:01:02", "woo": 61938, "event": "published_verified", "listing": 82341857}
+{"t": "2026-12-22T13:01:02", "woo": 61971, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 799, "city_id": 8, "country_id": 49, "attributes": [{"id": 7462, "value": "Vrtne stolice"}], "title": "Vrtna stolica pletena Siena", "description": "(2667 znakova)", "price": 79.0, "sku_number": "OB-61971"}}
+{"t": "2026-12-22T13:01:03", "woo": 61971, "event": "create_ok", "listing": 82341862}
+{"t": "2026-12-22T13:01:05", "woo": 61971, "event": "image_ok", "listing": 82341862, "url": "https://obelix.ba/wp-content/uploads/2026/12/Vrtna-stolica-pletena-Siena.png"}
+{"t": "2026-12-22T13:01:05", "woo": 61971, "event": "publish_response", "listing": 82341862, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-22T13:01:06", "woo": 61971, "event": "published_verified", "listing": 82341862}
