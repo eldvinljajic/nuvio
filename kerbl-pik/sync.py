@@ -53,7 +53,7 @@ print('eurogarden.ba:',len(src),'proizvoda,',sum(1 for x in src if x.get('is_in_
 remote={}
 for name,path in [('active','/users/%s/listings'%CFG['expect_username']),('hidden','/users/%d/listings/hidden'%CFG['expect_user']),
                   ('inactive','/users/%d/listings/inactive'%CFG['expect_user']),('expired','/users/%d/listings/expired'%CFG['expect_user'])]:
-    rows=pages(path)
+    rows=active_listings(CFG['expect_username']) if name=='active' else pages(path)
     if rows is None:
         if name=='active': sys.exit(5)
         print('UPOZORENJE: lista',name,'nije dostupna'); continue
