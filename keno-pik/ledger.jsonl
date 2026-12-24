@@ -1486,3 +1486,25 @@
 {"t": "2026-12-19T09:21:33", "woo": 61295, "event": "image_ok", "listing": 82254312, "url": "https://kenopromet.ba/wp-content/uploads/2026/12/atv-kofer-110-125-150-06.webp"}
 {"t": "2026-12-19T09:21:33", "woo": 61295, "event": "publish_response", "listing": 82254312, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
 {"t": "2026-12-19T09:21:34", "woo": 61295, "event": "published_verified", "listing": 82254312}
+{"t": "2026-12-24T16:52:47", "woo": 61312, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 960, "city_id": 8, "country_id": 49, "title": "Univerzalni zadnji ATV kofer 63 L s naslonom", "description": "(434 znakova)", "price": 210.0, "sku_number": "KP-61312"}}
+{"t": "2026-12-24T16:52:48", "woo": 61312, "event": "create_ok", "listing": 82411074}
+{"t": "2026-12-24T16:52:50", "woo": 61312, "event": "image_ok", "listing": 82411074, "url": "https://kenopromet.ba/wp-content/uploads/2026/12/atv-kofer-63l.png"}
+{"t": "2026-12-24T16:52:50", "woo": 61312, "event": "publish_response", "listing": 82411074, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-24T16:52:51", "woo": 61312, "event": "published_verified", "listing": 82411074}
+{"t": "2026-12-24T16:52:53", "woo": 61313, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 960, "city_id": 8, "country_id": 49, "title": "Univerzalni zadnji ATV kofer 96 cm s naslonom i reflektorima", "description": "(478 znakova)", "price": 290.0, "sku_number": "KP-61313"}}
+{"t": "2026-12-24T16:52:54", "woo": 61313, "event": "create_ok", "listing": 82411080}
+{"t": "2026-12-24T16:52:56", "woo": 61313, "event": "image_ok", "listing": 82411080, "url": "https://kenopromet.ba/wp-content/uploads/2026/12/atv-kofer-96-202.webp"}
+{"t": "2026-12-24T16:52:57", "woo": 61313, "event": "image_ok", "listing": 82411080, "url": "https://kenopromet.ba/wp-content/uploads/2026/12/atv-kofer-96-199.webp"}
+{"t": "2026-12-24T16:52:59", "woo": 61313, "event": "image_ok", "listing": 82411080, "url": "https://kenopromet.ba/wp-content/uploads/2026/12/atv-kofer-96-201.webp"}
+{"t": "2026-12-24T16:53:00", "woo": 61313, "event": "image_ok", "listing": 82411080, "url": "https://kenopromet.ba/wp-content/uploads/2026/12/atv-kofer-96-naslon.png"}
+{"t": "2026-12-24T16:53:01", "woo": 61313, "event": "publish_response", "listing": 82411080, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-24T16:53:02", "woo": 61313, "event": "published_verified", "listing": 82411080}
+{"t": "2026-12-24T16:53:03", "woo": 61314, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 960, "city_id": 8, "country_id": 49, "title": "Univerzalni zadnji ATV kofer TZR-50 s kanisterom", "description": "(450 znakova)", "price": 400.0, "sku_number": "KP-61314"}}
+{"t": "2026-12-24T16:53:05", "woo": 61314, "event": "create_ok", "listing": 82411091}
+{"t": "2026-12-24T16:53:07", "woo": 61314, "event": "image_ok", "listing": 82411091, "url": "https://kenopromet.ba/wp-content/uploads/2026/12/atv-tzr-50-194.webp"}
+{"t": "2026-12-24T16:53:08", "woo": 61314, "event": "image_ok", "listing": 82411091, "url": "https://kenopromet.ba/wp-content/uploads/2026/12/atv-tzr-50-193.webp"}
+{"t": "2026-12-24T16:53:09", "woo": 61314, "event": "image_ok", "listing": 82411091, "url": "https://kenopromet.ba/wp-content/uploads/2026/12/atv-tzr-50-196.webp"}
+{"t": "2026-12-24T16:53:10", "woo": 61314, "event": "image_ok", "listing": 82411091, "url": "https://kenopromet.ba/wp-content/uploads/2026/12/atv-tzr-50-192.webp"}
+{"t": "2026-12-24T16:53:12", "woo": 61314, "event": "image_ok", "listing": 82411091, "url": "https://kenopromet.ba/wp-content/uploads/2026/12/atv-tzr-50-195.webp"}
+{"t": "2026-12-24T16:53:12", "woo": 61314, "event": "publish_response", "listing": 82411091, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-24T16:53:13", "woo": 61314, "event": "published_verified", "listing": 82411091}
