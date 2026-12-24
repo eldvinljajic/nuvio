@@ -130,3 +130,29 @@
 {"t": "2026-12-19T09:55:38", "woo": 61295, "event": "image_ok", "listing": 82255327, "url": "https://kenopromet.ba/wp-content/uploads/2026/12/atv-kofer-110-125-150-06.webp"}
 {"t": "2026-12-19T09:55:38", "woo": 61295, "event": "publish_response", "listing": 82255327, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
 {"t": "2026-12-19T09:55:39", "woo": 61295, "event": "published_verified", "listing": 82255327}
+{"t": "2026-12-24T16:46:25", "woo": 61312, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 370, "city_id": 8, "country_id": 49, "title": "Univerzalni zadnji ATV kofer 63 L s naslonom", "description": "(434 znakova)", "price": 210.0, "sku_number": "KP-61312"}}
+{"t": "2026-12-24T16:46:26", "woo": 61312, "event": "create_ok", "listing": 82410790}
+{"t": "2026-12-24T16:46:32", "woo": 61312, "event": "image_failed", "listing": 82410790, "url": "https://kenopromet.ba/wp-content/uploads/2026/12/atv-kofer-63l.png", "http": 400, "response": {"success": false, "message": "Slika sa navedenog linka se ne može preuzeti"}}
+{"t": "2026-12-24T16:46:33", "woo": 61312, "event": "publish_response", "listing": 82410790, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-24T16:46:34", "woo": 61312, "event": "published_verified", "listing": 82410790}
+{"t": "2026-12-24T16:46:35", "woo": 61313, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 370, "city_id": 8, "country_id": 49, "title": "Univerzalni zadnji ATV kofer 96 cm s naslonom i reflektorima", "description": "(478 znakova)", "price": 290.0, "sku_number": "KP-61313"}}
+{"t": "2026-12-24T16:46:37", "woo": 61313, "event": "create_ok", "listing": 82410799}
+{"t": "2026-12-24T16:46:41", "woo": 61313, "event": "image_ok", "listing": 82410799, "url": "https://kenopromet.ba/wp-content/uploads/2026/12/atv-kofer-96-202.webp"}
+{"t": "2026-12-24T16:46:42", "woo": 61313, "event": "image_ok", "listing": 82410799, "url": "https://kenopromet.ba/wp-content/uploads/2026/12/atv-kofer-96-199.webp"}
+{"t": "2026-12-24T16:46:43", "woo": 61313, "event": "image_ok", "listing": 82410799, "url": "https://kenopromet.ba/wp-content/uploads/2026/12/atv-kofer-96-201.webp"}
+{"t": "2026-12-24T16:46:44", "woo": 61313, "event": "image_ok", "listing": 82410799, "url": "https://kenopromet.ba/wp-content/uploads/2026/12/atv-kofer-96-naslon.png"}
+{"t": "2026-12-24T16:46:45", "woo": 61313, "event": "publish_response", "listing": 82410799, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-24T16:46:46", "woo": 61313, "event": "published_verified", "listing": 82410799}
+{"t": "2026-12-24T16:46:47", "woo": 61314, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 370, "city_id": 8, "country_id": 49, "title": "Univerzalni zadnji ATV kofer TZR-50 s kanisterom", "description": "(450 znakova)", "price": 400.0, "sku_number": "KP-61314"}}
+{"t": "2026-12-24T16:46:48", "woo": 61314, "event": "create_ok", "listing": 82410808}
+{"t": "2026-12-24T16:46:54", "woo": 61314, "event": "image_failed", "listing": 82410808, "url": "https://kenopromet.ba/wp-content/uploads/2026/12/atv-tzr-50-194.webp", "http": 400, "response": {"success": false, "message": "Slika sa navedenog linka se ne može preuzeti"}}
+{"t": "2026-12-24T16:47:00", "woo": 61314, "event": "image_failed", "listing": 82410808, "url": "https://kenopromet.ba/wp-content/uploads/2026/12/atv-tzr-50-193.webp", "http": 400, "response": {"success": false, "message": "Slika sa navedenog linka se ne može preuzeti"}}
+{"t": "2026-12-24T16:47:05", "woo": 61314, "event": "image_failed", "listing": 82410808, "url": "https://kenopromet.ba/wp-content/uploads/2026/12/atv-tzr-50-196.webp", "http": 400, "response": {"success": false, "message": "Slika sa navedenog linka se ne može preuzeti"}}
+{"t": "2026-12-24T16:47:09", "woo": 61314, "event": "image_ok", "listing": 82410808, "url": "https://kenopromet.ba/wp-content/uploads/2026/12/atv-tzr-50-192.webp"}
+{"t": "2026-12-24T16:47:11", "woo": 61314, "event": "image_ok", "listing": 82410808, "url": "https://kenopromet.ba/wp-content/uploads/2026/12/atv-tzr-50-195.webp"}
+{"t": "2026-12-24T16:47:11", "woo": 61314, "event": "publish_response", "listing": 82410808, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-24T16:47:12", "woo": 61314, "event": "published_verified", "listing": 82410808}
+{"t": "2026-12-24T16:47:23", "woo": 61312, "event": "image_ok", "listing": 82410790, "url": "https://kenopromet.ba/wp-content/uploads/2026/12/atv-kofer-63l.png"}
+{"t": "2026-12-24T16:47:26", "woo": 61314, "event": "image_ok", "listing": 82410808, "url": "https://kenopromet.ba/wp-content/uploads/2026/12/atv-tzr-50-194.webp"}
+{"t": "2026-12-24T16:47:27", "woo": 61314, "event": "image_ok", "listing": 82410808, "url": "https://kenopromet.ba/wp-content/uploads/2026/12/atv-tzr-50-193.webp"}
+{"t": "2026-12-24T16:47:28", "woo": 61314, "event": "image_ok", "listing": 82410808, "url": "https://kenopromet.ba/wp-content/uploads/2026/12/atv-tzr-50-196.webp"}
