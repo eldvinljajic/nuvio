@@ -5272,3 +5272,31 @@
 {"t": "2026-12-24T11:30:10", "woo": 61602, "event": "image_ok", "listing": 82400112, "url": "https://eurogarden.ba/wp-content/uploads/2026/12/noramax-radne-cizme-04-rad-u-stali.jpg"}
 {"t": "2026-12-24T11:30:11", "woo": 61602, "event": "publish_response", "listing": 82400112, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
 {"t": "2026-12-24T11:30:12", "woo": 61602, "event": "published_verified", "listing": 82400112}
+{"t": "2026-12-24T11:37:14", "woo": 26255, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1920, "city_id": 8, "country_id": 49, "attributes": [{"id": 7487, "value": "43"}, {"id": 7488, "value": "Čizme"}], "title": "Čizma termalna Dunlop S5 FieldPRO", "description": "(1433 znakova)", "price": 169.0, "sku_number": "EG-26255"}}
+{"t": "2026-12-24T11:37:16", "woo": 26255, "event": "create_ok", "listing": 82400377}
+{"t": "2026-12-24T11:37:17", "woo": 26255, "event": "image_ok", "listing": 82400377, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/163971.jpg"}
+{"t": "2026-12-24T11:37:18", "woo": 26255, "event": "image_ok", "listing": 82400377, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/167053.jpg"}
+{"t": "2026-12-24T11:37:20", "woo": 26255, "event": "image_ok", "listing": 82400377, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/167054.jpg"}
+{"t": "2026-12-24T11:37:21", "woo": 26255, "event": "image_ok", "listing": 82400377, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/167055.jpg"}
+{"t": "2026-12-24T11:37:22", "woo": 26255, "event": "image_ok", "listing": 82400377, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/167056.jpg"}
+{"t": "2026-12-24T11:37:23", "woo": 26255, "event": "image_ok", "listing": 82400377, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/167057.jpg"}
+{"t": "2026-12-24T11:37:24", "woo": 26255, "event": "image_ok", "listing": 82400377, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/167058.jpg"}
+{"t": "2026-12-24T11:37:25", "woo": 26255, "event": "image_ok", "listing": 82400377, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/167059.jpg"}
+{"t": "2026-12-24T11:37:26", "woo": 26255, "event": "image_ok", "listing": 82400377, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/167060.jpg"}
+{"t": "2026-12-24T11:37:27", "woo": 26255, "event": "publish_response", "listing": 82400377, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-24T11:37:28", "woo": 26255, "event": "published_verified", "listing": 82400377}
+{"t": "2026-12-24T11:37:29", "woo": 61796, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1920, "city_id": 8, "country_id": 49, "attributes": [{"id": 7487, "value": "38"}, {"id": 7488, "value": "Čizme"}], "title": "Čizma duga - Dunlop Pricemastor", "description": "(719 znakova)", "price": 30.0, "sku_number": "EG-61796"}}
+{"t": "2026-12-24T11:37:30", "woo": 61796, "event": "create_ok", "listing": 82400386}
+{"t": "2026-12-24T11:37:32", "woo": 61796, "event": "image_ok", "listing": 82400386, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/cizma-dunlop-duga.png"}
+{"t": "2026-12-24T11:37:32", "woo": 61796, "event": "publish_response", "listing": 82400386, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-24T11:37:33", "woo": 61796, "event": "published_verified", "listing": 82400386}
+{"t": "2026-12-24T11:37:34", "woo": 61743, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1920, "city_id": 8, "country_id": 49, "attributes": [{"id": 7487, "value": "42"}, {"id": 7488, "value": "Čizme"}], "title": "Čizma Simplex duga filcana", "description": "(597 znakova)", "price": 28.0, "sku_number": "EG-61743"}}
+{"t": "2026-12-24T11:37:35", "woo": 61743, "event": "create_ok", "listing": 82400390}
+{"t": "2026-12-24T11:37:37", "woo": 61743, "event": "image_ok", "listing": 82400390, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/simplexcizma.jpg"}
+{"t": "2026-12-24T11:37:38", "woo": 61743, "event": "publish_response", "listing": 82400390, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-24T11:37:39", "woo": 61743, "event": "published_verified", "listing": 82400390}
+{"t": "2026-12-24T11:37:40", "woo": 426, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1920, "city_id": 8, "country_id": 49, "attributes": [{"id": 7487, "value": "38"}, {"id": 7488, "value": "Čizme"}], "title": "Čizma kratka filcana Simplex", "description": "(630 znakova)", "price": 25.0, "sku_number": "EG-426"}}
+{"t": "2026-12-24T11:37:41", "woo": 426, "event": "create_ok", "listing": 82400394}
+{"t": "2026-12-24T11:37:43", "woo": 426, "event": "image_ok", "listing": 82400394, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/cizma-filcana-simplex-kratka.jpg"}
+{"t": "2026-12-24T11:37:43", "woo": 426, "event": "publish_response", "listing": 82400394, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-24T11:37:44", "woo": 426, "event": "published_verified", "listing": 82400394}
