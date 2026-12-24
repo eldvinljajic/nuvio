@@ -5300,3 +5300,9 @@
 {"t": "2026-12-24T11:37:43", "woo": 426, "event": "image_ok", "listing": 82400394, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/cizma-filcana-simplex-kratka.jpg"}
 {"t": "2026-12-24T11:37:43", "woo": 426, "event": "publish_response", "listing": 82400394, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
 {"t": "2026-12-24T11:37:44", "woo": 426, "event": "published_verified", "listing": 82400394}
+{"t": "2026-12-24T11:41:33", "woo": 424, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1920, "city_id": 8, "country_id": 49, "attributes": [{"id": 7487, "value": "42"}, {"id": 7488, "value": "Čizme"}], "title": "Čizma duga Simplex", "description": "(267 znakova)", "price": 15.0, "sku_number": "EG-424"}}
+{"t": "2026-12-24T11:41:34", "woo": 424, "event": "create_ok", "listing": 82400556}
+{"t": "2026-12-24T11:41:36", "woo": 424, "event": "image_ok", "listing": 82400556, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Cizma-SImplex.jpg"}
+{"t": "2026-12-24T11:41:36", "woo": 424, "event": "publish_response", "listing": 82400556, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-24T11:41:37", "woo": 424, "event": "published_verified", "listing": 82400556}
+{"t": "2026-12-24T11:41:38", "woo": 424, "event": "stop_credits", "before": 2787.0, "after": 2725.0}
