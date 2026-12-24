@@ -61,5 +61,20 @@ def active_listings(username):
             for x in pages(path+'?category_id=%s'%top) or []:
                 if x.get('id'): out[int(x['id'])]=x
         n=total()
+    for _ in range(3):   # redoslijed se mijenja izmedju strana, pa poneki oglas ispadne iz jednog citanja
+        if n is None or len(out)>=n: break
+        for x in pages(path) or []:
+            if x.get('id'): out[int(x['id'])]=x
+        n=total()
     if n is None or len(out)<n: print('GRESKA: procitano',len(out),'od',n,'aktivnih oglasa'); return None
     return list(out.values())
+
+def svi(path):
+    # Skriveni / neaktivni / istekli: ponavlja citanje dok broj razlicitih oglasa ne dostigne meta.total; None ako ne uspije.
+    out={}
+    for _ in range(4):
+        rows=pages(path,cijela=True); st,j=call('GET',path+'?page=1')
+        if rows is None or st!=200: return None
+        out.update({int(x['id']):x for x in rows if x.get('id')})
+        if len(out)>=int((j.get('meta') or {}).get('total') or 0): return list(out.values())
+    print('GRESKA: nepotpuna lista',path,len(out)); return None

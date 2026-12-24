@@ -7,19 +7,11 @@ import json,sys,os,re,html,csv,time,urllib.request,urllib.parse,argparse
 from collections import Counter,defaultdict
 D=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,D)
 from common import *
+from objava import objavi,log,H,LEDGER
 ap=argparse.ArgumentParser(); ap.add_argument('--live',action='store_true'); ap.add_argument('--max',type=int); ap.add_argument('--only',type=int,nargs='+')  # samo ovi Woo proizvodi; za-pregled.csv se tada ne dira
 A=ap.parse_args()
-CFG=json.load(open(D+'/config.json')); LEDGER=D+'/ledger.jsonl'; TODAY=time.strftime('%Y-%m-%d',time.gmtime())
+CFG=json.load(open(D+'/config.json'))
 MAX=A.max if A.max is not None else CFG['max_objava_dnevno']
-
-def log(woo,event,**kw):
-    rec=dict(t=time.strftime('%Y-%m-%dT%H:%M:%S',time.gmtime()),woo=woo,event=event,**kw)
-    with open(LEDGER,'a',encoding='utf-8') as f: f.write(json.dumps(rec,ensure_ascii=False)+'\n'); f.flush(); os.fsync(f.fileno())
-    print(json.dumps(rec,ensure_ascii=False)[:300],flush=True)
-H=defaultdict(list)
-if os.path.exists(LEDGER):
-    for l in open(LEDGER,encoding='utf-8'):
-        if l.strip(): r=json.loads(l); H[r['woo']].append(r)
 
 def clean_title(t):
     t=html.unescape(t or ''); t=t.replace('”','"').replace('“','"').replace('″','"').replace('’',"'").replace('×','x').replace('–','-')
@@ -56,7 +48,7 @@ remote={}
 for name,path in [('active','/users/%s/listings'%CFG['expect_username']),('hidden','/users/%d/listings/hidden'%CFG['expect_user']),
                   ('inactive','/users/%d/listings/inactive'%CFG['expect_user']),('expired','/users/%d/listings/expired'%CFG['expect_user'])]:
     if name!='active' and not M: continue
-    rows=active_listings(CFG['expect_username']) if name=='active' else pages(path,cijela=True)   # istekli: 20 po strani, vise od 50 strana
+    rows=active_listings(CFG['expect_username']) if name=='active' else svi(path)
     if rows is None:
         if name=='active' or A.live: sys.exit(5)   # bez potpune liste moguci su dupli oglasi
         print('UPOZORENJE: lista',name,'nije dostupna'); continue
@@ -71,6 +63,20 @@ if not city: sys.exit('Lokacija (city_id) nije poznata - upisi je u config.json'
 # 4) sta vec postoji na PIK-u
 by_title=defaultdict(set)
 for x in remote.values(): by_title[norm(x['title'])].add(x['id'])
+def kljuc(t): return re.sub(r'\W','',html.unescape(str(t)).lower())   # 30x30x39cm = 30x30x39 cm, 20*9 = 20x9 nakon zamjene
+def _k(t): return kljuc(re.sub(r'(?<=\d)\s*[*×]\s*(?=\d)','x',str(t)))
+def rijeci(t): return frozenset(w for w in re.findall(r'\d+|[^\W\d]+',html.unescape(re.sub(r'(?<=\d)\s*[*×]\s*(?=\d)','x',str(t))).lower()) if len(w)>1 or w.isdigit())
+by_key={}
+for x in remote.values(): by_key.setdefault(_k(x['title']),x)
+STARI=[(rijeci(x['title']),x) for x in remote.values() if x['status']!='active']
+def slican(names):
+    # Eldvin 24.12.2026.: objavljuju se samo potpuno novi; istekli oglas istog ili slicnog naziva blokira objavu
+    for n in names:
+        if n and _k(n) in by_key: x=by_key[_k(n)]; return ('isti naziv' if x['status']=='active' else 'istekli isti')+' #%s'%x['id']
+        a=rijeci(n or '')
+        for b,x in STARI:
+            if a and b and len(a&b)/len(a|b)>=0.7: return 'istekli slican #%s'%x['id']
+    return None
 by_sku={x['sku']:x['id'] for x in remote.values() if x['sku']}
 _v=json.load(open(D+'/veze.json')); SIGURNE=_v['veze']; VEZE={**_v['provjeriti'],**SIGURNE}   # i nesigurne veze blokiraju objavu dok se ne provjere
 def exists(wid,names,ponovi=False,parent_id=None):
@@ -150,7 +156,7 @@ for p in src:
         else:
             for vv,vn in vs: jobs.append((vv,p,vn,None))
     else: jobs.append((p,p,None,None))
-plan=[];review=[];skipped=Counter()
+plan=[];review=[];skipped=Counter();PRESKOCENO=[]
 for p,parent,variant,err in jobs:
     single_variant=variant and variant.startswith('Dostupne varijante')
     old_title=None
@@ -163,7 +169,8 @@ for p,parent,variant,err in jobs:
     names_try=[parent['name'],title] if not variant or single_variant else [title,old_title,html.unescape(parent['name'])+' - '+variant]
     R=RUCNO.get(str(p['id'])) or (RUCNO.get(str(parent['id'])) if not variant or single_variant else None)
     ex=exists(p['id'],names_try,bool(R and R.get('ponovi_isteklo')),parent['id'])
-    if ex: skipped[ex.split(' #')[0]]+=1; continue
+    if not ex and not (R and R.get('ponovi_isteklo')): ex=slican([title,parent['name']])   # i naziv bez velicine
+    if ex: skipped[ex.split(' #')[0]]+=1; PRESKOCENO.append((p['id'],title,ex)); continue
     price=int(p['prices']['price'])/10**int(p['prices'].get('currency_minor_unit',2))
     why=err; cat=None; extra=[]; has_attrs=False
     if not why and not variant and names[norm(parent['name'])]>1: why='isti naziv vise puta na wixshop.ba'
@@ -188,45 +195,12 @@ for p,parent,variant,err in jobs:
     if len(desc)<20: desc=title+'\n\n'+desc
     plan.append({'woo':p['id'],'title':title,'price':price,'category_id':cat,'attributes':extra,'has_attrs':has_attrs,'description':desc[:4900],
                  'images':list(dict.fromkeys(i['src'] for i in (p.get('images') or [])+(parent.get('images') or [])))[:10],'permalink':parent['permalink']})
+json.dump(PRESKOCENO,open(D+'/preskoceno.json','w'),ensure_ascii=False)
 json.dump(plan,open(D+'/plan.json','w'),ensure_ascii=False,indent=0)
 with open(D+('/za-pregled.csv' if not A.only else '/plan-pregled.csv'),'w',newline='',encoding='utf-8-sig') as f:
     w=csv.DictWriter(f,['woo','naziv','cijena','razlog','link'],delimiter=';'); w.writeheader(); w.writerows(sorted(review,key=lambda r:-r['cijena']))
 print('Vec na PIK-u:',dict(skipped)); print('Novo za objavu:',len(plan),'| Za pregled:',len(review)); print(Counter(r['razlog'].split(':')[0] for r in review).most_common(8))
 if not A.live: print('PROBA - nista nije objavljeno.'); sys.exit(0)
 
-# 7) objava
-n=0; rc=0; published=[]
-for job in sorted(plan,key=lambda j:-j['price']):
-    woo=job['woo']; ev=[h['event'] for h in H.get(woo,[])]
-    if 'published_verified' in ev or 'hold' in ev: continue
-    if 'create_ok' not in ev and ev.count('create_sent')>ev.count('create_rejected'): print(woo,'NEPOZNAT ishod kreiranja - ne ponavljam'); continue
-    if n>=MAX: break
-    body={'available':True,'listing_type':'sell','state':'new','category_id':job['category_id'],'city_id':city,'country_id':CFG['country_id'],
-          'attributes':job['attributes'],'title':job['title'],'description':job['description'],'price':job['price'],'sku_number':'%s-%d'%(CFG['sku_prefix'],woo)}
-    if not body['attributes'] and not job['has_attrs']: del body['attributes']
-    log(woo,'create_sent',body=dict(body,description='(%d znakova)'%len(body['description'])))
-    st,j=call('POST','/listings',body)
-    msg=str((j.get('error') or {}).get('message','')) if isinstance(j,dict) and isinstance(j.get('error'),dict) else str(j)[:300]
-    if st==400 and 'limit' in msg.lower(): log(woo,'create_rejected',http=st,response={'limit':msg}); rc=3; break
-    lid=(j.get('id') or (j.get('data') or {}).get('id')) if isinstance(j,dict) and st in (200,201) else None
-    if lid: log(woo,'create_ok',listing=lid)
-    elif 400<=st<500: log(woo,'create_rejected',http=st,response=j); review.append({'woo':woo,'naziv':job['title'],'cijena':job['price'],'razlog':'PIK odbio (HTTP %d): %s'%(st,msg[:150]),'link':job['permalink']}); continue
-    else: log(woo,'create_unknown',http=st,response=j); continue
-    for u in job['images']:
-        u=urllib.parse.quote(u,safe=':/%?=&'); st,j=call('POST','/listings/%s/image-upload'%lid,{'image_url':u})
-        log(woo,'image_ok' if st in (200,201) else 'image_failed',listing=lid,url=u,**({} if st in (200,201) else {'http':st,'response':j}))
-    st,j=call('POST','/listings/%s/publish'%lid,{}); log(woo,'publish_response',listing=lid,http=st,response=j)
-    st,j=call('GET','/listings/%s'%lid); x=(j.get('data') or j) if isinstance(j,dict) else {}
-    if st==200 and x.get('status')=='active': log(woo,'published_verified',listing=lid); n+=1; published.append((woo,lid,job['title'],job['price']))
-    else: log(woo,'verify_pending',listing=lid,http=st,status=x.get('status'))
-    c=credits(me() or {})
-    if CR0 is not None and c is not None and c<CR0: log(woo,'stop_credits',before=CR0,after=c); rc=4; break
-
-# 8) izvjestaj
-os.makedirs(D+'/izvjestaji',exist_ok=True)
-with open(D+'/izvjestaji/%s-objava.md'%TODAY,'a',encoding='utf-8') as f:
-    f.write('# wixshop objava %s\n\nNovo u planu: %d, objavljeno i provjereno aktivno: %d, za pregled: %d, izlazni kod: %d\n\n'%(TODAY,len(plan),n,len(review),rc))
-    for woo,lid,t,pr in published: f.write('- %s - %s KM - https://olx.ba/artikal/%s (woo %s)\n'%(t,pr,lid,woo))
-with open(D+('/za-pregled.csv' if not A.only else '/plan-pregled.csv'),'w',newline='',encoding='utf-8-sig') as f:
-    w=csv.DictWriter(f,['woo','naziv','cijena','razlog','link'],delimiter=';'); w.writeheader(); w.writerows(sorted(review,key=lambda r:-r['cijena']))
-print('KRAJ: objavljeno',n,'rc',rc); sys.exit(rc)
+# 7) objava i izvjestaj (objava.py; nastavak istog plana u dijelovima: python3 -I objava.py --minuta 9)
+sys.exit(objavi(plan,review,CFG,MAX,CR0,A.only))
