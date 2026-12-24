@@ -7,7 +7,7 @@ import json,sys,os,re,html,csv,time,urllib.request,urllib.parse,argparse
 from collections import Counter,defaultdict
 D=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,D)
 from common import *
-ap=argparse.ArgumentParser(); ap.add_argument('--live',action='store_true'); ap.add_argument('--max',type=int); ap.add_argument('--only',type=int)
+ap=argparse.ArgumentParser(); ap.add_argument('--live',action='store_true'); ap.add_argument('--max',type=int); ap.add_argument('--only',type=int,nargs='+')  # samo ovi Woo proizvodi; za-pregled.csv se tada ne dira
 A=ap.parse_args()
 CFG=json.load(open(D+'/config.json')); LEDGER=D+'/ledger.jsonl'; TODAY=time.strftime('%Y-%m-%d',time.gmtime())
 MAX=A.max if A.max is not None else CFG['max_objava_dnevno']
@@ -70,12 +70,16 @@ by_title=defaultdict(set)
 for x in remote.values(): by_title[norm(x['title'])].add(x['id'])
 by_sku={x['sku']:x['id'] for x in remote.values() if x['sku']}
 VEZE=json.load(open(D+'/veze_plugin.json'))['veze']
-def exists(wid,names):
-    if str(wid) in VEZE: return 'veza iz plugina #%s'%VEZE[str(wid)][0]
+def exists(wid,names,ponovi=False):
+    # ponovi (rucno.json "ponovi_isteklo"): stara veza ili isti naziv ne smetaju ako su svi ti oglasi na PIK-u istekli
+    if ponovi:
+        old=set().union(*[by_title.get(norm(n),set()) for n in names])|{int(i) for i in VEZE.get(str(wid),[])}
+        if any(i not in remote or remote[i]['status']!='expired' for i in old): ponovi=False
+    if str(wid) in VEZE and not ponovi: return 'veza iz plugina #%s'%VEZE[str(wid)][0]
     ev=[h['event'] for h in H.get(wid,[])]
     if 'create_ok' in ev or 'published_verified' in ev or ('create_sent' in ev and ev.count('create_sent')>ev.count('create_rejected')): return 'dnevnik'  # odbijeno kreiranje (npr. dnevni limit) se smije ponoviti
     if '%s-%d'%(CFG['sku_prefix'],wid) in by_sku: return 'SKU #%s'%by_sku['%s-%d'%(CFG['sku_prefix'],wid)]
-    for n in names:
+    for n in names if not ponovi else []:
         if by_title.get(norm(n)): return 'isti naziv #%s'%sorted(by_title[norm(n)])[0]
     return None
 
@@ -121,7 +125,7 @@ def category_ok(cid):
 EXCL_HARD=set(CFG['iskljuci_woo_kategorije']); names=Counter(norm(x['name']) for x in src if x.get('is_in_stock'))
 jobs=[]
 for p in src:
-    if not p.get('is_in_stock'): continue
+    if not p.get('is_in_stock') or (A.only and p['id'] not in A.only): continue
     if {c['slug'] for c in p['categories']}&EXCL_HARD: continue   # ATV ide na ATVShopBiH, auto oprema na AutoshopX
     if p['type']=='variable':
         vs=[]
@@ -144,15 +148,14 @@ for p,parent,variant,err in jobs:
     if variant and not single_variant: title=clean_title(clean_title(parent['name'])[:62-min(len(variant),30)].rsplit(' ',1)[0]+' - '+variant)
     else: title=clean_title(parent['name'])
     names_try=[parent['name'],title] if not variant or single_variant else [title,html.unescape(parent['name'])+' - '+variant]
-    ex=exists(p['id'],names_try)
+    R=RUCNO.get(str(p['id'])) or (RUCNO.get(str(parent['id'])) if not variant or single_variant else None)
+    ex=exists(p['id'],names_try,bool(R and R.get('ponovi_isteklo')))
     if ex: skipped[ex.split(' #')[0]]+=1; continue
-    if A.only and p['id']!=A.only and parent['id']!=A.only: continue
     price=int(p['prices']['price'])/10**int(p['prices'].get('currency_minor_unit',2))
     why=err; cat=None; extra=[]; has_attrs=False
     if not why and not variant and names[norm(parent['name'])]>1: why='isti naziv vise puta na eurogarden.ba'
     if not why and price<=0: why='cijena 0'
     if not why and not (p.get('images') or parent.get('images')): why='nema sliku'
-    R=RUCNO.get(str(p['id'])) or (RUCNO.get(str(parent['id'])) if not variant or single_variant else None)
     if not why and R:   # rucno istrazeno (rucno.json): kategorija i obavezna polja nadjeni u izvoru
         cat=R['category_id']; why,extra,has_attrs,req=category_ok(cat)
         given={a['id'] for a in R.get('attributes',[])}
@@ -167,12 +170,13 @@ for p,parent,variant,err in jobs:
             cat=b[0]; why,extra,has_attrs,_=category_ok(cat)
     if why: review.append({'woo':p['id'],'naziv':html.unescape(parent['name'])+(' / '+variant if variant and not single_variant else ''),'cijena':price,'razlog':why,'link':parent['permalink']}); continue
     desc=text(p.get('description')) or text(parent.get('description')) or text(parent.get('short_description')) or title
+    if single_variant and R and R.get('naziv_varijanti'): variant=variant.replace('Dostupne varijante',R['naziv_varijanti'],1)
     if variant: desc=(variant if single_variant else 'Varijanta: '+variant)+'\n\n'+desc
     if len(desc)<20: desc=title+'\n\n'+desc
     plan.append({'woo':p['id'],'title':title,'price':price,'category_id':cat,'attributes':extra,'has_attrs':has_attrs,'description':desc[:4900],
                  'images':list(dict.fromkeys(i['src'] for i in (p.get('images') or [])+(parent.get('images') or [])))[:10],'permalink':parent['permalink']})
 json.dump(plan,open(D+'/plan.json','w'),ensure_ascii=False,indent=0)
-with open(D+'/za-pregled.csv','w',newline='',encoding='utf-8-sig') as f:
+with open(D+('/za-pregled.csv' if not A.only else '/plan-pregled.csv'),'w',newline='',encoding='utf-8-sig') as f:
     w=csv.DictWriter(f,['woo','naziv','cijena','razlog','link'],delimiter=';'); w.writeheader(); w.writerows(sorted(review,key=lambda r:-r['cijena']))
 print('Vec na PIK-u:',dict(skipped)); print('Novo za objavu:',len(plan),'| Za pregled:',len(review)); print(Counter(r['razlog'].split(':')[0] for r in review).most_common(8))
 if not A.live: print('PROBA - nista nije objavljeno.'); sys.exit(0)
@@ -210,6 +214,6 @@ os.makedirs(D+'/izvjestaji',exist_ok=True)
 with open(D+'/izvjestaji/%s-objava.md'%TODAY,'a',encoding='utf-8') as f:
     f.write('# Kerblshop objava %s\n\nNovo u planu: %d, objavljeno i provjereno aktivno: %d, za pregled: %d, izlazni kod: %d\n\n'%(TODAY,len(plan),n,len(review),rc))
     for woo,lid,t,pr in published: f.write('- %s - %s KM - https://olx.ba/artikal/%s (woo %s)\n'%(t,pr,lid,woo))
-with open(D+'/za-pregled.csv','w',newline='',encoding='utf-8-sig') as f:
+with open(D+('/za-pregled.csv' if not A.only else '/plan-pregled.csv'),'w',newline='',encoding='utf-8-sig') as f:
     w=csv.DictWriter(f,['woo','naziv','cijena','razlog','link'],delimiter=';'); w.writeheader(); w.writerows(sorted(review,key=lambda r:-r['cijena']))
 print('KRAJ: objavljeno',n,'rc',rc); sys.exit(rc)

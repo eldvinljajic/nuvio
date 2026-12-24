@@ -2905,6 +2905,154 @@
    ],
    "naziv": "Četka žičana / 3 reda",
    "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "61617": {
+   "category_id": 1920,
+   "attributes": [
+    {
+     "id": 7487,
+     "value": "43"
+    },
+    {
+     "id": 7488,
+     "value": "Čizme"
+    }
+   ],
+   "naziv_varijanti": "Dostupne veličine",
+   "naziv": "Čizma Dunlop Purofort S5 TerraPro",
+   "dokaz": "kategorija kao postojece cizme (Work IT, Purofort Plus); velicina = najmanja na stanju na eurogarden.ba 24.12.2026, sve velicine su u opisu"
+  },
+  "61602": {
+   "category_id": 1920,
+   "attributes": [
+    {
+     "id": 7487,
+     "value": "42"
+    },
+    {
+     "id": 7488,
+     "value": "Čizme"
+    }
+   ],
+   "naziv_varijanti": "Dostupne veličine",
+   "naziv": "Čizma termalna Noramax S5",
+   "dokaz": "kategorija kao postojece cizme (Work IT, Purofort Plus); velicina = najmanja na stanju na eurogarden.ba 24.12.2026, sve velicine su u opisu"
+  },
+  "61592": {
+   "category_id": 1920,
+   "attributes": [
+    {
+     "id": 7487,
+     "value": "43"
+    },
+    {
+     "id": 7488,
+     "value": "Čizme"
+    }
+   ],
+   "naziv_varijanti": "Dostupne veličine",
+   "naziv": "Čizma termalna Bekina S5 StepliteX",
+   "dokaz": "kategorija kao postojece cizme (Work IT, Purofort Plus); velicina = najmanja na stanju na eurogarden.ba 24.12.2026, sve velicine su u opisu"
+  }
+ },
+ "ceka_odobrenje": {
+  "26255": {
+   "category_id": 1920,
+   "attributes": [
+    {
+     "id": 7487,
+     "value": "43"
+    },
+    {
+     "id": 7488,
+     "value": "Čizme"
+    }
+   ],
+   "naziv_varijanti": "Dostupne veličine",
+   "naziv": "Čizma termalna Dunlop S5 FieldPRO",
+   "dokaz": "kategorija kao postojece cizme (Work IT, Purofort Plus); velicina = najmanja na stanju na eurogarden.ba 24.12.2026, sve velicine su u opisu",
+   "ponovi_isteklo": true
+  },
+  "61796": {
+   "category_id": 1920,
+   "attributes": [
+    {
+     "id": 7487,
+     "value": "38"
+    },
+    {
+     "id": 7488,
+     "value": "Čizme"
+    }
+   ],
+   "naziv_varijanti": "Dostupne veličine",
+   "naziv": "Čizma duga – Dunlop Pricemastor",
+   "dokaz": "kategorija kao postojece cizme (Work IT, Purofort Plus); velicina = najmanja na stanju na eurogarden.ba 24.12.2026, sve velicine su u opisu"
+  },
+  "61743": {
+   "category_id": 1920,
+   "attributes": [
+    {
+     "id": 7487,
+     "value": "42"
+    },
+    {
+     "id": 7488,
+     "value": "Čizme"
+    }
+   ],
+   "naziv_varijanti": "Dostupne veličine",
+   "naziv": "Čizma Simplex duga filcana",
+   "dokaz": "kategorija kao postojece cizme (Work IT, Purofort Plus); velicina = najmanja na stanju na eurogarden.ba 24.12.2026, sve velicine su u opisu",
+   "ponovi_isteklo": true
+  },
+  "426": {
+   "category_id": 1920,
+   "attributes": [
+    {
+     "id": 7487,
+     "value": "38"
+    },
+    {
+     "id": 7488,
+     "value": "Čizme"
+    }
+   ],
+   "naziv_varijanti": "Dostupne veličine",
+   "naziv": "Čizma kratka filcana Simplex",
+   "dokaz": "kategorija kao postojece cizme (Work IT, Purofort Plus); velicina = najmanja na stanju na eurogarden.ba 24.12.2026, sve velicine su u opisu"
+  },
+  "424": {
+   "category_id": 1920,
+   "attributes": [
+    {
+     "id": 7487,
+     "value": "42"
+    },
+    {
+     "id": 7488,
+     "value": "Čizme"
+    }
+   ],
+   "naziv_varijanti": "Dostupne veličine",
+   "naziv": "Čizma duga Simplex",
+   "dokaz": "kategorija kao postojece cizme (Work IT, Purofort Plus); velicina = najmanja na stanju na eurogarden.ba 24.12.2026, sve velicine su u opisu"
+  },
+  "422": {
+   "category_id": 1920,
+   "attributes": [
+    {
+     "id": 7487,
+     "value": "39"
+    },
+    {
+     "id": 7488,
+     "value": "Čizme"
+    }
+   ],
+   "naziv_varijanti": "Dostupne veličine",
+   "naziv": "Čizma kratka Simplex",
+   "dokaz": "kategorija kao postojece cizme (Work IT, Purofort Plus); velicina = najmanja na stanju na eurogarden.ba 24.12.2026, sve velicine su u opisu"
   }
  }
 }
