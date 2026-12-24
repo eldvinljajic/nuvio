@@ -145,9 +145,14 @@ for p in src:
 plan=[];review=[];skipped=Counter()
 for p,parent,variant,err in jobs:
     single_variant=variant and variant.startswith('Dostupne varijante')
-    if variant and not single_variant: title=clean_title(clean_title(parent['name'])[:62-min(len(variant),30)].rsplit(' ',1)[0]+' - '+variant)
+    old_title=None
+    if variant and not single_variant:
+        head=clean_title(parent['name']); lim=62-min(len(variant),30)
+        old_title=clean_title(head[:lim].rsplit(' ',1)[0]+' - '+variant)   # naslov prije 24.12. (bez zadnje rijeci) - samo za provjeru duplikata
+        if len(head)>lim: head=head[:lim+1].rsplit(' ',1)[0]
+        title=clean_title(head+' - '+variant)
     else: title=clean_title(parent['name'])
-    names_try=[parent['name'],title] if not variant or single_variant else [title,html.unescape(parent['name'])+' - '+variant]
+    names_try=[parent['name'],title] if not variant or single_variant else [title,old_title,html.unescape(parent['name'])+' - '+variant]
     R=RUCNO.get(str(p['id'])) or (RUCNO.get(str(parent['id'])) if not variant or single_variant else None)
     ex=exists(p['id'],names_try,bool(R and R.get('ponovi_isteklo')))
     if ex: skipped[ex.split(' #')[0]]+=1; continue
