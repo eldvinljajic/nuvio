@@ -5,3 +5,41 @@
 {"t": "2026-12-24T16:24:18", "woo": 46560, "event": "image_ok", "listing": 82410154, "url": "https://wixshop.ba/wp-content/uploads/2026/12/vrcaljka_3.jpg"}
 {"t": "2026-12-24T16:24:18", "woo": 46560, "event": "publish_response", "listing": 82410154, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
 {"t": "2026-12-24T16:24:19", "woo": 46560, "event": "published_verified", "listing": 82410154}
+{"t": "2026-12-24T16:29:21", "woo": 46486, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1104, "city_id": 8, "country_id": 49, "title": "Električni pastir AKO Ni14500 - 19.5J", "description": "(1002 znakova)", "price": 1349.0, "sku_number": "WX-46486"}}
+{"t": "2026-12-24T16:29:22", "woo": 46486, "event": "create_ok", "listing": 82410283}
+{"t": "2026-12-24T16:29:24", "woo": 46486, "event": "image_ok", "listing": 82410283, "url": "https://wixshop.ba/wp-content/uploads/2026/12/Elektricni-pastir-AKO.png"}
+{"t": "2026-12-24T16:29:25", "woo": 46486, "event": "image_ok", "listing": 82410283, "url": "https://wixshop.ba/wp-content/uploads/2026/12/257139.jpg"}
+{"t": "2026-12-24T16:29:26", "woo": 46486, "event": "publish_response", "listing": 82410283, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-24T16:29:27", "woo": 46486, "event": "published_verified", "listing": 82410283}
+{"t": "2026-12-24T16:29:28", "woo": 46294, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 809, "city_id": 8, "country_id": 49, "title": "Dozirna pumpa za automatsko doziranje hemije", "description": "(840 znakova)", "price": 279.0, "sku_number": "WX-46294"}}
+{"t": "2026-12-24T16:29:29", "woo": 46294, "event": "create_ok", "listing": 82410286}
+{"t": "2026-12-24T16:29:30", "woo": 46294, "event": "image_ok", "listing": 82410286, "url": "https://wixshop.ba/wp-content/uploads/2026/12/a37756dab0.jpg.500x500.jpg"}
+{"t": "2026-12-24T16:29:32", "woo": 46294, "event": "image_ok", "listing": 82410286, "url": "https://wixshop.ba/wp-content/uploads/2026/12/watersens-schematic.jpg"}
+{"t": "2026-12-24T16:29:32", "woo": 46294, "event": "publish_response", "listing": 82410286, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-24T16:29:33", "woo": 46294, "event": "published_verified", "listing": 82410286}
+{"t": "2026-12-24T16:29:34", "woo": 46175, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 747, "city_id": 8, "country_id": 49, "attributes": [], "title": "Umjetna palma 180 cm", "description": "(1219 znakova)", "price": 135.0, "sku_number": "WX-46175"}}
+{"t": "2026-12-24T16:29:36", "woo": 46175, "event": "create_ok", "listing": 82410291}
+{"t": "2026-12-24T16:29:37", "woo": 46175, "event": "image_ok", "listing": 82410291, "url": "https://wixshop.ba/wp-content/uploads/2026/12/Sc397c5a6b61b4f48939a8398791b1349V.webp"}
+{"t": "2026-12-24T16:29:39", "woo": 46175, "event": "image_ok", "listing": 82410291, "url": "https://wixshop.ba/wp-content/uploads/2026/12/palma-umjetna.png"}
+{"t": "2026-12-24T16:29:39", "woo": 46175, "event": "publish_response", "listing": 82410291, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-24T16:29:40", "woo": 46175, "event": "published_verified", "listing": 82410291}
+{"t": "2026-12-24T16:29:41", "woo": 46426, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 764, "city_id": 8, "country_id": 49, "attributes": [], "title": "Stolna lampa Trio Ring LED - usb", "description": "(1041 znakova)", "price": 33.0, "sku_number": "WX-46426"}}
+{"t": "2026-12-24T16:29:42", "woo": 46426, "event": "create_ok", "listing": 82410296}
+{"t": "2026-12-24T16:29:44", "woo": 46426, "event": "image_ok", "listing": 82410296, "url": "https://wixshop.ba/wp-content/uploads/2026/12/Stolna-lampa-Trio-Ring-Led.jpg"}
+{"t": "2026-12-24T16:29:45", "woo": 46426, "event": "image_ok", "listing": 82410296, "url": "https://wixshop.ba/wp-content/uploads/2026/12/Stolna-lampa-Trio-Ring-Led-1.webp"}
+{"t": "2026-12-24T16:29:46", "woo": 46426, "event": "publish_response", "listing": 82410296, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-24T16:29:47", "woo": 46426, "event": "published_verified", "listing": 82410296}
+{"t": "2026-12-24T16:29:48", "woo": 14458, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1919, "city_id": 8, "country_id": 49, "title": "Rukavice Winter Polartex", "description": "(1048 znakova)", "price": 28.0, "sku_number": "WX-14458"}}
+{"t": "2026-12-24T16:29:49", "woo": 14458, "event": "create_ok", "listing": 82410306}
+{"t": "2026-12-24T16:29:50", "woo": 14458, "event": "image_ok", "listing": 82410306, "url": "https://wixshop.ba/wp-content/uploads/2020/11/Rukavica-Winter-Polartex.jpg"}
+{"t": "2026-12-24T16:29:52", "woo": 14458, "event": "image_ok", "listing": 82410306, "url": "https://wixshop.ba/wp-content/uploads/2020/11/2976122.jpg"}
+{"t": "2026-12-24T16:29:52", "woo": 14458, "event": "image_ok", "listing": 82410306, "url": "https://wixshop.ba/wp-content/uploads/2020/11/preuzmi.jpg"}
+{"t": "2026-12-24T16:29:53", "woo": 14458, "event": "publish_response", "listing": 82410306, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-24T16:29:54", "woo": 14458, "event": "published_verified", "listing": 82410306}
+{"t": "2026-12-24T16:29:55", "woo": 37528, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 656, "city_id": 8, "country_id": 49, "attributes": [{"id": 7158, "value": "Prodaja"}], "title": "Kliješta za kopita 19cm HoofMaster", "description": "(702 znakova)", "price": 15.0, "sku_number": "WX-37528"}}
+{"t": "2026-12-24T16:29:57", "woo": 37528, "event": "create_ok", "listing": 82410311}
+{"t": "2026-12-24T16:29:58", "woo": 37528, "event": "image_ok", "listing": 82410311, "url": "https://wixshop.ba/wp-content/uploads/2025/09/ChatGPT-Image-3.-ruj-2025.-12_19_57.png"}
+{"t": "2026-12-24T16:29:59", "woo": 37528, "event": "image_ok", "listing": 82410311, "url": "https://wixshop.ba/wp-content/uploads/2025/09/preuzmi-2025-08-26T101543.530.jpg"}
+{"t": "2026-12-24T16:30:00", "woo": 37528, "event": "image_ok", "listing": 82410311, "url": "https://wixshop.ba/wp-content/uploads/2025/09/preuzmi-2025-08-26T101544.031.jpg"}
+{"t": "2026-12-24T16:30:03", "woo": 37528, "event": "publish_response", "listing": 82410311, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-24T16:30:03", "woo": 37528, "event": "published_verified", "listing": 82410311}
