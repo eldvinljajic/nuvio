@@ -56,7 +56,7 @@ def active_listings(username):
     if rows is None or n is None: return None
     out={int(x['id']):x for x in rows if x.get('id')}
     if len(out)<n:
-        for top in sorted({x.get('top_category_id') for x in rows if x.get('top_category_id')}):
+        for top in sorted({int(x['top_category_id']) for x in rows if x.get('top_category_id')}):
             for x in pages(path+'?category_id=%s'%top) or []:
                 if x.get('id'): out[int(x['id'])]=x
         n=total()

@@ -170,3 +170,31 @@
 {"t": "2026-12-23T06:27:08", "event": "refresh_ok", "listing": 65984000, "title": "Ručni paletar Tolsentools 2.5T 550x1150mm", "price": 549.0, "free_count": 4266, "paid_count": 0, "credits": 4161.0}
 {"t": "2026-12-23T06:27:12", "event": "refresh_ok", "listing": 67859227, "title": "Motorna kosilica 171cc Tolsen tools", "price": 549.0, "free_count": 4267, "paid_count": 0, "credits": 4161.0}
 {"t": "2026-12-23T06:27:17", "event": "refresh_ok", "listing": 73562511, "title": "Kosilica motorna samohodna Simplex 46Z-2L", "price": 549.0, "free_count": 4268, "paid_count": 0, "credits": 4161.0}
+{"t": "2026-12-24T06:18:12", "event": "refresh_ok", "listing": 74672011, "title": "Pješčani filter sa bočnim ventilom za bazen S700", "price": 569.0, "free_count": 4406, "paid_count": 0, "credits": 4161.0}
+{"t": "2026-12-24T06:18:16", "event": "refresh_ok", "listing": 74671923, "title": "Električna pumpa za cirkulaciju i filtraciju vode u bazenu HQS110", "price": 569.0, "free_count": 4407, "paid_count": 0, "credits": 4161.0}
+{"t": "2026-12-24T06:18:20", "event": "refresh_ok", "listing": 65805046, "title": "Kosilica motorna samohodna Simplex 46Z-2L", "price": 549.0, "free_count": 4408, "paid_count": 0, "credits": 4161.0}
+{"t": "2026-12-24T06:18:25", "event": "refresh_ok", "listing": 81325007, "title": "Motor za čamac električni TRM 55LBS 12V", "price": 549.0, "free_count": 4409, "paid_count": 0, "credits": 4161.0}
+{"t": "2026-12-24T06:18:29", "event": "refresh_ok", "listing": 74672043, "title": "Pješčani filter sa bočnim ventilom za bazen S650", "price": 529.0, "free_count": 4410, "paid_count": 0, "credits": 4161.0}
+{"t": "2026-12-24T06:18:31", "event": "refresh_failed", "listing": 82311723, "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Oglas moze biti obnovljen svakih 7 dana"}}}
+{"t": "2026-12-24T06:18:34", "event": "refresh_failed", "listing": 72097272, "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Oglas moze biti obnovljen svakih 7 dana"}}}
+{"t": "2026-12-24T06:18:36", "event": "refresh_failed", "listing": 73562503, "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Oglas moze biti obnovljen svakih 7 dana"}}}
+{"t": "2026-12-24T06:18:38", "event": "refresh_failed", "listing": 72756951, "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Oglas moze biti obnovljen svakih 7 dana"}}}
+{"t": "2026-12-24T06:18:42", "event": "refresh_ok", "listing": 64377113, "title": "Usisivač za mokro suho usisavanje 70L", "price": 499.0, "free_count": 4411, "paid_count": 0, "credits": 4161.0}
+{"t": "2026-12-24T06:18:47", "event": "refresh_ok", "listing": 73562331, "title": "Vrtni set alumijski stol + 4 stolice Urban", "price": 499.0, "free_count": 4412, "paid_count": 0, "credits": 4161.0}
+{"t": "2026-12-24T06:18:51", "event": "refresh_ok", "listing": 72757298, "title": "Balkonski set namještaj Elegance", "price": 499.0, "free_count": 4413, "paid_count": 0, "credits": 4161.0}
+{"t": "2026-12-24T06:18:56", "event": "refresh_ok", "listing": 79889121, "title": "Zvučnik Bluetooth NDR 3260", "price": 499.0, "free_count": 4414, "paid_count": 0, "credits": 4161.0}
+{"t": "2026-12-24T06:19:00", "event": "refresh_ok", "listing": 75679035, "title": "Balkonski set namještaj Elegance", "price": 499.0, "free_count": 4415, "paid_count": 0, "credits": 4161.0}
+{"t": "2026-12-24T06:19:04", "event": "refresh_ok", "listing": 74671704, "title": "Električna pumpa za bazen cirkulaciju i filtraciju vode u bazenu", "price": 499.0, "free_count": 4416, "paid_count": 0, "credits": 4161.0}
+{"t": "2026-12-24T06:19:09", "event": "refresh_ok", "listing": 65569761, "title": "Agregat Simplex NM3500", "price": 499.0, "free_count": 4417, "paid_count": 0, "credits": 4161.0}
+{"t": "2026-12-24T06:19:13", "event": "refresh_ok", "listing": 74671810, "title": "Slap za bazen AquaArc Lux 11", "price": 499.0, "free_count": 4418, "paid_count": 0, "credits": 4161.0}
+{"t": "2026-12-24T06:19:18", "event": "refresh_ok", "listing": 67859165, "title": "Kosilica motorna samohodna Simplex LM51Z-L", "price": 499.0, "free_count": 4419, "paid_count": 0, "credits": 4161.0}
+{"t": "2026-12-24T06:19:22", "event": "refresh_ok", "listing": 74189224, "title": "Električni čuvar pastir AKO X4000 DUO", "price": 489.0, "free_count": 4420, "paid_count": 0, "credits": 4161.0}
+{"t": "2026-12-24T06:19:24", "event": "refresh_failed", "listing": 82345207, "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Oglas moze biti obnovljen svakih 7 dana"}}}
+{"t": "2026-12-24T06:19:26", "event": "refresh_failed", "listing": 79063823, "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Oglas moze biti obnovljen svakih 7 dana"}}}
+{"t": "2026-12-24T06:19:31", "event": "refresh_ok", "listing": 66668095, "title": "Aku stresač  otresač pčela s okvira sa dvije baterije", "price": 470.0, "free_count": 4421, "paid_count": 0, "credits": 4161.0}
+{"t": "2026-12-24T06:19:35", "event": "refresh_ok", "listing": 77385630, "title": "Kavez za perad pocinkovani", "price": 470.0, "free_count": 4422, "paid_count": 0, "credits": 4161.0}
+{"t": "2026-12-24T06:19:37", "event": "refresh_failed", "listing": 64296273, "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Oglas moze biti obnovljen svakih 7 dana"}}}
+{"t": "2026-12-24T06:19:42", "event": "refresh_ok", "listing": 74671979, "title": "Električna pumpa za cirkulaciju i filtraciju vode u bazenu HQS750", "price": 469.0, "free_count": 4423, "paid_count": 0, "credits": 4161.0}
+{"t": "2026-12-24T06:19:46", "event": "refresh_ok", "listing": 81276554, "title": "Kućica za pse Overview", "price": 459.0, "free_count": 4424, "paid_count": 0, "credits": 4161.0}
+{"t": "2026-12-24T06:19:48", "event": "refresh_failed", "listing": 74672130, "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Oglas moze biti obnovljen svakih 7 dana"}}}
+{"t": "2026-12-24T06:19:53", "event": "refresh_ok", "listing": 64192755, "title": "Mašina za šišanje ovaca FarmClipper Profi", "price": 450.0, "free_count": 4425, "paid_count": 0, "credits": 4161.0}
