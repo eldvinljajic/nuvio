@@ -1,0 +1,19 @@
+{
+  "naziv": "wixshop.ba -> PIK wixshop",
+  "izvor": "https://wixshop.ba/wp-json/wc/store/v1/products",
+  "expect_user": 3129277,
+  "expect_username": "wixshop",
+  "sku_prefix": "WX",
+  "country_id": 49,
+  "city_id": 8,
+  "iskljuci_woo_kategorije": [],
+  "max_objava_dnevno": 350,
+  "preskoci_woo": [
+    46715,
+    46706,
+    40451,
+    40444,
+    40414,
+    38966
+  ]
+}

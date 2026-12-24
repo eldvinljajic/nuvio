@@ -87,6 +87,20 @@
       "dnevnik": "-",
       "sku": "-",
       "napomena": "183 aktivna oglasa, limit dijelova 1000"
+    },
+    {
+      "vlasnik": "Alen",
+      "nalog": "wixshop",
+      "pik_id": 3129277,
+      "tip": "shop",
+      "paket": "Platinum",
+      "dozvoljeno": "sve osim Vozila i Dijelova za vozila",
+      "izvor": "wixshop.ba",
+      "okruzenje": "Wixshop PIK sync",
+      "token": "ceka se",
+      "kod": "wix-pik/",
+      "dnevnik": "wix-pik/ledger.jsonl",
+      "sku": "WX-<woo id>"
     }
   ]
 }

@@ -10,6 +10,7 @@ Ovdje je spisak svih PIK (OLX.ba) naloga, ko ih vodi i kako se na njih objavljuj
 | Jasminka | Kerblshop | 2909151 | Platinum | široko | eurogarden.ba (`kerbl-pik/`, dnevno) | Kerblshop PIK sync | ✅ |
 | Jasminka | ATVShopBiH | 4373802 | Bronze | Vozila | eurogarden.ba (ATV) | ATVshop PIK sync | ✅ |
 | Jasminka | AutoshopX | 4331582 | Bronze | Dijelovi za vozila | eurogarden.ba | AutoshopX PIK sync | ✅ |
+| Alen | wixshop | 3129277 | Platinum | sve osim vozila i dijelova | wixshop.ba (`wix-pik/`) | Wixshop PIK sync | čeka se |
 
 ## Pravila
 - **Jedno okruženje znači jedan nalog.** Proxy ubacuje token tog okruženja u svaki zahtjev na `api.olx.ba`. Za drugi nalog sesija se mora prebaciti na njegovo okruženje.
