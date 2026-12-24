@@ -141,9 +141,14 @@ for p in src:
 plan=[];review=[];skipped=Counter()
 for p,parent,variant,err in jobs:
     single_variant=variant and variant.startswith('Dostupne varijante')
-    if variant and not single_variant: title=clean_title(clean_title(parent['name'])[:62-min(len(variant),30)].rsplit(' ',1)[0]+' - '+variant)
+    old_title=None
+    if variant and not single_variant:
+        head=clean_title(parent['name']); lim=62-min(len(variant),30)
+        old_title=clean_title(head[:lim].rsplit(' ',1)[0]+' - '+variant)   # naslov prije 24.12. (bez zadnje rijeci) - samo za provjeru duplikata
+        if len(head)>lim: head=head[:lim+1].rsplit(' ',1)[0]
+        title=clean_title(head+' - '+variant)
     else: title=clean_title(parent['name'])
-    names_try=[parent['name'],title] if not variant or single_variant else [title,html.unescape(parent['name'])+' - '+variant]
+    names_try=[parent['name'],title] if not variant or single_variant else [title,old_title,html.unescape(parent['name'])+' - '+variant]
     ex=exists(p['id'],names_try)
     if ex: skipped[ex.split(' #')[0]]+=1; continue
     if A.only and p['id']!=A.only and parent['id']!=A.only: continue
