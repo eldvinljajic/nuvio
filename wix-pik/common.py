@@ -23,14 +23,15 @@ def call(method,path,body=None,retries=4):
             return 0,{'raw':str(e)}
     return 0,{'raw':'retries exhausted'}
 
-def pages(path):
+def pages(path,cijela=False):
+    # cijela: nepotpuna lista je greska (None), jer bi nastali dupli oglasi
     # All pages of a PIK list endpoint (data + meta.last_page).
     out=[];p=1
     while True:
         st,j=call('GET','%s%spage=%d&per_page=100'%(path,'&' if '?' in path else '?',p))
-        if st!=200: return None if p==1 else out
+        if st!=200: return None if p==1 or cijela else out
         out+=j.get('data') or []
-        if p>=min(50,int((j.get('meta') or {}).get('last_page') or 1)): return out   # PIK ne daje vise od 50 strana
+        if p>=min(500 if cijela else 50,int((j.get('meta') or {}).get('last_page') or 1)): return out   # aktivni: najvise 50 strana
         p+=1
 
 def me():

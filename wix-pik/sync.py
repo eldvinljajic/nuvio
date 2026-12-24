@@ -56,7 +56,7 @@ remote={}
 for name,path in [('active','/users/%s/listings'%CFG['expect_username']),('hidden','/users/%d/listings/hidden'%CFG['expect_user']),
                   ('inactive','/users/%d/listings/inactive'%CFG['expect_user']),('expired','/users/%d/listings/expired'%CFG['expect_user'])]:
     if name!='active' and not M: continue
-    rows=active_listings(CFG['expect_username']) if name=='active' else pages(path)
+    rows=active_listings(CFG['expect_username']) if name=='active' else pages(path,cijela=True)   # istekli: 20 po strani, vise od 50 strana
     if rows is None:
         if name=='active' or A.live: sys.exit(5)   # bez potpune liste moguci su dupli oglasi
         print('UPOZORENJE: lista',name,'nije dostupna'); continue
