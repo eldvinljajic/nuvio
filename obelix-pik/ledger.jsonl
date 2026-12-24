@@ -35955,3 +35955,76 @@
 {"t": "2026-12-22T13:01:05", "woo": 61971, "event": "image_ok", "listing": 82341862, "url": "https://obelix.ba/wp-content/uploads/2026/12/Vrtna-stolica-pletena-Siena.png"}
 {"t": "2026-12-22T13:01:05", "woo": 61971, "event": "publish_response", "listing": 82341862, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
 {"t": "2026-12-22T13:01:06", "woo": 61971, "event": "published_verified", "listing": 82341862}
+{"t": "2026-12-24T17:00:57", "woo": 61841, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1920, "city_id": 8, "country_id": 49, "attributes": [{"id": 7487, "value": "43"}, {"id": 7488, "value": "Čizme"}], "title": "Čizma termalna Bekina S5 StepliteX", "description": "(2955 znakova)", "price": 179.0, "sku_number": "OB-61841"}}
+{"t": "2026-12-24T17:00:58", "woo": 61841, "event": "create_ok", "listing": 82411529}
+{"t": "2026-12-24T17:01:00", "woo": 61841, "event": "image_ok", "listing": 82411529, "url": "https://obelix.ba/wp-content/uploads/2026/12/Cizma-Bekina-Steplitex-1.webp"}
+{"t": "2026-12-24T17:01:01", "woo": 61841, "event": "image_ok", "listing": 82411529, "url": "https://obelix.ba/wp-content/uploads/2026/12/Cizma-Bekina-Steplitex-2.webp"}
+{"t": "2026-12-24T17:01:03", "woo": 61841, "event": "image_ok", "listing": 82411529, "url": "https://obelix.ba/wp-content/uploads/2026/12/Cizma-Bekina-Steplitex-4.webp"}
+{"t": "2026-12-24T17:01:04", "woo": 61841, "event": "image_ok", "listing": 82411529, "url": "https://obelix.ba/wp-content/uploads/2026/12/Cizma-Bekina-Steplitex-5.webp"}
+{"t": "2026-12-24T17:01:05", "woo": 61841, "event": "image_ok", "listing": 82411529, "url": "https://obelix.ba/wp-content/uploads/2026/12/Cizma-Bekina-Steplitex.webp"}
+{"t": "2026-12-24T17:01:07", "woo": 61841, "event": "image_ok", "listing": 82411529, "url": "https://obelix.ba/wp-content/uploads/2026/12/Cizma-Bekina-Steplitex3.webp"}
+{"t": "2026-12-24T17:01:07", "woo": 61841, "event": "publish_response", "listing": 82411529, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-24T17:01:08", "woo": 61841, "event": "published_verified", "listing": 82411529}
+{"t": "2026-12-24T17:01:20", "woo": 61850, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1920, "city_id": 8, "country_id": 49, "attributes": [{"id": 7487, "value": "43"}, {"id": 7488, "value": "Čizme"}], "title": "Čizma termalna Noramax S5", "description": "(4035 znakova)", "price": 129.0, "sku_number": "OB-61850"}}
+{"t": "2026-12-24T17:01:21", "woo": 61850, "event": "create_ok", "listing": 82411549}
+{"t": "2026-12-24T17:01:23", "woo": 61850, "event": "image_ok", "listing": 82411549, "url": "https://obelix.ba/wp-content/uploads/2026/12/nora-noramax-pro-s5-green.jpg"}
+{"t": "2026-12-24T17:01:24", "woo": 61850, "event": "image_ok", "listing": 82411549, "url": "https://obelix.ba/wp-content/uploads/2026/12/noramax-radne-cizme-01-hodanje-na-farmi.jpg"}
+{"t": "2026-12-24T17:01:25", "woo": 61850, "event": "image_ok", "listing": 82411549, "url": "https://obelix.ba/wp-content/uploads/2026/12/noramax-radne-cizme-02-ciscenje-stale.jpg"}
+{"t": "2026-12-24T17:01:26", "woo": 61850, "event": "image_ok", "listing": 82411549, "url": "https://obelix.ba/wp-content/uploads/2026/12/noramax-radne-cizme-03-pranje-vodom.jpg"}
+{"t": "2026-12-24T17:01:28", "woo": 61850, "event": "image_ok", "listing": 82411549, "url": "https://obelix.ba/wp-content/uploads/2026/12/noramax-radne-cizme-04-rad-u-stali.jpg"}
+{"t": "2026-12-24T17:01:28", "woo": 61850, "event": "publish_response", "listing": 82411549, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-24T17:01:29", "woo": 61850, "event": "published_verified", "listing": 82411549}
+{"t": "2026-12-24T17:01:29", "woo": 61867, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1920, "city_id": 8, "country_id": 49, "attributes": [{"id": 7487, "value": "43"}, {"id": 7488, "value": "Čizme"}], "title": "Čizma Dunlop Purofort S5 TerraPro", "description": "(4351 znakova)", "price": 155.0, "sku_number": "OB-61867"}}
+{"t": "2026-12-24T17:01:30", "woo": 61867, "event": "create_ok", "listing": 82411554}
+{"t": "2026-12-24T17:01:32", "woo": 61867, "event": "image_ok", "listing": 82411554, "url": "https://obelix.ba/wp-content/uploads/2026/12/dunlop-terra-pro-01-zelene-radne-cizme.jpg"}
+{"t": "2026-12-24T17:01:33", "woo": 61867, "event": "image_ok", "listing": 82411554, "url": "https://obelix.ba/wp-content/uploads/2026/12/dunlop-terra-pro-02-bocni-prikaz.jpg"}
+{"t": "2026-12-24T17:01:34", "woo": 61867, "event": "image_ok", "listing": 82411554, "url": "https://obelix.ba/wp-content/uploads/2026/12/dunlop-terra-pro-03-profil-djona.jpg"}
+{"t": "2026-12-24T17:01:35", "woo": 61867, "event": "image_ok", "listing": 82411554, "url": "https://obelix.ba/wp-content/uploads/2026/12/dunlop-terra-pro-04-cizme-na-slami.jpg"}
+{"t": "2026-12-24T17:01:37", "woo": 61867, "event": "image_ok", "listing": 82411554, "url": "https://obelix.ba/wp-content/uploads/2026/12/dunlop-terra-pro-05-rad-na-farmi.jpg"}
+{"t": "2026-12-24T17:01:38", "woo": 61867, "event": "image_ok", "listing": 82411554, "url": "https://obelix.ba/wp-content/uploads/2026/12/dunlop-terra-pro-06-hodanje.jpg"}
+{"t": "2026-12-24T17:01:39", "woo": 61867, "event": "image_ok", "listing": 82411554, "url": "https://obelix.ba/wp-content/uploads/2026/12/dunlop-terra-pro-07-u-stali.jpg"}
+{"t": "2026-12-24T17:01:39", "woo": 61867, "event": "publish_response", "listing": 82411554, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-24T17:01:40", "woo": 61867, "event": "published_verified", "listing": 82411554}
+{"t": "2026-12-24T17:01:40", "woo": 54553, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1920, "city_id": 8, "country_id": 49, "attributes": [{"id": 7487, "value": "43"}, {"id": 7488, "value": "Čizme"}], "title": "Čizma Dunlop Purofort Plus S5", "description": "(1352 znakova)", "price": 179.0, "sku_number": "OB-54553"}}
+{"t": "2026-12-24T17:01:42", "woo": 54553, "event": "create_ok", "listing": 82411562}
+{"t": "2026-12-24T17:01:43", "woo": 54553, "event": "image_ok", "listing": 82411562, "url": "https://obelix.ba/wp-content/uploads/2026/11/251316.jpg"}
+{"t": "2026-12-24T17:01:44", "woo": 54553, "event": "image_ok", "listing": 82411562, "url": "https://obelix.ba/wp-content/uploads/2026/11/231601.jpg"}
+{"t": "2026-12-24T17:01:45", "woo": 54553, "event": "image_ok", "listing": 82411562, "url": "https://obelix.ba/wp-content/uploads/2026/11/231602.jpg"}
+{"t": "2026-12-24T17:01:46", "woo": 54553, "event": "image_ok", "listing": 82411562, "url": "https://obelix.ba/wp-content/uploads/2026/11/231603.jpg"}
+{"t": "2026-12-24T17:01:48", "woo": 54553, "event": "image_ok", "listing": 82411562, "url": "https://obelix.ba/wp-content/uploads/2026/11/231605.jpg"}
+{"t": "2026-12-24T17:01:49", "woo": 54553, "event": "image_ok", "listing": 82411562, "url": "https://obelix.ba/wp-content/uploads/2026/11/251317.jpg"}
+{"t": "2026-12-24T17:01:50", "woo": 54553, "event": "image_ok", "listing": 82411562, "url": "https://obelix.ba/wp-content/uploads/2026/11/251318.jpg"}
+{"t": "2026-12-24T17:01:50", "woo": 54553, "event": "publish_response", "listing": 82411562, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-24T17:01:51", "woo": 54553, "event": "published_verified", "listing": 82411562}
+{"t": "2026-12-24T17:01:51", "woo": 47120, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1920, "city_id": 8, "country_id": 49, "attributes": [{"id": 7487, "value": "43"}, {"id": 7488, "value": "Čizme"}], "title": "Čizma Dunlop Work IT", "description": "(910 znakova)", "price": 59.0, "sku_number": "OB-47120"}}
+{"t": "2026-12-24T17:01:53", "woo": 47120, "event": "create_ok", "listing": 82411571}
+{"t": "2026-12-24T17:01:54", "woo": 47120, "event": "image_ok", "listing": 82411571, "url": "https://obelix.ba/wp-content/uploads/2026/11/cizma-dunlop-work-it.jpg"}
+{"t": "2026-12-24T17:01:55", "woo": 47120, "event": "image_ok", "listing": 82411571, "url": "https://obelix.ba/wp-content/uploads/2026/11/217066.jpg"}
+{"t": "2026-12-24T17:01:56", "woo": 47120, "event": "image_ok", "listing": 82411571, "url": "https://obelix.ba/wp-content/uploads/2026/11/217067.jpg"}
+{"t": "2026-12-24T17:01:57", "woo": 47120, "event": "publish_response", "listing": 82411571, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-24T17:01:58", "woo": 47120, "event": "published_verified", "listing": 82411571}
+{"t": "2026-12-24T17:01:58", "woo": 15541, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1920, "city_id": 8, "country_id": 49, "attributes": [{"id": 7487, "value": "47"}, {"id": 7488, "value": "Čizme"}], "title": "Čizma NORAMAX 04 termalna", "description": "(1251 znakova)", "price": 99.0, "sku_number": "OB-15541"}}
+{"t": "2026-12-24T17:01:59", "woo": 15541, "event": "create_ok", "listing": 82411576}
+{"t": "2026-12-24T17:02:01", "woo": 15541, "event": "image_ok", "listing": 82411576, "url": "https://obelix.ba/wp-content/uploads/2026/11/Cizma-NORAMAX-04-termalna.jpg"}
+{"t": "2026-12-24T17:02:02", "woo": 15541, "event": "image_ok", "listing": 82411576, "url": "https://obelix.ba/wp-content/uploads/2026/11/cizma-noramax-04-termalna-1.jpg"}
+{"t": "2026-12-24T17:02:03", "woo": 15541, "event": "publish_response", "listing": 82411576, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-24T17:02:04", "woo": 15541, "event": "published_verified", "listing": 82411576}
+{"t": "2026-12-24T17:02:04", "woo": 51238, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1920, "city_id": 8, "country_id": 49, "attributes": [{"id": 7487, "value": "43"}, {"id": 7488, "value": "Čizme"}], "title": "Čizma visoka Nora Idro", "description": "(556 znakova)", "price": 33.0, "sku_number": "OB-51238"}}
+{"t": "2026-12-24T17:02:05", "woo": 51238, "event": "create_ok", "listing": 82411580}
+{"t": "2026-12-24T17:02:06", "woo": 51238, "event": "image_ok", "listing": 82411580, "url": "https://obelix.ba/wp-content/uploads/2026/11/214279.jpg"}
+{"t": "2026-12-24T17:02:07", "woo": 51238, "event": "image_ok", "listing": 82411580, "url": "https://obelix.ba/wp-content/uploads/2026/11/226468.jpg"}
+{"t": "2026-12-24T17:02:08", "woo": 51238, "event": "publish_response", "listing": 82411580, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-24T17:02:09", "woo": 51238, "event": "published_verified", "listing": 82411580}
+{"t": "2026-12-24T17:02:09", "woo": 48960, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1920, "city_id": 8, "country_id": 49, "attributes": [{"id": 7487, "value": "43"}, {"id": 7488, "value": "Čizme"}], "title": "Čizma žuta Tolsen tools", "description": "(174 znakova)", "price": 19.9, "sku_number": "OB-48960"}}
+{"t": "2026-12-24T17:02:10", "woo": 48960, "event": "create_ok", "listing": 82411584}
+{"t": "2026-12-24T17:02:12", "woo": 48960, "event": "image_ok", "listing": 82411584, "url": "https://obelix.ba/wp-content/uploads/2026/11/RAIN-BOOTS.jpg"}
+{"t": "2026-12-24T17:02:13", "woo": 48960, "event": "publish_response", "listing": 82411584, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-24T17:02:14", "woo": 48960, "event": "published_verified", "listing": 82411584}
+{"t": "2026-12-24T17:02:14", "woo": 738, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1920, "city_id": 8, "country_id": 49, "attributes": [{"id": 7487, "value": "43"}, {"id": 7488, "value": "Čizme"}], "title": "Čizma kratka Dunlop Dee", "description": "(742 znakova)", "price": 29.0, "sku_number": "OB-738"}}
+{"t": "2026-12-24T17:02:15", "woo": 738, "event": "create_ok", "listing": 82411589}
+{"t": "2026-12-24T17:02:16", "woo": 738, "event": "image_ok", "listing": 82411589, "url": "https://obelix.ba/wp-content/uploads/2026/11/cizma-dunlop-kratka.jpg"}
+{"t": "2026-12-24T17:02:17", "woo": 738, "event": "image_ok", "listing": 82411589, "url": "https://obelix.ba/wp-content/uploads/2026/11/Cizma-Dunlop-Dee-kratka.jpg"}
+{"t": "2026-12-24T17:02:18", "woo": 738, "event": "image_ok", "listing": 82411589, "url": "https://obelix.ba/wp-content/uploads/2026/11/Cizma-Dunlop-Dee-kratka-NMShop.ba_.jpg"}
+{"t": "2026-12-24T17:02:20", "woo": 738, "event": "image_ok", "listing": 82411589, "url": "https://obelix.ba/wp-content/uploads/2026/11/Cizma-Dunlop-Dee-NMshop.ba_.jpg"}
+{"t": "2026-12-24T17:02:21", "woo": 738, "event": "publish_response", "listing": 82411589, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-24T17:02:22", "woo": 738, "event": "published_verified", "listing": 82411589}
