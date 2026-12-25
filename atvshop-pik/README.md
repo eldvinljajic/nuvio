@@ -16,6 +16,8 @@
 ## Prije objave
 Treba Eldvinova odluka o cijenama i kreditima. Aktivacija vozila je na KPatvcentar koštala oko 49 kredita po oglasu; za četiri je to oko 196, a nalog je 19.12.2026. imao 180. `publish.py --live` odmah šalje i zahtjev za objavu, pa ga ne pokretati bez odobrenja kredita.
 
+**Provjera 25.12.2026 (samo čitanje):** nalog ima 60 kredita, a limit za vozila je 5/10 (`GET /listing-limits`). PIK za kategoriju 2457 navodi `listing_fee` 70 (`GET /categories/2457`), pa cijena aktivacije na ovom nalogu nije potvrđena.
+
 ## Objava (okruženje „ATVshop PIK sync“)
 1. `python3 -I pik/provjeri_nalog.py ATVShopBiH` (ispisuje i stanje kredita)
 2. Ako je cijena drugačija: upisati je u `CIJENE` u `kvadovi/napravi_plan.py` i pokrenuti `python3 -I atvshop-pik/kvadovi/napravi_plan.py`
