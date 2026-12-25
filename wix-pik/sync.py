@@ -94,10 +94,11 @@ def exists(wid,names,ponovi=False,parent_id=None):
 
 # 5) mapa Woo kategorija -> PIK kategorija: postojeci oglasi istih proizvoda (veze.json)
 catmap=defaultdict(Counter)
+NASI={r['listing'] for v in H.values() for r in v if r.get('listing')}   # ne uciti kategorije iz vlastitih objava (pojacava greske)
 for x in src:
     ids=[i for i in SIGURNE.get(str(x['id']),[]) if i in remote] or by_title.get(norm(x['name'])) or by_title.get(norm(clean_title(x['name'])))
     for i in ids or []:
-        if remote[i]['category']:
+        if remote[i]['category'] and i not in NASI:
             for c in x['categories']: catmap[c['id']][remote[i]['category']]+=1
 def pick_category(p):
     best=None
