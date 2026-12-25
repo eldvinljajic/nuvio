@@ -39,8 +39,8 @@
       "izvor": "obelix.ba (+ kvadovi s kenopromet.ba)",
       "okruzenje": "Obelix PIK sync",
       "token": "radi",
-      "kod": "obelix-pik/ (grana ccr-97ccf3f3-sizhbb); keno-pik/kponlineshop/",
-      "dnevnik": "obelix-pik/ledger.jsonl; keno-pik/kponlineshop/ledger.jsonl",
+      "kod": "obelix-pik/ (dnevna sinhronizacija i obnova, dnevno.sh); keno-pik/kponlineshop/",
+      "dnevnik": "obelix-pik/ledger.jsonl, obnova: obelix-pik/obnova.jsonl; keno-pik/kponlineshop/ledger.jsonl",
       "sku": "OB-<woo id> / KP-<woo id>"
     },
     {
