@@ -1,0 +1,5617 @@
+{
+"opis": "Prijedlog 25.12.2026., CEKA odobrenje Eldvina. sync.py ga NE cita; nakon odobrenja preimenovati u rucno.json. Kategorije prema istim proizvodima na Kerblshopu/KPonlineshopu, polja iz izvora.",
+"proizvodi": {
+"46483": {
+"category_id": 363,
+"attributes": [],
+"naziv": "Čamac aluminijski F470 2.00mm"
+},
+"46472": {
+"category_id": 363,
+"attributes": [],
+"naziv": "Čamac aluminijski K470 2.0 mm"
+},
+"46471": {
+"category_id": 363,
+"attributes": [],
+"naziv": "Čamac aluminijski K420 2.0 mm"
+},
+"46482": {
+"category_id": 363,
+"attributes": [],
+"naziv": "Čamac aluminijski F400 2.0mm"
+},
+"46851": {
+"category_id": 799,
+"attributes": [
+{
+"id": 7462,
+"value": "Vrtne garniture"
+}
+],
+"naziv": "Vrtna garnitura Hampton – 5 dijelni set"
+},
+"46628": {
+"category_id": 799,
+"attributes": [
+{
+"id": 7462,
+"value": "Vrtne garniture"
+}
+],
+"naziv": "Luksuzna vrtna garnitura Royal Comfort"
+},
+"46470": {
+"category_id": 363,
+"attributes": [],
+"naziv": "Čamac aluminijski K380 1.50 mm"
+},
+"46469": {
+"category_id": 363,
+"attributes": [],
+"naziv": "Čamac aluminijski K360 1.50 mm"
+},
+"46838": {
+"category_id": 799,
+"attributes": [
+{
+"id": 7462,
+"value": "Vrtne garniture"
+}
+],
+"naziv": "Vrtni set Malibu Lounge – 4 dijelni set"
+},
+"46840": {
+"category_id": 799,
+"attributes": [
+{
+"id": 7462,
+"value": "Vrtne garniture"
+}
+],
+"naziv": "Vrtni set Malibu Dining – 5-dijelna garnitura za 4 osobe"
+},
+"46828": {
+"category_id": 799,
+"attributes": [
+{
+"id": 7462,
+"value": "Vrtne garniture"
+}
+],
+"naziv": "Vrtna garnitura Palmera"
+},
+"46338": {
+"category_id": 363,
+"attributes": [],
+"naziv": "Čamac FoldaBoat 265"
+},
+"46342": {
+"category_id": 363,
+"attributes": [],
+"naziv": "Vanbrodski motor FINETEC JPT15"
+},
+"46814": {
+"category_id": 799,
+"attributes": [
+{
+"id": 7462,
+"value": "Vrtne garniture"
+}
+],
+"naziv": "Vrtna garnitura Bella Vista"
+},
+"46823": {
+"category_id": 799,
+"attributes": [
+{
+"id": 7462,
+"value": "Vrtne garniture"
+}
+],
+"naziv": "Vrtna garnitura Bellagio 6+1"
+},
+"46583": {
+"category_id": 1097,
+"attributes": [],
+"naziv": "Tepih za silažu – zaštitni filc 500g/m2 / 8mx30m 500g"
+},
+"46582": {
+"category_id": 1097,
+"attributes": [],
+"naziv": "Tepih za silažu – zaštitni filc 500g/m2 / 6mx30m 500g"
+},
+"46855": {
+"category_id": 808,
+"attributes": [],
+"naziv": "Električna pumpa za cirkulaciju i filtraciju vode u bazenu SC400"
+},
+"46811": {
+"category_id": 799,
+"attributes": [
+{
+"id": 7462,
+"value": "Vrtne garniture"
+}
+],
+"naziv": "Vrtna garnitura Costa Verde 6+1"
+},
+"46835": {
+"category_id": 799,
+"attributes": [
+{
+"id": 7462,
+"value": "Vrtne stolice"
+}
+],
+"naziv": "Vrtna fotelja za ljuljanje Malibu s tendom"
+},
+"44922": {
+"category_id": 656,
+"attributes": [],
+"naziv": "Pojilica pašnjačka Kerbl / 1000l"
+},
+"27089": {
+"category_id": 797,
+"attributes": [
+{
+"id": 6782,
+"value": "Kosilice"
+},
+{
+"id": 7279,
+"value": "Benzinski"
+}
+],
+"naziv": "Motorna kosilica samohodna Simplex LM46Z-2Ld"
+},
+"46854": {
+"category_id": 808,
+"attributes": [],
+"naziv": "Električna pumpa za cirkulaciju i filtraciju vode u bazenu SC300"
+},
+"45099": {
+"category_id": 1104,
+"attributes": [],
+"naziv": "Solarni čuvar pastir Corral S10"
+},
+"46340": {
+"category_id": 363,
+"attributes": [],
+"naziv": "Motor za čamac električni K-120LBS 36V"
+},
+"44921": {
+"category_id": 656,
+"attributes": [],
+"naziv": "Pojilica pašnjačka Kerbl / 550l"
+},
+"46577": {
+"category_id": 1097,
+"attributes": [],
+"naziv": "Pokrivač za rolo bale SimplTex 140g/m2 / 12x25m 140g/m2"
+},
+"46282": {
+"category_id": 808,
+"attributes": [],
+"naziv": "Električna pumpa za cirkulaciju i filtraciju vode u bazenu HQS1500"
+},
+"46873": {
+"category_id": 809,
+"attributes": [],
+"naziv": "Motalica za solarni pokrivač za bazene 7m"
+},
+"46281": {
+"category_id": 808,
+"attributes": [],
+"naziv": "Električna pumpa za cirkulaciju i filtraciju vode u bazenu HQS1100"
+},
+"46277": {
+"category_id": 808,
+"attributes": [],
+"naziv": "Pješčani filter sa bočnim ventilom za bazen S700"
+},
+"46575": {
+"category_id": 1097,
+"attributes": [],
+"naziv": "Pokrivač za rolo bale SimplTex 140g/m2 / 9,8x25m 140g/m2"
+},
+"46847": {
+"category_id": 799,
+"attributes": [
+{
+"id": 7462,
+"value": "Ostalo"
+}
+],
+"naziv": "Vrtna ležaljka Bali s podesivim naslonom"
+},
+"46474": {
+"category_id": 363,
+"attributes": [],
+"naziv": "Motor za čamac električni TRM 55LBS 12V"
+},
+"46025": {
+"category_id": 797,
+"attributes": [
+{
+"id": 6782,
+"value": "Kosilice"
+},
+{
+"id": 7279,
+"value": "Benzinski"
+}
+],
+"naziv": "Motorna kosilica 171cc Tolsen tools"
+},
+"46276": {
+"category_id": 808,
+"attributes": [],
+"naziv": "Pješčani filter sa bočnim ventilom za bazen S650"
+},
+"46298": {
+"category_id": 808,
+"attributes": [],
+"naziv": "Električna pumpa za cirkulaciju i filtraciju vode u bazenu SC200"
+},
+"46287": {
+"category_id": 809,
+"attributes": [],
+"naziv": "Slap za bazen AquaArc Lux 11"
+},
+"46280": {
+"category_id": 808,
+"attributes": [],
+"naziv": "Električna pumpa za cirkulaciju i filtraciju vode u bazenu HQS750"
+},
+"46273": {
+"category_id": 808,
+"attributes": [],
+"naziv": "Pješčani filter sa gornjim ventilom za bazen T700"
+},
+"46333": {
+"category_id": 809,
+"attributes": [],
+"naziv": "Motalica za solarni pokrivač za bazene 4m"
+},
+"46279": {
+"category_id": 808,
+"attributes": [],
+"naziv": "Električna pumpa za cirkulaciju i filtraciju vode u bazenu HQS550"
+},
+"46275": {
+"category_id": 808,
+"attributes": [],
+"naziv": "Pješčani filter sa bočnim ventilom za bazen S600"
+},
+"45565": {
+"category_id": 2392,
+"attributes": [
+{
+"id": 7675,
+"value": "200"
+}
+],
+"naziv": "Zvučnik Bluetooth NDR-7022 200W 2×12” sa 2 bežična mikrofona"
+},
+"46832": {
+"category_id": 799,
+"attributes": [
+{
+"id": 7462,
+"value": "Ostalo"
+}
+],
+"naziv": "Ležaljka Costa Verde T614"
+},
+"46830": {
+"category_id": 799,
+"attributes": [
+{
+"id": 7462,
+"value": "Vrtne garniture"
+}
+],
+"naziv": "Vrtni set Costa Verde 5 dijelni T612"
+},
+"46476": {
+"category_id": 363,
+"attributes": [],
+"naziv": "Motor za čamac JPOM005A"
+},
+"46286": {
+"category_id": 809,
+"attributes": [],
+"naziv": "Slap za bazen AquaFall 12 – Inox vodopad 700×500 mm"
+},
+"46274": {
+"category_id": 811,
+"attributes": [],
+"naziv": "Pješčani filter sa bočnim ventilom za bazen S525"
+},
+"46284": {
+"category_id": 809,
+"attributes": [],
+"naziv": "Slap za bazen VillaFall 14 – Inox vodopad 600×350 mm"
+},
+"37474": {
+"category_id": 1179,
+"attributes": [
+{
+"id": 3753,
+"value": "Za keramiku"
+},
+{
+"id": 7652,
+"value": "Mašine za rezanje stakla/keramike"
+}
+],
+"naziv": "Rezač pločica 950mm Tolsentools Industrial"
+},
+"46140": {
+"category_id": 2071,
+"attributes": [],
+"naziv": "Električni krunjač za kukuruz 5445 NMFarm"
+},
+"742": {
+"category_id": 2484,
+"attributes": [
+{
+"id": 6778,
+"value": "Puhač lišća"
+}
+],
+"naziv": "Motorna puhalica lišća LB 003"
+},
+"46478": {
+"category_id": 363,
+"attributes": [],
+"naziv": "Motor za čamac JP520A"
+},
+"46209": {
+"category_id": 1738,
+"attributes": [],
+"naziv": "Automatski inkubator za 320 jaja"
+},
+"46030": {
+"category_id": 797,
+"attributes": [
+{
+"id": 6782,
+"value": "Trimeri"
+},
+{
+"id": 7279,
+"value": "Baterija"
+}
+],
+"naziv": "Aku trimer 40V LI-ION 450W Tolsen tools"
+},
+"27995": {
+"category_id": 1183,
+"attributes": [
+{
+"id": 7536,
+"value": "Mašine za čišćenje"
+},
+{
+"id": 3795,
+"value": "160"
+}
+],
+"naziv": "Visokotlačni perač Simplex 1808A"
+},
+"14873": {
+"category_id": 773,
+"attributes": [],
+"naziv": "Led solarni reflektor RL / 600W"
+},
+"46265": {
+"category_id": 2417,
+"attributes": [
+{
+"id": 6858,
+"value": "Oprema za mljekarstvo"
+}
+],
+"naziv": "Bućkalica za maslac / 40 L"
+},
+"46264": {
+"category_id": 2417,
+"attributes": [
+{
+"id": 6858,
+"value": "Oprema za mljekarstvo"
+}
+],
+"naziv": "Bućkalica za maslac / 20L"
+},
+"46588": {
+"category_id": 250,
+"attributes": [],
+"naziv": "Samostojeći dispanzer za vodu AquaMirror"
+},
+"46301": {
+"category_id": 809,
+"attributes": [],
+"naziv": "Zidni skimer za foliju PA00252V"
+},
+"46034": {
+"category_id": 1727,
+"attributes": [],
+"naziv": "Solarni uređaj za električni pastir 3J sa baterijom 12V 24Ah"
+},
+"44983": {
+"category_id": 1543,
+"attributes": [],
+"naziv": "Dizalica hidraulična Tolsen / 50 T"
+},
+"44924": {
+"category_id": 2588,
+"attributes": [
+{
+"id": 6948,
+"value": "Motorni bušač"
+}
+],
+"naziv": "Motorni bušač Simplex DZ004"
+},
+"14872": {
+"category_id": 773,
+"attributes": [],
+"naziv": "Led solarni reflektor RL / 400W"
+},
+"157": {
+"category_id": 797,
+"attributes": [
+{
+"id": 6782,
+"value": "Trimeri za ogradu"
+},
+{
+"id": 7279,
+"value": "Električni"
+}
+],
+"naziv": "Motorna pila za živu ogradu"
+},
+"46849": {
+"category_id": 799,
+"attributes": [
+{
+"id": 7462,
+"value": "Ostalo"
+}
+],
+"naziv": "Vrtna ležaljka Daytona s podesivim naslovom"
+},
+"46263": {
+"category_id": 2417,
+"attributes": [
+{
+"id": 6858,
+"value": "Oprema za mljekarstvo"
+}
+],
+"naziv": "Bućkalica za maslac / 10 L"
+},
+"46299": {
+"category_id": 809,
+"attributes": [],
+"naziv": "Zidni skimer za foliju GS0060V"
+},
+"46289": {
+"category_id": 809,
+"attributes": [],
+"naziv": "Pištolj za zavarivanje bazenske folije – Profesionalni set"
+},
+"27985": {
+"category_id": 1183,
+"attributes": [
+{
+"id": 7536,
+"value": "Mašine za čišćenje"
+},
+{
+"id": 3795,
+"value": "130"
+}
+],
+"naziv": "Visokotlačni perač Simplex M01503"
+},
+"23953": {
+"category_id": 773,
+"attributes": [],
+"naziv": "Solarna ulična lampa RL / 1200 W"
+},
+"14871": {
+"category_id": 773,
+"attributes": [],
+"naziv": "Led solarni reflektor RL / 300W"
+},
+"10466": {
+"category_id": 773,
+"attributes": [],
+"naziv": "Reflektor solarni / 100W"
+},
+"46843": {
+"category_id": 799,
+"attributes": [
+{
+"id": 7462,
+"value": "Ostalo"
+}
+],
+"naziv": "Vrtna ležaljka Miami s točkovima i podesivim naslonom"
+},
+"46755": {
+"category_id": 1920,
+"attributes": [
+{
+"id": 7487,
+"value": "43"
+},
+{
+"id": 7488,
+"value": "Čizme"
+}
+],
+"naziv": "Čizma termalna Bekina S5 StepliteX",
+"naziv_varijanti": "Dostupne veličine"
+},
+"46415": {
+"category_id": 765,
+"attributes": [
+{
+"id": 7515,
+"value": "Plafonjere"
+}
+],
+"naziv": "Led plafonjera Flora Lux"
+},
+"26875": {
+"category_id": 797,
+"attributes": [
+{
+"id": 6782,
+"value": "Kosilice"
+},
+{
+"id": 7279,
+"value": "Električni"
+}
+],
+"naziv": "Električna kosilica 1300W"
+},
+"35916": {
+"category_id": 1278,
+"attributes": [],
+"naziv": "Mini hladnjak za auto 12L sa displejom"
+},
+"23952": {
+"category_id": 773,
+"attributes": [],
+"naziv": "Solarna ulična lampa RL / 1000 W"
+},
+"1371": {
+"category_id": 1543,
+"attributes": [],
+"naziv": "Dizalica hidraulična krokodil"
+},
+"46781": {
+"category_id": 1920,
+"attributes": [
+{
+"id": 7487,
+"value": "43"
+},
+{
+"id": 7488,
+"value": "Čizme"
+}
+],
+"naziv": "Čizma Dunlop Purofort S5 TerraPro",
+"naziv_varijanti": "Dostupne veličine"
+},
+"46796": {
+"category_id": 1166,
+"attributes": [],
+"naziv": "Salamoreznica X Mas 190 mm – 200 W"
+},
+"46405": {
+"category_id": 773,
+"attributes": [],
+"naziv": "Solarna LED ulična lampa All in One"
+},
+"35910": {
+"category_id": 1278,
+"attributes": [],
+"naziv": "Mini hladnjak za auto 12L"
+},
+"45654": {
+"category_id": 671,
+"attributes": [],
+"naziv": "Sklopiva ograda za vrata za pse i mačke 71×183 cm"
+},
+"1350": {
+"category_id": 802,
+"attributes": [],
+"naziv": "Automatska motalica za vrtno crijevo"
+},
+"33280": {
+"category_id": 250,
+"attributes": [],
+"naziv": "Samostojeći dispanzer za vodu Max"
+},
+"23951": {
+"category_id": 773,
+"attributes": [],
+"naziv": "Solarna ulična lampa RL / 800 W"
+},
+"46764": {
+"category_id": 1920,
+"attributes": [
+{
+"id": 7487,
+"value": "42"
+},
+{
+"id": 7488,
+"value": "Čizme"
+}
+],
+"naziv": "Čizma termalna Noramax S5",
+"naziv_varijanti": "Dostupne veličine"
+},
+"1292": {
+"category_id": 1543,
+"attributes": [],
+"naziv": "Aparat za zavarivanje PP-R cijevi"
+},
+"693": {
+"category_id": 1837,
+"attributes": [
+{
+"id": 7655,
+"value": "Gedore"
+}
+],
+"naziv": "Gedore 24-dijelni set"
+},
+"46269": {
+"category_id": 1105,
+"attributes": [],
+"naziv": "Kolica Simplex Titan oranž 250"
+},
+"10464": {
+"category_id": 773,
+"attributes": [],
+"naziv": "Reflektor solarni / 40W"
+},
+"17212": {
+"category_id": 1934,
+"attributes": [
+{
+"id": 7633,
+"value": "Ostalo"
+},
+{
+"id": 4841,
+"value": "0.71"
+}
+],
+"naziv": "Recipročna pila 710w"
+},
+"10807": {
+"category_id": 2534,
+"attributes": [
+{
+"id": 6852,
+"value": "Odvijač"
+}
+],
+"naziv": "Pneumatski udarni odvijač"
+},
+"996": {
+"category_id": 673,
+"attributes": [],
+"naziv": "Mašina za šišanje pasa Onyx"
+},
+"46423": {
+"category_id": 765,
+"attributes": [
+{
+"id": 7515,
+"value": "Plafonjere"
+}
+],
+"naziv": "Led plafonjera Wood Wave"
+},
+"11427": {
+"category_id": 673,
+"attributes": [],
+"naziv": "Aku mašina za šišanje Delox"
+},
+"10862": {
+"category_id": 2492,
+"attributes": [
+{
+"id": 6784,
+"value": "Za trimere"
+},
+{
+"id": 7683,
+"value": "Sječiva"
+}
+],
+"naziv": "Pila za živicu trimera"
+},
+"495": {
+"category_id": 2590,
+"attributes": [
+{
+"id": 6949,
+"value": "Aluminijske"
+}
+],
+"naziv": "Aluminijske ljestve / 6+1"
+},
+"46857": {
+"category_id": 809,
+"attributes": [],
+"naziv": "Zidni regulator nivoa vode u bazenu RO-07"
+},
+"46096": {
+"category_id": 656,
+"attributes": [],
+"naziv": "Pojilica za perad 30L Kerbl"
+},
+"45062": {
+"category_id": 1187,
+"attributes": [
+{
+"id": 4013,
+"value": "Pumpa"
+},
+{
+"id": 3784,
+"value": "Za vodu"
+}
+],
+"naziv": "Potapajuća pumpa za prljavu vodu Simplex AQUA 750 – 750W, 12.000 L/h"
+},
+"609": {
+"category_id": 1944,
+"attributes": [
+{
+"id": 7663,
+"value": "Bravarska"
+}
+],
+"naziv": "Stega profesionalna / 125 mm 5`"
+},
+"26824": {
+"category_id": 1578,
+"attributes": [
+{
+"id": 4195,
+"value": "Ostalo"
+},
+{
+"id": 4192,
+"value": "Ručna"
+},
+{
+"id": 4191,
+"value": "650"
+},
+{
+"id": 4193,
+"value": "Ostalo"
+}
+],
+"naziv": "Električna glodalica 650W"
+},
+"46421": {
+"category_id": 773,
+"attributes": [],
+"naziv": "Led solarni reflektor EcoLed / 500W"
+},
+"46413": {
+"category_id": 765,
+"attributes": [
+{
+"id": 7515,
+"value": "Plafonjere"
+}
+],
+"naziv": "Led plafonjera Matrix Lux"
+},
+"46404": {
+"category_id": 2590,
+"attributes": [
+{
+"id": 6949,
+"value": "Aluminijske"
+}
+],
+"naziv": "Ljestve aluminijske jednodijelne / 10 gazišta"
+},
+"45831": {
+"category_id": 695,
+"attributes": [],
+"naziv": "Kućica za hrčka My Dream House"
+},
+"17214": {
+"category_id": 1187,
+"attributes": [
+{
+"id": 4013,
+"value": "Pumpa"
+},
+{
+"id": 3784,
+"value": "Za vodu"
+}
+],
+"naziv": "Periferna pumpa 370w"
+},
+"10436": {
+"category_id": 773,
+"attributes": [],
+"naziv": "Led solarna ulična lampa COB / 90W"
+},
+"45847": {
+"category_id": 678,
+"attributes": [],
+"naziv": "Kućica za mačke sa zdjelama AFP"
+},
+"45788": {
+"category_id": 673,
+"attributes": [],
+"naziv": "Bazen za pse sklopivi četvrtasti Pawise"
+},
+"11576": {
+"category_id": 673,
+"attributes": [],
+"naziv": "Mašina za šišanje pasa TaproX"
+},
+"602": {
+"category_id": 1944,
+"attributes": [
+{
+"id": 7663,
+"value": "Bravarska"
+}
+],
+"naziv": "Stega profesionalna / 100 mm 4`"
+},
+"494": {
+"category_id": 2590,
+"attributes": [
+{
+"id": 6949,
+"value": "Aluminijske"
+}
+],
+"naziv": "Aluminijske ljestve / 5+1"
+},
+"46875": {
+"category_id": 799,
+"attributes": [
+{
+"id": 7462,
+"value": "Vrtne stolice"
+}
+],
+"naziv": "Vrtna stolica pletena Siena"
+},
+"46411": {
+"category_id": 765,
+"attributes": [
+{
+"id": 7515,
+"value": "Plafonjere"
+}
+],
+"naziv": "Led plafonjera Chicago Plus"
+},
+"37485": {
+"category_id": 1179,
+"attributes": [
+{
+"id": 3753,
+"value": "Za keramiku"
+},
+{
+"id": 7652,
+"value": "Mašine za rezanje stakla/keramike"
+}
+],
+"naziv": "Rezač pločica 600mm Tolsentools"
+},
+"45826": {
+"category_id": 695,
+"attributes": [],
+"naziv": "Kućica za hrčka Panoramic Villa"
+},
+"32989": {
+"category_id": 1543,
+"attributes": [],
+"naziv": "Višenamjenski multifunkcionalni alat Tolsen 300W"
+},
+"45258": {
+"category_id": 656,
+"attributes": [],
+"naziv": "Energetski i proteinski kompleks za ovce i goveda Melasa"
+},
+"17227": {
+"category_id": 1578,
+"attributes": [
+{
+"id": 4195,
+"value": "Ostalo"
+},
+{
+"id": 4192,
+"value": "Ručna"
+},
+{
+"id": 4191,
+"value": "850"
+},
+{
+"id": 4193,
+"value": "Ugaona/Kutna"
+}
+],
+"naziv": "Ugaona kutna brusilica 850 W"
+},
+"10463": {
+"category_id": 773,
+"attributes": [],
+"naziv": "Reflektor solarni / 25W"
+},
+"10446": {
+"category_id": 773,
+"attributes": [],
+"naziv": "Led solarna ulična lampa Profi / 60W"
+},
+"1370": {
+"category_id": 1543,
+"attributes": [],
+"naziv": "Podupirač RX- L dizalica"
+},
+"1243": {
+"category_id": 1578,
+"attributes": [
+{
+"id": 4195,
+"value": "Ostalo"
+},
+{
+"id": 4192,
+"value": "Ručna"
+},
+{
+"id": 4191,
+"value": "950"
+},
+{
+"id": 4193,
+"value": "Ugaona/Kutna"
+}
+],
+"naziv": "Ugaona kutna brusilica 950W 125mm"
+},
+"721": {
+"category_id": 1837,
+"attributes": [
+{
+"id": 7655,
+"value": "Ključevi"
+}
+],
+"naziv": "Ključ automatski Moment 28-210 mm"
+},
+"719": {
+"category_id": 1837,
+"attributes": [
+{
+"id": 7655,
+"value": "Ključevi"
+}
+],
+"naziv": "Ključevi flexibilni 7 dijelni"
+},
+"46429": {
+"category_id": 771,
+"attributes": [
+{
+"id": 7517,
+"value": "Vrtna rasvjeta"
+}
+],
+"naziv": "Vrtna lampa Paris Lantern"
+},
+"46407": {
+"category_id": 765,
+"attributes": [
+{
+"id": 7515,
+"value": "Plafonjere"
+}
+],
+"naziv": "Led plafonjera Cosmo"
+},
+"46403": {
+"category_id": 2590,
+"attributes": [
+{
+"id": 6949,
+"value": "Aluminijske"
+}
+],
+"naziv": "Ljestve aluminijske jednodijelne / 8 gazišta"
+},
+"10864": {
+"category_id": 2492,
+"attributes": [
+{
+"id": 6784,
+"value": "Za trimere"
+},
+{
+"id": 7683,
+"value": "Sječiva"
+}
+],
+"naziv": "Pila kružna sa zaštitom"
+},
+"10435": {
+"category_id": 773,
+"attributes": [],
+"naziv": "Led solarna ulična lampa COB / 60W"
+},
+"493": {
+"category_id": 2590,
+"attributes": [
+{
+"id": 6949,
+"value": "Aluminijske"
+}
+],
+"naziv": "Aluminijske ljestve / 4+1"
+},
+"46420": {
+"category_id": 773,
+"attributes": [],
+"naziv": "Led solarni reflektor EcoLed / 300W"
+},
+"46027": {
+"category_id": 2484,
+"attributes": [
+{
+"id": 6778,
+"value": "Puhač lišća"
+}
+],
+"naziv": "Aku puhalica lišća 20V LI-ION 320W Tolsentools"
+},
+"45605": {
+"category_id": 1543,
+"attributes": [],
+"naziv": "Aku višenamjenski alat Tolsen tools"
+},
+"1497": {
+"category_id": 1543,
+"attributes": [],
+"naziv": "Dizalica hidraulična Tolsen / 6 T"
+},
+"12108": {
+"category_id": 678,
+"attributes": [],
+"naziv": "Ležaljka viseća Siesta za mačke"
+},
+"17208": {
+"category_id": 2536,
+"attributes": [],
+"naziv": "Izvlakač 2 kraka / 8\""
+},
+"10795": {
+"category_id": 1543,
+"attributes": [],
+"naziv": "Električna rotaciona ekscentrična brusilica"
+},
+"10445": {
+"category_id": 773,
+"attributes": [],
+"naziv": "Led solarna ulična lampa Profi / 30W"
+},
+"1304": {
+"category_id": 1984,
+"attributes": [
+{
+"id": 4363,
+"value": "Digitalni"
+}
+],
+"naziv": "Digitalni multimetar Tolsen"
+},
+"492": {
+"category_id": 2590,
+"attributes": [
+{
+"id": 6949,
+"value": "Aluminijske"
+}
+],
+"naziv": "Aluminijske ljestve / 3+1"
+},
+"46442": {
+"category_id": 771,
+"attributes": [
+{
+"id": 7517,
+"value": "Vrtna rasvjeta"
+}
+],
+"naziv": "Vrtna lampa Milano"
+},
+"11596": {
+"category_id": 673,
+"attributes": [],
+"naziv": "Mašina za šišanje pasa TrimoX"
+},
+"10823": {
+"category_id": 2081,
+"attributes": [],
+"naziv": "Kompresor za farbanje 110W"
+},
+"10784": {
+"category_id": 776,
+"attributes": [],
+"naziv": "Električni ventilator / 250 mm"
+},
+"1496": {
+"category_id": 1543,
+"attributes": [],
+"naziv": "Dizalica hidraulična Tolsen / 4 T"
+},
+"998": {
+"category_id": 673,
+"attributes": [],
+"naziv": "Mašina za pse HTC CT-366"
+},
+"44951": {
+"category_id": 1098,
+"attributes": [
+{
+"id": 4124,
+"value": "Ostalo"
+},
+{
+"id": 4125,
+"value": "Prskalica"
+}
+],
+"naziv": "Akumulatorska / električna prskalica Simplex"
+},
+"44923": {
+"category_id": 656,
+"attributes": [],
+"naziv": "Pojilica pašnjačka Kerbl / Ventil pojilice 220p"
+},
+"491": {
+"category_id": 2590,
+"attributes": [
+{
+"id": 6949,
+"value": "Aluminijske"
+}
+],
+"naziv": "Aluminijske ljestve / 2+1"
+},
+"593": {
+"category_id": 2091,
+"attributes": [],
+"naziv": "Kliješta vodoinstalaterska 90° / 67 MM"
+},
+"46861": {
+"category_id": 809,
+"attributes": [],
+"naziv": "Ugradbena usmjeriva mlaznica za bazen – komplet s kućištem"
+},
+"46305": {
+"category_id": 1717,
+"attributes": [],
+"naziv": "Podni odvodi za bazen GS2580V"
+},
+"46153": {
+"category_id": 803,
+"attributes": [],
+"naziv": "Aku teleskopski nastavak za ručnu pilu"
+},
+"46069": {
+"category_id": 1102,
+"attributes": [],
+"naziv": "Ispitivač napona ograde Ako"
+},
+"46032": {
+"category_id": 2357,
+"attributes": [],
+"naziv": "Punjač brzi sa dva priključka Tolsen tools"
+},
+"35804": {
+"category_id": 803,
+"attributes": [],
+"naziv": "Prskalica 16L Tolsen tools"
+},
+"27928": {
+"category_id": 1840,
+"attributes": [
+{
+"id": 2480,
+"value": "Strujna"
+}
+],
+"naziv": "Ugradna izvlačna utičnica sa 4x"
+},
+"10783": {
+"category_id": 776,
+"attributes": [],
+"naziv": "Električni ventilator / 200 mm"
+},
+"10434": {
+"category_id": 773,
+"attributes": [],
+"naziv": "Led solarna ulična lampa COB / 30W"
+},
+"1548": {
+"category_id": 1543,
+"attributes": [],
+"naziv": "Dizalica hidraulična Tolsen / 2 T"
+},
+"45783": {
+"category_id": 678,
+"attributes": [],
+"naziv": "Kućica za mačke Pawise"
+},
+"689": {
+"category_id": 1837,
+"attributes": [
+{
+"id": 7655,
+"value": "Nasadni ključevi"
+}
+],
+"naziv": "Komplet nasadnih ključeva 46 dijelni"
+},
+"38977": {
+"category_id": 790,
+"attributes": [],
+"naziv": "Kanta inox sa pepeljarom 25×60 cm"
+},
+"46180": {
+"category_id": 1105,
+"attributes": [],
+"naziv": "Korito pvc 100L 250kg za kolica"
+},
+"35691": {
+"category_id": 1543,
+"attributes": [],
+"naziv": "Set makaza Tolsen 3/1"
+},
+"35203": {
+"category_id": 1187,
+"attributes": [
+{
+"id": 4013,
+"value": "Kompresor"
+},
+{
+"id": 3784,
+"value": "Ostalo"
+}
+],
+"naziv": "Aku kompresor za duvanje guma sa dvije baterije"
+},
+"45250": {
+"category_id": 656,
+"attributes": [],
+"naziv": "Vitamin AD3E 1L"
+},
+"18491": {
+"category_id": 1837,
+"attributes": [
+{
+"id": 7655,
+"value": "Ostalo"
+}
+],
+"naziv": "Set španera 4/1 Kerbl"
+},
+"2115": {
+"category_id": 769,
+"attributes": [],
+"naziv": "Lampa Led MultiStop"
+},
+"1372": {
+"category_id": 1955,
+"attributes": [
+{
+"id": 4331,
+"value": "Za drvo"
+}
+],
+"naziv": "Set profilnih glodala za drvo 12 dijelni"
+},
+"1209": {
+"category_id": 1543,
+"attributes": [],
+"naziv": "Dizalica flašencug 2T"
+},
+"45766": {
+"category_id": 679,
+"attributes": [],
+"naziv": "Ruksak za mačke s rupama za zrak Pawise Bear"
+},
+"1264": {
+"category_id": 2533,
+"attributes": [],
+"naziv": "Set bitova razni 40 dijelni"
+},
+"12104": {
+"category_id": 678,
+"attributes": [],
+"naziv": "Krevet Špilja Amelie 35x33x32cm"
+},
+"10788": {
+"category_id": 776,
+"attributes": [],
+"naziv": "Električni ventilator okrugli / 200 mm"
+},
+"46419": {
+"category_id": 773,
+"attributes": [],
+"naziv": "Led solarni reflektor EcoLed / 100W"
+},
+"46088": {
+"category_id": 791,
+"attributes": [],
+"naziv": "Metla od konjske dlake Kerbl / 60 cm"
+},
+"45791": {
+"category_id": 673,
+"attributes": [],
+"naziv": "Prostirka sa prskalicama za pse Pawise 130cm"
+},
+"45781": {
+"category_id": 678,
+"attributes": [],
+"naziv": "Ležaljka za mačke Shoe John Pawise"
+},
+"45248": {
+"category_id": 656,
+"attributes": [],
+"naziv": "Mineralno vitaminski premix za ojačavanje i zdravlje papaka"
+},
+"45208": {
+"category_id": 847,
+"attributes": [],
+"naziv": "Stalaža galvanizirana 875kg"
+},
+"45193": {
+"category_id": 764,
+"attributes": [],
+"naziv": "Stolna lampa Balance – Heng lamp"
+},
+"27813": {
+"category_id": 2397,
+"attributes": [
+{
+"id": 7822,
+"value": "Tuš"
+}
+],
+"naziv": "Magični tuš sa mjeračem temperature"
+},
+"14920": {
+"category_id": 1278,
+"attributes": [],
+"naziv": "Kuhalo putno za vodu 12V / 24V"
+},
+"12137": {
+"category_id": 678,
+"attributes": [],
+"naziv": "Krevet za mačke Milky 50x40x30 cm"
+},
+"1409": {
+"category_id": 2538,
+"attributes": [
+{
+"id": 6856,
+"value": "Fenovi"
+}
+],
+"naziv": "Fen industrijski Tolsen"
+},
+"45808": {
+"category_id": 678,
+"attributes": [],
+"naziv": "Kućica za mačke PVC Pawise"
+},
+"17039": {
+"category_id": 1103,
+"attributes": [],
+"naziv": "Vile sa 4 roga"
+},
+"570": {
+"category_id": 2091,
+"attributes": [],
+"naziv": "Makaze za armaturu / 600 MM"
+},
+"37437": {
+"category_id": 370,
+"attributes": [],
+"naziv": "Točak okretni s kočnicom crveni 125mm"
+},
+"46092": {
+"category_id": 791,
+"attributes": [],
+"naziv": "Metla Kerbl crno crvena dlaka / 60 cm"
+},
+"46087": {
+"category_id": 791,
+"attributes": [],
+"naziv": "Metla od konjske dlake Kerbl / 50 cm"
+},
+"46083": {
+"category_id": 791,
+"attributes": [],
+"naziv": "Metla sa strugalicom Kerbl / 60 cm"
+},
+"35208": {
+"category_id": 1187,
+"attributes": [
+{
+"id": 4013,
+"value": "Kompresor"
+},
+{
+"id": 3784,
+"value": "Ostalo"
+}
+],
+"naziv": "Kompresor za duvanje guma sa displejom"
+},
+"45254": {
+"category_id": 656,
+"attributes": [],
+"naziv": "Mazima Premium – Premix za veću proizvodnju mlijeka / 5kg"
+},
+"28084": {
+"category_id": 1269,
+"attributes": [],
+"naziv": "Šator za kamp 200x130x100 cm"
+},
+"28047": {
+"category_id": 803,
+"attributes": [],
+"naziv": "Kalup za staze Belgia"
+},
+"17207": {
+"category_id": 2536,
+"attributes": [],
+"naziv": "Izvlakač 2 kraka / 6\""
+},
+"14674": {
+"category_id": 2399,
+"attributes": [],
+"naziv": "Slavina sa grijačem vode za sudoper – Trenutno zagrijavanje, topla i hladna voda"
+},
+"11348": {
+"category_id": 678,
+"attributes": [],
+"naziv": "Ležaljka za mačke radijator"
+},
+"2777": {
+"category_id": 664,
+"attributes": [],
+"naziv": "Hranilica / 20 L / 15"
+},
+"610": {
+"category_id": 1944,
+"attributes": [
+{
+"id": 7663,
+"value": "Bravarska"
+}
+],
+"naziv": "Stega stolna navojna sa nakovnjem"
+},
+"46498": {
+"category_id": 868,
+"attributes": [],
+"naziv": "Stakleno burence sa slavinom 5L"
+},
+"37445": {
+"category_id": 813,
+"attributes": [],
+"naziv": "Brava sa kvakom standardni mehanizam antik mesing"
+},
+"37448": {
+"category_id": 813,
+"attributes": [],
+"naziv": "Brava sa kvakom standardni mehanizam – ulazna vrata"
+},
+"46116": {
+"category_id": 1920,
+"attributes": [
+{
+"id": 7487,
+"value": "39"
+},
+{
+"id": 7488,
+"value": "Čizme"
+}
+],
+"naziv": "Čizma visoka Nora Idro",
+"naziv_varijanti": "Dostupne veličine"
+},
+"35685": {
+"category_id": 803,
+"attributes": [],
+"naziv": "Makaze za grane Industrial Tolsen 30"
+},
+"35676": {
+"category_id": 1126,
+"attributes": [
+{
+"id": 7553,
+"value": "Sjekire"
+}
+],
+"naziv": "Sjekira Tolsen tools 2000g 800mm"
+},
+"33461": {
+"category_id": 678,
+"attributes": [],
+"naziv": "Krevet za mačke Kitty"
+},
+"15058": {
+"category_id": 2091,
+"attributes": [],
+"naziv": "Kliješta zumbe 4/1"
+},
+"428": {
+"category_id": 746,
+"attributes": [
+{
+"id": 7709,
+"value": "Saksija"
+}
+],
+"naziv": "Saksija Venezia sa podmetačom / 65"
+},
+"37441": {
+"category_id": 370,
+"attributes": [],
+"naziv": "Točak okretni s kočnicom 125mm / 150mm 300kg"
+},
+"1221": {
+"category_id": 1543,
+"attributes": [],
+"naziv": "Mazalica ručna"
+},
+"1267": {
+"category_id": 1126,
+"attributes": [
+{
+"id": 7553,
+"value": "Čekići"
+}
+],
+"naziv": "Čekić tesarski industrial"
+},
+"704": {
+"category_id": 1837,
+"attributes": [
+{
+"id": 7655,
+"value": "Nasadni ključevi"
+}
+],
+"naziv": "Komplet nasadnih ključeva 14-dijelni"
+},
+"229": {
+"category_id": 1920,
+"attributes": [
+{
+"id": 7487,
+"value": "42"
+},
+{
+"id": 7488,
+"value": "Cipele"
+}
+],
+"naziv": "Radna cipela plitka",
+"naziv_varijanti": "Dostupne veličine"
+},
+"46311": {
+"category_id": 809,
+"attributes": [],
+"naziv": "Kuglasti ventil sa duplim union priključkom"
+},
+"46309": {
+"category_id": 809,
+"attributes": [],
+"naziv": "Povratna mlaznica za bazen 1006V"
+},
+"46091": {
+"category_id": 791,
+"attributes": [],
+"naziv": "Metla Kerbl crno crvena dlaka / 50 cm"
+},
+"36422": {
+"category_id": 765,
+"attributes": [
+{
+"id": 7515,
+"value": "Plafonjere"
+}
+],
+"naziv": "Led plafonjera Rose Plus"
+},
+"35178": {
+"category_id": 750,
+"attributes": [],
+"naziv": "Ukrasne lampice sa lišćem 20m 200LED"
+},
+"45700": {
+"category_id": 2471,
+"attributes": [
+{
+"id": 6752,
+"value": "Koferi"
+}
+],
+"naziv": "Auto kofer za gepek / XL 55x30x30 cm"
+},
+"45770": {
+"category_id": 695,
+"attributes": [],
+"naziv": "Ograda za hrčka 8-ugaona Pawise"
+},
+"28532": {
+"category_id": 2137,
+"attributes": [
+{
+"id": 7421,
+"value": "Ostalo"
+}
+],
+"naziv": "Visokotlačna spojnica za mazalicu"
+},
+"45256": {
+"category_id": 656,
+"attributes": [],
+"naziv": "Milk Silver – vitaminsko mineralni premix 10kg"
+},
+"709": {
+"category_id": 1920,
+"attributes": [
+{
+"id": 7487,
+"value": "38"
+},
+{
+"id": 7488,
+"value": "Čizme"
+}
+],
+"naziv": "Čizma kratka – Dunlop Dee",
+"naziv_varijanti": "Dostupne veličine"
+},
+"37442": {
+"category_id": 370,
+"attributes": [],
+"naziv": "Točak okretni s kočnicom 125mm / 125mm 240kg"
+},
+"46137": {
+"category_id": 388,
+"attributes": [],
+"naziv": "Četka za konja HAAS Kerbl"
+},
+"46101": {
+"category_id": 1920,
+"attributes": [
+{
+"id": 7487,
+"value": "38"
+},
+{
+"id": 7488,
+"value": "Čizme"
+}
+],
+"naziv": "Čizma kratka Nora Idro LOW",
+"naziv_varijanti": "Dostupne veličine"
+},
+"46086": {
+"category_id": 791,
+"attributes": [],
+"naziv": "Metla od konjske dlake Kerbl / 40 cm"
+},
+"46082": {
+"category_id": 791,
+"attributes": [],
+"naziv": "Metla sa strugalicom Kerbl / 40 cm"
+},
+"15060": {
+"category_id": 1837,
+"attributes": [
+{
+"id": 7655,
+"value": "Ključevi"
+}
+],
+"naziv": "Set ključeva 8/1 – 6×22"
+},
+"592": {
+"category_id": 2091,
+"attributes": [],
+"naziv": "Kliješta vodoinstalaterska 90° / 55 MM"
+},
+"35724": {
+"category_id": 802,
+"attributes": [],
+"naziv": "Crijevo spiralno za vodu 10M Tolsen"
+},
+"35721": {
+"category_id": 802,
+"attributes": [],
+"naziv": "Crijevo sa motalicom u kolutu Tolsen 10M"
+},
+"31141": {
+"category_id": 673,
+"attributes": [],
+"naziv": "Otirač superupijajući Chenille"
+},
+"11150": {
+"category_id": 1543,
+"attributes": [],
+"naziv": "Elektroda Tolsen"
+},
+"10787": {
+"category_id": 776,
+"attributes": [],
+"naziv": "Električni ventilator okrugli / 150 mm"
+},
+"1268": {
+"category_id": 1126,
+"attributes": [
+{
+"id": 7553,
+"value": "Čekići"
+}
+],
+"naziv": "Čekić tesarski profi"
+},
+"569": {
+"category_id": 2091,
+"attributes": [],
+"naziv": "Makaze za armaturu / 450 MM"
+},
+"27832": {
+"category_id": 790,
+"attributes": [],
+"naziv": "Sklopiva kanta za vodu / 30L"
+},
+"1493": {
+"category_id": 1717,
+"attributes": [],
+"naziv": "Sajla za čišćenje odvoda / 9 mm 10 M"
+},
+"46859": {
+"category_id": 809,
+"attributes": [],
+"naziv": "Hidromasažna mlaznica za bazen SP1439 sa regulatorom zraka"
+},
+"46395": {
+"category_id": 809,
+"attributes": [],
+"naziv": "Teleskopska šipka za bazen"
+},
+"46313": {
+"category_id": 809,
+"attributes": [],
+"naziv": "Spojni element za povratnu mlaznicu"
+},
+"35726": {
+"category_id": 803,
+"attributes": [],
+"naziv": "Vrtne grablje 14z Tolsen"
+},
+"26654": {
+"category_id": 1543,
+"attributes": [],
+"naziv": "Pomično mjerilo – šubler"
+},
+"17868": {
+"category_id": 838,
+"attributes": [],
+"naziv": "Blender za voće i povrće"
+},
+"294": {
+"category_id": 1979,
+"attributes": [
+{
+"id": 4519,
+"value": "Ostalo"
+}
+],
+"naziv": "Vaga viseća na kazaljku / 200kg"
+},
+"260": {
+"category_id": 1920,
+"attributes": [
+{
+"id": 7487,
+"value": "38"
+},
+{
+"id": 7488,
+"value": "Čizme"
+}
+],
+"naziv": "Čizma kratka filcana Simplex",
+"naziv_varijanti": "Dostupne veličine"
+},
+"222": {
+"category_id": 1920,
+"attributes": [
+{
+"id": 7487,
+"value": "42"
+},
+{
+"id": 7488,
+"value": "Cipele"
+}
+],
+"naziv": "Radna cipela duboka",
+"naziv_varijanti": "Dostupne veličine"
+},
+"46393": {
+"category_id": 811,
+"attributes": [],
+"naziv": "Fleksibilna četka za usis bazena / XL"
+},
+"46500": {
+"category_id": 868,
+"attributes": [],
+"naziv": "Stakleni dozator Cold 4L"
+},
+"46356": {
+"category_id": 769,
+"attributes": [],
+"naziv": "RGB kontroler za LED traku"
+},
+"46129": {
+"category_id": 656,
+"attributes": [],
+"naziv": "Četka za konje 17×8 cm WaterLily"
+},
+"600": {
+"category_id": 2091,
+"attributes": [],
+"naziv": "Kliješta papagaj"
+},
+"46218": {
+"category_id": 750,
+"attributes": [],
+"naziv": "Led lampice za zavjese – Magična zavjesa 2×3 – box"
+},
+"35718": {
+"category_id": 803,
+"attributes": [],
+"naziv": "Prskalica za crijevo oscilirajuća Tolsen"
+},
+"10697": {
+"category_id": 773,
+"attributes": [],
+"naziv": "Solarni LED reflektor 118 LED dioda"
+},
+"1283": {
+"category_id": 1543,
+"attributes": [],
+"naziv": "Čakija multifunkcionalna Tolsen"
+},
+"1429": {
+"category_id": 1126,
+"attributes": [
+{
+"id": 7553,
+"value": "Čekići"
+}
+],
+"naziv": "Čekić macola Tolsen / 2kg"
+},
+"44947": {
+"category_id": 802,
+"attributes": [],
+"naziv": "Magično crijevo za vodu / 45m"
+},
+"293": {
+"category_id": 1979,
+"attributes": [
+{
+"id": 4519,
+"value": "Ostalo"
+}
+],
+"naziv": "Vaga viseća na kazaljku / 100kg"
+},
+"25558": {
+"category_id": 2563,
+"attributes": [
+{
+"id": 6903,
+"value": "Noževi"
+}
+],
+"naziv": "Satara za meso 903"
+},
+"11342": {
+"category_id": 678,
+"attributes": [],
+"naziv": "Šator za mačku"
+},
+"11027": {
+"category_id": 774,
+"attributes": [],
+"naziv": "Prenosiva lampa štek sa kablom / 10m"
+},
+"2776": {
+"category_id": 664,
+"attributes": [],
+"naziv": "Hranilica / 10"
+},
+"10801": {
+"category_id": 2534,
+"attributes": [
+{
+"id": 6852,
+"value": "Ostalo"
+}
+],
+"naziv": "Nastavak sa manometrom za pumpanje guma"
+},
+"1546": {
+"category_id": 813,
+"attributes": [],
+"naziv": "Katanac kromirani / 50 mm"
+},
+"427": {
+"category_id": 746,
+"attributes": [
+{
+"id": 7709,
+"value": "Saksija"
+}
+],
+"naziv": "Saksija Venezia sa podmetačom / 55"
+},
+"292": {
+"category_id": 1979,
+"attributes": [
+{
+"id": 4519,
+"value": "Ostalo"
+}
+],
+"naziv": "Vaga viseća na kazaljku / 50kg"
+},
+"46800": {
+"category_id": 1166,
+"attributes": [],
+"naziv": "Kolageni ovitak KOKO – 25 komada / R 45 - 0,50m"
+},
+"46801": {
+"category_id": 1166,
+"attributes": [],
+"naziv": "Kolageni ovitak KOKO – 25 komada / R50 - 0,50m"
+},
+"2775": {
+"category_id": 664,
+"attributes": [],
+"naziv": "Hranilica / 5"
+},
+"568": {
+"category_id": 2091,
+"attributes": [],
+"naziv": "Makaze za armaturu / 350 MM"
+},
+"46392": {
+"category_id": 811,
+"attributes": [],
+"naziv": "Fleksibilna četka za usis bazena / L"
+},
+"35794": {
+"category_id": 1920,
+"attributes": [
+{
+"id": 7487,
+"value": "41"
+},
+{
+"id": 7488,
+"value": "Čizme"
+}
+],
+"naziv": "Čizma žuta Tolsen tools",
+"naziv_varijanti": "Dostupne veličine"
+},
+"45546": {
+"category_id": 802,
+"attributes": [],
+"naziv": "Prskalica vrtna rotirajuća 16-18"
+},
+"27909": {
+"category_id": 1837,
+"attributes": [
+{
+"id": 7655,
+"value": "Ključevi"
+}
+],
+"naziv": "Univerzalni produžni ključ"
+},
+"17858": {
+"category_id": 1272,
+"attributes": [],
+"naziv": "Lampa baterijska za glavu 5XT6"
+},
+"12003": {
+"category_id": 2033,
+"attributes": [],
+"naziv": "Multialat 18u1 – TacTool"
+},
+"1226": {
+"category_id": 1543,
+"attributes": [],
+"naziv": "Set borera 16 dijelova"
+},
+"1204": {
+"category_id": 1914,
+"attributes": [],
+"naziv": "Štitnik za lice"
+},
+"17206": {
+"category_id": 2536,
+"attributes": [],
+"naziv": "Izvlakač 2 kraka / 4\""
+},
+"14848": {
+"category_id": 769,
+"attributes": [],
+"naziv": "Led sijalica punjiva 20w"
+},
+"618": {
+"category_id": 1944,
+"attributes": [
+{
+"id": 7663,
+"value": "Stolarska"
+}
+],
+"naziv": "Stega F Tolsen / 120x500 MM"
+},
+"37451": {
+"category_id": 813,
+"attributes": [],
+"naziv": "Kuglasta brava od antik mesinga – unutrašnja vrata"
+},
+"37457": {
+"category_id": 813,
+"attributes": [],
+"naziv": "Kuglasta brava od antik mesinga – ulazna vrata"
+},
+"37460": {
+"category_id": 813,
+"attributes": [],
+"naziv": "Kuglasta brava od satiranog nerđajućeg čelika – ulazna vrata"
+},
+"45699": {
+"category_id": 2471,
+"attributes": [
+{
+"id": 6752,
+"value": "Koferi"
+}
+],
+"naziv": "Auto kofer za gepek / L 40x30x30 cm"
+},
+"28050": {
+"category_id": 803,
+"attributes": [],
+"naziv": "Kalup za staze Roma"
+},
+"18505": {
+"category_id": 1918,
+"attributes": [],
+"naziv": "PU jastučići zaštitni za koljena"
+},
+"17935": {
+"category_id": 773,
+"attributes": [],
+"naziv": "Solarna žarulja/lampa 4u1"
+},
+"11876": {
+"category_id": 773,
+"attributes": [],
+"naziv": "Solarna ulična lampa led pvc – Model 3"
+},
+"11875": {
+"category_id": 773,
+"attributes": [],
+"naziv": "Solarna ulična lampa led pvc – Model 1"
+},
+"11869": {
+"category_id": 773,
+"attributes": [],
+"naziv": "Solarna ulična lampa led pvc – Model 2"
+},
+"11026": {
+"category_id": 774,
+"attributes": [],
+"naziv": "Prenosiva lampa štek sa kablom / 5m"
+},
+"44957": {
+"category_id": 725,
+"attributes": [],
+"naziv": "Vangla ovalna 50L"
+},
+"374": {
+"category_id": 802,
+"attributes": [],
+"naziv": "Magično crijevo za vodu / 25m"
+},
+"46384": {
+"category_id": 811,
+"attributes": [],
+"naziv": "Mrežica za čišćenje bazena PoolX"
+},
+"37434": {
+"category_id": 1187,
+"attributes": [
+{
+"id": 4013,
+"value": "Pumpa"
+},
+{
+"id": 3784,
+"value": "Ostalo"
+}
+],
+"naziv": "Ručna podna pumpa Tolsentools"
+},
+"37454": {
+"category_id": 813,
+"attributes": [],
+"naziv": "Kuglasta brava od satiniranog nerđajućeg čelika – unutrašnja vrata"
+},
+"37463": {
+"category_id": 1126,
+"attributes": [
+{
+"id": 7553,
+"value": "Ostali alati"
+}
+],
+"naziv": "Ručna blanja 235x44mm"
+},
+"1286": {
+"category_id": 1935,
+"attributes": [
+{
+"id": 4217,
+"value": "Mehanička"
+},
+{
+"id": 4218,
+"value": "Ručna"
+}
+],
+"naziv": "Ger sa testerom set"
+},
+"683": {
+"category_id": 1837,
+"attributes": [
+{
+"id": 7655,
+"value": "Ključevi"
+}
+],
+"naziv": "Ključ kombinovani Tolsen / 32mm"
+},
+"581": {
+"category_id": 2091,
+"attributes": [],
+"naziv": "Kliješta vodoinstalaterska 90° / 40 MM"
+},
+"46799": {
+"category_id": 1166,
+"attributes": [],
+"naziv": "Kolageni ovitak KOKO – 25 komada / R 40 - 0,50m"
+},
+"1284": {
+"category_id": 1935,
+"attributes": [
+{
+"id": 4217,
+"value": "Mehanička"
+},
+{
+"id": 4218,
+"value": "Ručna"
+}
+],
+"naziv": "Testera za metal TPR ručka"
+},
+"35700": {
+"category_id": 1103,
+"attributes": [],
+"naziv": "Teleskopska drška 1.2M-2.4M Tolsen"
+},
+"28246": {
+"category_id": 1103,
+"attributes": [],
+"naziv": "Plastični stup Classic 5/1"
+},
+"28060": {
+"category_id": 2537,
+"attributes": [],
+"naziv": "Set magneta za zavarivanje 6/1"
+},
+"26793": {
+"category_id": 2137,
+"attributes": [
+{
+"id": 7421,
+"value": "Ostalo"
+}
+],
+"naziv": "Set četki za bušilicu 3 komada"
+},
+"14846": {
+"category_id": 773,
+"attributes": [],
+"naziv": "Solarna žarulja Premium sa daljinskim upravljačem / L – 16x16 cm -120 led"
+},
+"10682": {
+"category_id": 1543,
+"attributes": [],
+"naziv": "Set za popravak kože"
+},
+"2815": {
+"category_id": 256,
+"attributes": [],
+"naziv": "Set za popravak displeja"
+},
+"617": {
+"category_id": 1944,
+"attributes": [
+{
+"id": 7663,
+"value": "Stolarska"
+}
+],
+"naziv": "Stega F Tolsen / 120x300 MM"
+},
+"44956": {
+"category_id": 725,
+"attributes": [],
+"naziv": "Vangla ovalna 45L"
+},
+"1188": {
+"category_id": 1951,
+"attributes": [
+{
+"id": 4328,
+"value": "Ostalo"
+}
+],
+"naziv": "Kliješta za elektrodu"
+},
+"35688": {
+"category_id": 803,
+"attributes": [],
+"naziv": "Makaze za travu Tolsen 340mm"
+},
+"26752": {
+"category_id": 1837,
+"attributes": [
+{
+"id": 7655,
+"value": "Ključevi"
+}
+],
+"naziv": "Ključ za filter ulja podešavajući"
+},
+"14840": {
+"category_id": 769,
+"attributes": [],
+"naziv": "Led lampa sa senzorom 17 LED"
+},
+"11909": {
+"category_id": 771,
+"attributes": [
+{
+"id": 7517,
+"value": "Vrtna rasvjeta"
+}
+],
+"naziv": "Vrtna lampa solarna plamen"
+},
+"1492": {
+"category_id": 1717,
+"attributes": [],
+"naziv": "Sajla za čišćenje odvoda / 9 mm 5 M"
+},
+"1428": {
+"category_id": 1126,
+"attributes": [
+{
+"id": 7553,
+"value": "Čekići"
+}
+],
+"naziv": "Čekić macola Tolsen / 1kg"
+},
+"567": {
+"category_id": 2091,
+"attributes": [],
+"naziv": "Makaze za armaturu / 300 MM"
+},
+"682": {
+"category_id": 1837,
+"attributes": [
+{
+"id": 7655,
+"value": "Ključevi"
+}
+],
+"naziv": "Ključ kombinovani Tolsen / 30mm"
+},
+"46381": {
+"category_id": 809,
+"attributes": [],
+"naziv": "Mrežica za čišćenje bazena LeafMaster"
+},
+"46326": {
+"category_id": 811,
+"attributes": [],
+"naziv": "Solarni pokrivač za bazen bubble 400um"
+},
+"45698": {
+"category_id": 2471,
+"attributes": [
+{
+"id": 6752,
+"value": "Koferi"
+}
+],
+"naziv": "Auto kofer za gepek / S 30x30x30 cm"
+},
+"28944": {
+"category_id": 792,
+"attributes": [
+{
+"id": 6776,
+"value": "Osvježivači zraka"
+}
+],
+"naziv": "Difuzer – osvježivač za auto"
+},
+"27833": {
+"category_id": 790,
+"attributes": [],
+"naziv": "Sklopiva kanta za vodu / 10L"
+},
+"17804": {
+"category_id": 773,
+"attributes": [],
+"naziv": "Solarna ulična lampa sa daljinskim upravljačem 150 COB"
+},
+"11894": {
+"category_id": 771,
+"attributes": [
+{
+"id": 7517,
+"value": "Vrtna rasvjeta"
+}
+],
+"naziv": "Vrtna solarna lampa viseća – efekat plamena"
+},
+"10755": {
+"category_id": 1126,
+"attributes": [
+{
+"id": 7553,
+"value": "Sjekire"
+}
+],
+"naziv": "Sjekira sa drvenom drškom"
+},
+"10291": {
+"category_id": 802,
+"attributes": [],
+"naziv": "Magična multifunkcionalna prskalica EZ Jet"
+},
+"10286": {
+"category_id": 802,
+"attributes": [],
+"naziv": "Šmrk za crijevo sa cijevi"
+},
+"2774": {
+"category_id": 664,
+"attributes": [],
+"naziv": "Hranilica / 2"
+},
+"44982": {
+"category_id": 1543,
+"attributes": [],
+"naziv": "Kantica za ulje 500ml Tolsen"
+},
+"686": {
+"category_id": 1837,
+"attributes": [
+{
+"id": 7655,
+"value": "Ključevi"
+}
+],
+"naziv": "Ključ krstasti za točkove"
+},
+"565": {
+"category_id": 769,
+"attributes": [],
+"naziv": "Radna lampa LED"
+},
+"341": {
+"category_id": 2091,
+"attributes": [],
+"naziv": "Kliješta vodoinstalaterska industrial"
+},
+"245": {
+"category_id": 1920,
+"attributes": [
+{
+"id": 7487,
+"value": "39"
+},
+{
+"id": 7488,
+"value": "Čizme"
+}
+],
+"naziv": "Čizma kratka Simplex",
+"naziv_varijanti": "Dostupne veličine"
+},
+"34": {
+"category_id": 2492,
+"attributes": [
+{
+"id": 6784,
+"value": "Za trimere"
+},
+{
+"id": 7683,
+"value": "Ostalo"
+}
+],
+"naziv": "Starter paljenja trimera Easy start"
+},
+"46074": {
+"category_id": 1097,
+"attributes": [],
+"naziv": "Sredstvo za čišćenje ruku 1000ml Kerbl"
+},
+"35682": {
+"category_id": 2033,
+"attributes": [],
+"naziv": "Čakija multifunkcionalna 15u1 Tolsen tools"
+},
+"37491": {
+"category_id": 1103,
+"attributes": [],
+"naziv": "Ručna testera za drvo sa futrolom Tolsentools"
+},
+"37500": {
+"category_id": 2533,
+"attributes": [],
+"naziv": "Set preciznih odvijača 8/1 Tools Expert"
+},
+"46010": {
+"category_id": 1126,
+"attributes": [
+{
+"id": 7553,
+"value": "Testere"
+}
+],
+"naziv": "Ručna pila 760mm Tolsentools"
+},
+"35697": {
+"category_id": 803,
+"attributes": [],
+"naziv": "Škare za orezivanje Tolsen 8"
+},
+"35694": {
+"category_id": 803,
+"attributes": [],
+"naziv": "Škare za orezivanje Industrial Tolsen 215mm"
+},
+"45672": {
+"category_id": 695,
+"attributes": [],
+"naziv": "Hranilica za glodavce 2u1 Pawise"
+},
+"45670": {
+"category_id": 695,
+"attributes": [],
+"naziv": "Kolut dispenzer za glodavce Pawise"
+},
+"24296": {
+"category_id": 678,
+"attributes": [],
+"naziv": "Gnijezdo za mačke Honey Cave"
+},
+"14845": {
+"category_id": 773,
+"attributes": [],
+"naziv": "Solarna žarulja Premium sa daljinskim upravljačem / M – 13x13 cm -60 led"
+},
+"10622": {
+"category_id": 790,
+"attributes": [],
+"naziv": "Kanta Kerbl 12 L"
+},
+"10534": {
+"category_id": 1237,
+"attributes": [],
+"naziv": "Lampa džepna"
+},
+"2805": {
+"category_id": 868,
+"attributes": [],
+"naziv": "Ljepilo SpeedyFix -7 sekundi za sve vrste popravaka"
+},
+"2535": {
+"category_id": 802,
+"attributes": [],
+"naziv": "Šmrk za crijevo Mighty Blaster"
+},
+"2396": {
+"category_id": 1237,
+"attributes": [],
+"naziv": "Led baterijska lampa SWAT"
+},
+"694": {
+"category_id": 731,
+"attributes": [
+{
+"id": 7495,
+"value": "Ostalo"
+},
+{
+"id": 7496,
+"value": "Za kuhanje"
+}
+],
+"naziv": "Super rezač 6u1"
+},
+"644": {
+"category_id": 1837,
+"attributes": [
+{
+"id": 7655,
+"value": "Ključevi"
+}
+],
+"naziv": "Ključ podesivi"
+},
+"595": {
+"category_id": 1237,
+"attributes": [],
+"naziv": "Lampa ručna 21 LED"
+},
+"373": {
+"category_id": 802,
+"attributes": [],
+"naziv": "Magično crijevo za vodu / 15m"
+},
+"46379": {
+"category_id": 809,
+"attributes": [],
+"naziv": "Mrežica za čišćenje bazena AquaSkim"
+},
+"45478": {
+"category_id": 1103,
+"attributes": [],
+"naziv": "Makaze za ruže vrtne Simplex"
+},
+"28725": {
+"category_id": 679,
+"attributes": [],
+"naziv": "Četka za mačke KerblPet"
+},
+"17792": {
+"category_id": 773,
+"attributes": [],
+"naziv": "Vrtna solarna lampa baklja"
+},
+"11877": {
+"category_id": 773,
+"attributes": [],
+"naziv": "Solarna žarulja sa daljinskim upravljačem"
+},
+"1545": {
+"category_id": 813,
+"attributes": [],
+"naziv": "Katanac kromirani / 40 mm"
+},
+"1201": {
+"category_id": 1949,
+"attributes": [
+{
+"id": 4312,
+"value": "Ostalo"
+}
+],
+"naziv": "Maska zaštitna za varenje"
+},
+"1159": {
+"category_id": 1543,
+"attributes": [],
+"naziv": "Lemilica 220-240V"
+},
+"432": {
+"category_id": 803,
+"attributes": [],
+"naziv": "Polijevača / 12L"
+},
+"426": {
+"category_id": 746,
+"attributes": [
+{
+"id": 7709,
+"value": "Saksija"
+}
+],
+"naziv": "Saksija Venezia sa podmetačom / 45"
+},
+"325": {
+"category_id": 2091,
+"attributes": [],
+"naziv": "Kliješta vodoinstalaterska Tolsen"
+},
+"681": {
+"category_id": 1837,
+"attributes": [
+{
+"id": 7655,
+"value": "Ključevi"
+}
+],
+"naziv": "Ključ kombinovani Tolsen / 29mm"
+},
+"46383": {
+"category_id": 811,
+"attributes": [],
+"naziv": "Mrežica za čišćenje bazena Wide"
+},
+"37431": {
+"category_id": 1103,
+"attributes": [],
+"naziv": "Lopata Tolsen 27x27cm"
+},
+"36128": {
+"category_id": 656,
+"attributes": [],
+"naziv": "Češagija spiralna Covalliero 2K"
+},
+"45668": {
+"category_id": 695,
+"attributes": [],
+"naziv": "Točak za hrčka 14cm"
+},
+"45211": {
+"category_id": 799,
+"attributes": [
+{
+"id": 7462,
+"value": "Ostalo"
+}
+],
+"naziv": "Viseća ležaljka za ljuljanje / 240x100 cm"
+},
+"17850": {
+"category_id": 810,
+"attributes": [],
+"naziv": "Vodootporna lampa za bazene sa daljinskim upravljačem"
+},
+"14695": {
+"category_id": 769,
+"attributes": [],
+"naziv": "Set svjetiljki COB sa daljinskim upravljačem 3/1"
+},
+"10610": {
+"category_id": 1717,
+"attributes": [],
+"naziv": "Pročišćivač vode za česmu"
+},
+"2116": {
+"category_id": 1272,
+"attributes": [],
+"naziv": "Lampa Krypton"
+},
+"1224": {
+"category_id": 1187,
+"attributes": [
+{
+"id": 4013,
+"value": "Pumpa"
+},
+{
+"id": 3784,
+"value": "Ostalo"
+}
+],
+"naziv": "Pumpa ručna"
+},
+"431": {
+"category_id": 803,
+"attributes": [],
+"naziv": "Polijevača / 9L"
+},
+"405": {
+"category_id": 746,
+"attributes": [
+{
+"id": 7709,
+"value": "Saksija"
+}
+],
+"naziv": "Saksija Opera Cloe braon / 30"
+},
+"400": {
+"category_id": 746,
+"attributes": [
+{
+"id": 7709,
+"value": "Saksija"
+}
+],
+"naziv": "Saksija Opera Cloe bijela / 30"
+},
+"327": {
+"category_id": 2091,
+"attributes": [],
+"naziv": "Kliješta sječice Industrial"
+},
+"40": {
+"category_id": 2492,
+"attributes": [
+{
+"id": 6784,
+"value": "Za trimere"
+},
+{
+"id": 7683,
+"value": "Ostalo"
+}
+],
+"naziv": "Ručka sa sajlom"
+},
+"45558": {
+"category_id": 732,
+"attributes": [],
+"naziv": "Organizer za frižider / 5L"
+},
+"680": {
+"category_id": 1837,
+"attributes": [
+{
+"id": 7655,
+"value": "Ključevi"
+}
+],
+"naziv": "Ključ kombinovani Tolsen / 28mm"
+},
+"674": {
+"category_id": 1837,
+"attributes": [
+{
+"id": 7655,
+"value": "Ključevi"
+}
+],
+"naziv": "Ključ kombinovani Tolsen / 27mm"
+},
+"46199": {
+"category_id": 656,
+"attributes": [],
+"naziv": "Boca za tele 2L Happy Calf"
+},
+"35780": {
+"category_id": 2090,
+"attributes": [
+{
+"id": 5106,
+"value": "Traka/Rolna"
+}
+],
+"naziv": "Metar Industrial Tolsen / 8M"
+},
+"15120": {
+"category_id": 2534,
+"attributes": [
+{
+"id": 6852,
+"value": "Ostalo"
+}
+],
+"naziv": "Autofuter / 1/2"
+},
+"11556": {
+"category_id": 700,
+"attributes": [],
+"naziv": "Pojilica za kuniće De Luxe / 1100ml"
+},
+"2438": {
+"category_id": 1104,
+"attributes": [],
+"naziv": "Kleme"
+},
+"2771": {
+"category_id": 767,
+"attributes": [],
+"naziv": "Sijalica transparent / 250 W"
+},
+"1092": {
+"category_id": 679,
+"attributes": [],
+"naziv": "Četka za mačke premium"
+},
+"672": {
+"category_id": 1837,
+"attributes": [
+{
+"id": 7655,
+"value": "Ključevi"
+}
+],
+"naziv": "Ključ kombinovani Tolsen / 25mm"
+},
+"673": {
+"category_id": 1837,
+"attributes": [
+{
+"id": 7655,
+"value": "Ključevi"
+}
+],
+"naziv": "Ključ kombinovani Tolsen / 26mm"
+},
+"639": {
+"category_id": 1272,
+"attributes": [],
+"naziv": "Led lampa solarna kamp"
+},
+"580": {
+"category_id": 1237,
+"attributes": [],
+"naziv": "Baterijska lampa ručna"
+},
+"26605": {
+"category_id": 2091,
+"attributes": [],
+"naziv": "Kliješta armiračka industrial / 250 MM"
+},
+"430": {
+"category_id": 803,
+"attributes": [],
+"naziv": "Polijevača / 6L"
+},
+"326": {
+"category_id": 2091,
+"attributes": [],
+"naziv": "Kliješta kombinovana Industrial"
+},
+"46076": {
+"category_id": 793,
+"attributes": [],
+"naziv": "Sredstvo za čišćenje ruku 500ml Kerbl"
+},
+"598": {
+"category_id": 2091,
+"attributes": [],
+"naziv": "Kliješta sječice čeone"
+},
+"46389": {
+"category_id": 809,
+"attributes": [],
+"naziv": "Četka za čišćenje bazena / XL"
+},
+"10532": {
+"category_id": 769,
+"attributes": [],
+"naziv": "Radna lampa Led mreža"
+},
+"2770": {
+"category_id": 767,
+"attributes": [],
+"naziv": "Sijalica transparent / 150 W"
+},
+"1524": {
+"category_id": 1126,
+"attributes": [
+{
+"id": 7553,
+"value": "Ostali alati"
+}
+],
+"naziv": "Četka za farbanje / 4"
+},
+"1253": {
+"category_id": 1837,
+"attributes": [
+{
+"id": 7655,
+"value": "Ostalo"
+}
+],
+"naziv": "Set bitova PH"
+},
+"599": {
+"category_id": 1237,
+"attributes": [],
+"naziv": "Radna lampa 37 led"
+},
+"597": {
+"category_id": 1237,
+"attributes": [],
+"naziv": "Radna lampa mreža"
+},
+"526": {
+"category_id": 2091,
+"attributes": [],
+"naziv": "Kliješta armiračka industrial / 230 MM"
+},
+"417": {
+"category_id": 746,
+"attributes": [
+{
+"id": 7709,
+"value": "Saksija"
+}
+],
+"naziv": "Saksija Venezia sa podmetačom / 40"
+},
+"46352": {
+"category_id": 799,
+"attributes": [
+{
+"id": 7462,
+"value": "Ostalo"
+}
+],
+"naziv": "Viseća ljuljačka 260x130cm Adventure"
+},
+"46012": {
+"category_id": 1543,
+"attributes": [],
+"naziv": "Set valjak sa posudom 3u1 Tolsen"
+},
+"35464": {
+"category_id": 750,
+"attributes": [],
+"naziv": "Led laser projektor Christmas Theme"
+},
+"45557": {
+"category_id": 732,
+"attributes": [],
+"naziv": "Organizer za frižider / 3L"
+},
+"11982": {
+"category_id": 731,
+"attributes": [
+{
+"id": 7495,
+"value": "Ručni pribor"
+},
+{
+"id": 7496,
+"value": "Za kuhanje"
+}
+],
+"naziv": "Oštrač noževa bavarski"
+},
+"1265": {
+"category_id": 1126,
+"attributes": [
+{
+"id": 7553,
+"value": "Čekići"
+}
+],
+"naziv": "Čekić gumeni Tolsen"
+},
+"1479": {
+"category_id": 1126,
+"attributes": [
+{
+"id": 7553,
+"value": "Ostali alati"
+}
+],
+"naziv": "Produžetak za valjak / 3m"
+},
+"19": {
+"category_id": 2492,
+"attributes": [
+{
+"id": 6784,
+"value": "Za trimere"
+},
+{
+"id": 7683,
+"value": "Glava za trimere"
+}
+],
+"naziv": "Glava za trimer Garden Load & Go zelena"
+},
+"15138": {
+"category_id": 1953,
+"attributes": [
+{
+"id": 4675,
+"value": "Za željezo"
+},
+{
+"id": 4676,
+"value": "151"
+},
+{
+"id": 4677,
+"value": "12.5"
+}
+],
+"naziv": "Borer za metal HSS / 12.5x151 mm"
+},
+"15139": {
+"category_id": 1953,
+"attributes": [
+{
+"id": 4675,
+"value": "Za željezo"
+},
+{
+"id": 4676,
+"value": "151"
+},
+{
+"id": 4677,
+"value": "13"
+}
+],
+"naziv": "Borer za metal HSS / 13x151 mm"
+},
+"46203": {
+"category_id": 656,
+"attributes": [],
+"naziv": "Boca za tele 1L QuickFeed"
+},
+"27893": {
+"category_id": 1543,
+"attributes": [],
+"naziv": "Alat za popravak vodovodnih instalacija Stool"
+},
+"24004": {
+"category_id": 769,
+"attributes": [],
+"naziv": "Led panel ugradbeni 5W 4000K – sivi"
+},
+"11709": {
+"category_id": 656,
+"attributes": [],
+"naziv": "VetGel"
+},
+"10836": {
+"category_id": 1272,
+"attributes": [],
+"naziv": "Kamp lampa na baterije LED Cob"
+},
+"699": {
+"category_id": 838,
+"attributes": [],
+"naziv": "Električni oštrač noževa Swifty Sharp"
+},
+"540": {
+"category_id": 2091,
+"attributes": [],
+"naziv": "Kliješta Grip"
+},
+"15137": {
+"category_id": 1953,
+"attributes": [
+{
+"id": 4675,
+"value": "Za željezo"
+},
+{
+"id": 4676,
+"value": "151"
+},
+{
+"id": 4677,
+"value": "12.0"
+}
+],
+"naziv": "Borer za metal HSS / 12.0 x 151 mm"
+},
+"671": {
+"category_id": 1837,
+"attributes": [
+{
+"id": 7655,
+"value": "Ključevi"
+}
+],
+"naziv": "Ključ kombinovani Tolsen / 24mm"
+},
+"46388": {
+"category_id": 809,
+"attributes": [],
+"naziv": "Četka za čišćenje bazena / L"
+},
+"46349": {
+"category_id": 769,
+"attributes": [],
+"naziv": "LED traka COB / 576 led/m RGB"
+},
+"37497": {
+"category_id": 1543,
+"attributes": [],
+"naziv": "Makaze višenamjenske Industrial"
+},
+"46135": {
+"category_id": 656,
+"attributes": [],
+"naziv": "Četka za konje Junior Kerbl"
+},
+"46132": {
+"category_id": 656,
+"attributes": [],
+"naziv": "Četka pvc za konje Curry Comb WaterLily"
+},
+"46039": {
+"category_id": 790,
+"attributes": [],
+"naziv": "Univerzalna kanta 10L Kerbl"
+},
+"45483": {
+"category_id": 1103,
+"attributes": [],
+"naziv": "Makaze za ruže baštenske Simplex"
+},
+"45210": {
+"category_id": 799,
+"attributes": [
+{
+"id": 7462,
+"value": "Ostalo"
+}
+],
+"naziv": "Viseća ležaljka za ljuljanje / 240x80 cm"
+},
+"27840": {
+"category_id": 1543,
+"attributes": [],
+"naziv": "Sakupljač prašine iz bušilice"
+},
+"15119": {
+"category_id": 2534,
+"attributes": [
+{
+"id": 6852,
+"value": "Ostalo"
+}
+],
+"naziv": "Autofuter / 3/8"
+},
+"15053": {
+"category_id": 2091,
+"attributes": [],
+"naziv": "Makaze za armaturu 200 mm"
+},
+"26553": {
+"category_id": 813,
+"attributes": [],
+"naziv": "Katanac metalni / 63 mm"
+},
+"1544": {
+"category_id": 813,
+"attributes": [],
+"naziv": "Katanac kromirani / 30 mm"
+},
+"1245": {
+"category_id": 1543,
+"attributes": [],
+"naziv": "Držak trake + 1 traka"
+},
+"1202": {
+"category_id": 1916,
+"attributes": [],
+"naziv": "Zaštitne slušalice"
+},
+"622": {
+"category_id": 769,
+"attributes": [],
+"naziv": "Radna lampa Led-cob"
+},
+"621": {
+"category_id": 1944,
+"attributes": [
+{
+"id": 7663,
+"value": "Ostalo"
+}
+],
+"naziv": "Stega automatska Tolsen / 300 MM - 12`"
+},
+"596": {
+"category_id": 769,
+"attributes": [],
+"naziv": "Radna lampa LED Cob krug"
+},
+"560": {
+"category_id": 2091,
+"attributes": [],
+"naziv": "Kliješta za izradu rupa"
+},
+"533": {
+"category_id": 2091,
+"attributes": [],
+"naziv": "Kliješta stolarska Industrial / 180 MM"
+},
+"525": {
+"category_id": 2091,
+"attributes": [],
+"naziv": "Kliješta armiračka industrial / 200 MM"
+},
+"409": {
+"category_id": 746,
+"attributes": [
+{
+"id": 7709,
+"value": "Saksija"
+}
+],
+"naziv": "Saksija Opera Cloe zelena / 25"
+},
+"404": {
+"category_id": 746,
+"attributes": [
+{
+"id": 7709,
+"value": "Saksija"
+}
+],
+"naziv": "Saksija Opera Cloe braon / 25"
+},
+"399": {
+"category_id": 746,
+"attributes": [
+{
+"id": 7709,
+"value": "Saksija"
+}
+],
+"naziv": "Saksija Opera Cloe bijela / 25"
+},
+"340": {
+"category_id": 2091,
+"attributes": [],
+"naziv": "Kliješta špicasta industrial / 180 mm"
+},
+"320": {
+"category_id": 2091,
+"attributes": [],
+"naziv": "Kliješta kombinovana Tolsen / 180 MM"
+},
+"30": {
+"category_id": 803,
+"attributes": [],
+"naziv": "Vizir Simplex"
+},
+"1364": {
+"category_id": 769,
+"attributes": [],
+"naziv": "Lampa za glavu 21 led"
+},
+"44985": {
+"category_id": 1126,
+"attributes": [
+{
+"id": 7553,
+"value": "Ostali alati"
+}
+],
+"naziv": "Špaga označavajuća sa kredom set 3u1"
+},
+"15136": {
+"category_id": 1953,
+"attributes": [
+{
+"id": 4675,
+"value": "Za željezo"
+},
+{
+"id": 4676,
+"value": "142"
+},
+{
+"id": 4677,
+"value": "11.5"
+}
+],
+"naziv": "Borer za metal HSS / 11.5x142 mm"
+},
+"10551": {
+"category_id": 767,
+"attributes": [],
+"naziv": "Retro sijalica / 8W"
+},
+"1517": {
+"category_id": 1126,
+"attributes": [
+{
+"id": 7553,
+"value": "Čekići"
+}
+],
+"naziv": "Čekić mašinski / 500 gr"
+},
+"616": {
+"category_id": 1944,
+"attributes": [
+{
+"id": 7663,
+"value": "Stolarska"
+}
+],
+"naziv": "Stega F Tolsen / 50x250 MM"
+},
+"22": {
+"category_id": 2492,
+"attributes": [
+{
+"id": 6784,
+"value": "Za trimere"
+},
+{
+"id": 7683,
+"value": "Glava za trimere"
+}
+],
+"naziv": "Glava za trimer Mini plava"
+},
+"46387": {
+"category_id": 809,
+"attributes": [],
+"naziv": "Četka za čišćenje bazena / M"
+},
+"45253": {
+"category_id": 656,
+"attributes": [],
+"naziv": "Mazima Premium – Premix za veću proizvodnju mlijeka / 1 kg"
+},
+"18005": {
+"category_id": 771,
+"attributes": [
+{
+"id": 7517,
+"value": "Vrtna rasvjeta"
+}
+],
+"naziv": "Vrtna solarna lampa Gold"
+},
+"17807": {
+"category_id": 773,
+"attributes": [],
+"naziv": "Solarna ulična lampa Mini New"
+},
+"14931": {
+"category_id": 1376,
+"attributes": [],
+"naziv": "Magnetni pojas za vrat"
+},
+"11883": {
+"category_id": 773,
+"attributes": [],
+"naziv": "Solarna tegla Delfin"
+},
+"11692": {
+"category_id": 1543,
+"attributes": [],
+"naziv": "Lijevak / 35cm"
+},
+"10598": {
+"category_id": 2632,
+"attributes": [],
+"naziv": "Flex Tape – gumirana traka"
+},
+"10148": {
+"category_id": 2492,
+"attributes": [
+{
+"id": 6784,
+"value": "Za trimere"
+},
+{
+"id": 7683,
+"value": "Ostalo"
+}
+],
+"naziv": "Klip i karike motornog trimera"
+},
+"1345": {
+"category_id": 813,
+"attributes": [],
+"naziv": "Sajla za bicikl"
+},
+"642": {
+"category_id": 773,
+"attributes": [],
+"naziv": "Led lampa solarna flaša"
+},
+"624": {
+"category_id": 771,
+"attributes": [
+{
+"id": 7517,
+"value": "Vrtna rasvjeta"
+}
+],
+"naziv": "Vrtna lampa solarna Sunshard"
+},
+"532": {
+"category_id": 2091,
+"attributes": [],
+"naziv": "Kliješta stolarska Industrial / 160 MM"
+},
+"323": {
+"category_id": 2091,
+"attributes": [],
+"naziv": "Kliješta špicasta Tolsen"
+},
+"322": {
+"category_id": 2091,
+"attributes": [],
+"naziv": "Kliješta špicasta zakrivljena Tolsen"
+},
+"321": {
+"category_id": 2091,
+"attributes": [],
+"naziv": "Kliješta sječice Tolsen"
+},
+"670": {
+"category_id": 1837,
+"attributes": [
+{
+"id": 7655,
+"value": "Ključevi"
+}
+],
+"naziv": "Ključ kombinovani Tolsen / 23mm"
+},
+"629": {
+"category_id": 771,
+"attributes": [
+{
+"id": 7517,
+"value": "Vrtna rasvjeta"
+}
+],
+"naziv": "Vrtna lampa solarna Mozaik"
+},
+"15135": {
+"category_id": 1953,
+"attributes": [
+{
+"id": 4675,
+"value": "Za željezo"
+},
+{
+"id": 4676,
+"value": "142"
+},
+{
+"id": 4677,
+"value": "11.0"
+}
+],
+"naziv": "Borer za metal HSS / 11.0x142 mm"
+},
+"46149": {
+"category_id": 656,
+"attributes": [],
+"naziv": "Četka za konje Covalliero 2K 17 cm"
+},
+"11555": {
+"category_id": 700,
+"attributes": [],
+"naziv": "Pojilica za kuniće De Luxe / 600ml"
+},
+"2479": {
+"category_id": 1103,
+"attributes": [],
+"naziv": "Okrugli izolator univerzalni 25/1"
+},
+"44998": {
+"category_id": 1103,
+"attributes": [],
+"naziv": "Lopatica pvc Kerbl 2000g"
+},
+"1507": {
+"category_id": 2652,
+"attributes": [
+{
+"id": 7008,
+"value": "PVC"
+}
+],
+"naziv": "Plastične vezice / 4.8×300 mm"
+},
+"620": {
+"category_id": 1944,
+"attributes": [
+{
+"id": 7663,
+"value": "Ostalo"
+}
+],
+"naziv": "Stega automatska Tolsen / 150 MM - 6`"
+},
+"615": {
+"category_id": 1944,
+"attributes": [
+{
+"id": 7663,
+"value": "Stolarska"
+}
+],
+"naziv": "Stega F Tolsen / 50x150 MM"
+},
+"324": {
+"category_id": 2091,
+"attributes": [],
+"naziv": "Kliješta za skidanje izolacije"
+},
+"319": {
+"category_id": 2091,
+"attributes": [],
+"naziv": "Kliješta kombinovana Tolsen / 160 MM"
+},
+"45604": {
+"category_id": 370,
+"attributes": [],
+"naziv": "Točak okretni Tolsen / 100mm 100kg"
+},
+"45107": {
+"category_id": 881,
+"attributes": [
+{
+"id": 6974,
+"value": "Vanjska ograda"
+}
+],
+"naziv": "Mreža žičana 100cm / 2.5x2.5x0.38mm x 1M"
+},
+"17856": {
+"category_id": 773,
+"attributes": [],
+"naziv": "Solarna lampa za zidnu ogradu"
+},
+"17201": {
+"category_id": 2652,
+"attributes": [
+{
+"id": 7008,
+"value": "PVC"
+}
+],
+"naziv": "Plastične vezice crne / 4.8x300 mm"
+},
+"14823": {
+"category_id": 731,
+"attributes": [
+{
+"id": 7495,
+"value": "Ostalo"
+},
+{
+"id": 7496,
+"value": "Za kuhanje"
+}
+],
+"naziv": "Sito / #22"
+},
+"14824": {
+"category_id": 731,
+"attributes": [
+{
+"id": 7495,
+"value": "Ostalo"
+},
+{
+"id": 7496,
+"value": "Za kuhanje"
+}
+],
+"naziv": "Sito / #32"
+},
+"10557": {
+"category_id": 767,
+"attributes": [],
+"naziv": "LED sijalica duga / 12W"
+},
+"1346": {
+"category_id": 802,
+"attributes": [],
+"naziv": "Šmrk za vodu sa TPR rukohvatom"
+},
+"1306": {
+"category_id": 2479,
+"attributes": [],
+"naziv": "Mikser SDS"
+},
+"1189": {
+"category_id": 1951,
+"attributes": [
+{
+"id": 4328,
+"value": "Ostalo"
+}
+],
+"naziv": "Štipaljka za masu"
+},
+"416": {
+"category_id": 746,
+"attributes": [
+{
+"id": 7709,
+"value": "Saksija"
+}
+],
+"naziv": "Saksija Venezia sa podmetačom / 35"
+},
+"329": {
+"category_id": 2091,
+"attributes": [],
+"naziv": "Kliješta špicasta industrial / 160 mm"
+},
+"35709": {
+"category_id": 2556,
+"attributes": [],
+"naziv": "Povećalo Tolsen 75mm 4x"
+},
+"1478": {
+"category_id": 1126,
+"attributes": [
+{
+"id": 7553,
+"value": "Ostali alati"
+}
+],
+"naziv": "Produžetak za valjak / 2m"
+},
+"669": {
+"category_id": 1837,
+"attributes": [
+{
+"id": 7655,
+"value": "Ključevi"
+}
+],
+"naziv": "Ključ kombinovani Tolsen / 22mm"
+},
+"1523": {
+"category_id": 1126,
+"attributes": [
+{
+"id": 7553,
+"value": "Ostali alati"
+}
+],
+"naziv": "Četka za farbanje / 3"
+},
+"46354": {
+"category_id": 799,
+"attributes": [
+{
+"id": 7462,
+"value": "Ostalo"
+}
+],
+"naziv": "Viseća ljuljačka Wild Mesh 230×100 cm"
+},
+"1349": {
+"category_id": 1103,
+"attributes": [],
+"naziv": "Vrtna lopatica Tolsen"
+},
+"1543": {
+"category_id": 813,
+"attributes": [],
+"naziv": "Katanac metalni / 50 mm"
+},
+"1432": {
+"category_id": 1126,
+"attributes": [
+{
+"id": 7553,
+"value": "Ostali alati"
+}
+],
+"naziv": "Špic zidarski sa gumom / 16x300 mm"
+},
+"168": {
+"category_id": 803,
+"attributes": [],
+"naziv": "Makaze za ruže crvene"
+},
+"15134": {
+"category_id": 1953,
+"attributes": [
+{
+"id": 4675,
+"value": "Za željezo"
+},
+{
+"id": 4676,
+"value": "133"
+},
+{
+"id": 4677,
+"value": "10.0"
+}
+],
+"naziv": "Borer za metal HSS / 10.0x133 mm"
+},
+"37471": {
+"category_id": 370,
+"attributes": [],
+"naziv": "Plastični klin za keramiku 90mm 100/1"
+},
+"45603": {
+"category_id": 370,
+"attributes": [],
+"naziv": "Točak okretni Tolsen / 75mm 80kg"
+},
+"45601": {
+"category_id": 370,
+"attributes": [],
+"naziv": "Točak fiksni Tolsen / 100mm 100kg"
+},
+"27896": {
+"category_id": 755,
+"attributes": [],
+"naziv": "Ukrasna traka 10mm 50m"
+},
+"27826": {
+"category_id": 773,
+"attributes": [],
+"naziv": "Vrtna lampa solarna Nagano color"
+},
+"26633": {
+"category_id": 2650,
+"attributes": [
+{
+"id": 7005,
+"value": "Ostalo"
+}
+],
+"naziv": "Brusni papir 10/1 / 40"
+},
+"25483": {
+"category_id": 2626,
+"attributes": [
+{
+"id": 6972,
+"value": "Alat za skidanje silikona"
+}
+],
+"naziv": "Strugalica silikona 3u1"
+},
+"17873": {
+"category_id": 771,
+"attributes": [
+{
+"id": 7517,
+"value": "Vrtna rasvjeta"
+}
+],
+"naziv": "Vrtna solarna lampa Luna"
+},
+"10770": {
+"category_id": 1103,
+"attributes": [],
+"naziv": "Brus za kosu"
+},
+"1374": {
+"category_id": 1543,
+"attributes": [],
+"naziv": "Set borera za beton 5 dijelni"
+},
+"1310": {
+"category_id": 1126,
+"attributes": [
+{
+"id": 7553,
+"value": "Čekići"
+}
+],
+"naziv": "Čekić za varioce"
+},
+"1470": {
+"category_id": 1126,
+"attributes": [
+{
+"id": 7553,
+"value": "Ostali alati"
+}
+],
+"naziv": "Valjak komplet bijeli / 9"
+},
+"1472": {
+"category_id": 1126,
+"attributes": [
+{
+"id": 7553,
+"value": "Ostali alati"
+}
+],
+"naziv": "Valjak komplet žuto bijeli / 9"
+},
+"408": {
+"category_id": 746,
+"attributes": [
+{
+"id": 7709,
+"value": "Saksija"
+}
+],
+"naziv": "Saksija Opera Cloe zelena / 20"
+},
+"403": {
+"category_id": 746,
+"attributes": [
+{
+"id": 7709,
+"value": "Saksija"
+}
+],
+"naziv": "Saksija Opera Cloe braon / 20"
+},
+"398": {
+"category_id": 746,
+"attributes": [
+{
+"id": 7709,
+"value": "Saksija"
+}
+],
+"naziv": "Saksija Opera Cloe bijela / 20"
+},
+"37488": {
+"category_id": 2137,
+"attributes": [
+{
+"id": 7421,
+"value": "Ostalo"
+}
+],
+"naziv": "Uložak valjka Tolsen Polyamide 250mm sivi"
+},
+"35706": {
+"category_id": 1949,
+"attributes": [
+{
+"id": 4312,
+"value": "Ostalo"
+}
+],
+"naziv": "Naočale za varenje Tolsen"
+},
+"15133": {
+"category_id": 1953,
+"attributes": [
+{
+"id": 4675,
+"value": "Za željezo"
+},
+{
+"id": 4676,
+"value": "125"
+},
+{
+"id": 4677,
+"value": "9.5"
+}
+],
+"naziv": "Borer za metal HSS / 9.5x 125 mm"
+},
+"667": {
+"category_id": 1837,
+"attributes": [
+{
+"id": 7655,
+"value": "Ključevi"
+}
+],
+"naziv": "Ključ kombinovani Tolsen / 20mm"
+},
+"668": {
+"category_id": 1837,
+"attributes": [
+{
+"id": 7655,
+"value": "Ključevi"
+}
+],
+"naziv": "Ključ kombinovani Tolsen / 21mm"
+},
+"46804": {
+"category_id": 2563,
+"attributes": [
+{
+"id": 6903,
+"value": "Noževi"
+}
+],
+"naziv": "Nož Arcos Nova 100mm"
+},
+"46455": {
+"category_id": 769,
+"attributes": [],
+"naziv": "Ugaoni aluminijski LED profil WP-XD"
+},
+"46450": {
+"category_id": 769,
+"attributes": [],
+"naziv": "Ugaoni aluminijski LED profil 45° WR-JP"
+},
+"46358": {
+"category_id": 809,
+"attributes": [],
+"naziv": "Cijev UPVC 2 inch 63mmx3,8mm"
+},
+"31056": {
+"category_id": 794,
+"attributes": [],
+"naziv": "Sifon za odvode sa zaštitom neugodnih mirisa PP"
+},
+"15023": {
+"category_id": 1727,
+"attributes": [],
+"naziv": "Zaštita od ptica 0,5m"
+},
+"11554": {
+"category_id": 700,
+"attributes": [],
+"naziv": "Pojilica za kuniće De Luxe / 320ml"
+},
+"10556": {
+"category_id": 767,
+"attributes": [],
+"naziv": "LED sijalica duga / 9W"
+},
+"10550": {
+"category_id": 767,
+"attributes": [],
+"naziv": "Retro sijalica / 6W"
+},
+"1303": {
+"category_id": 1125,
+"attributes": [],
+"naziv": "Aluminijska vinkla 10¨/250mm"
+},
+"1516": {
+"category_id": 1126,
+"attributes": [
+{
+"id": 7553,
+"value": "Čekići"
+}
+],
+"naziv": "Čekić mašinski / 200gr"
+},
+"1208": {
+"category_id": 2632,
+"attributes": [],
+"naziv": "Traka armirana siva"
+},
+"658": {
+"category_id": 1837,
+"attributes": [
+{
+"id": 7655,
+"value": "Ključevi"
+}
+],
+"naziv": "Ključ kombinovani Tolsen / 19mm"
+},
+"15132": {
+"category_id": 1953,
+"attributes": [
+{
+"id": 4675,
+"value": "Za željezo"
+},
+{
+"id": 4676,
+"value": "125"
+},
+{
+"id": 4677,
+"value": "9.0"
+}
+],
+"naziv": "Borer za metal HSS / 9.0x125 mm"
+},
+"10545": {
+"category_id": 767,
+"attributes": [],
+"naziv": "LED sijalica / 18W"
+},
+"1433": {
+"category_id": 1126,
+"attributes": [
+{
+"id": 7553,
+"value": "Ostali alati"
+}
+],
+"naziv": "Špic zidarski sa gumom / 16×250 mm"
+},
+"657": {
+"category_id": 1837,
+"attributes": [
+{
+"id": 7655,
+"value": "Ključevi"
+}
+],
+"naziv": "Ključ kombinovani Tolsen / 18mm"
+},
+"46864": {
+"category_id": 809,
+"attributes": [],
+"naziv": "Cijev UPVC 50mmx3,0mm"
+},
+"26634": {
+"category_id": 2650,
+"attributes": [
+{
+"id": 7005,
+"value": "Ostalo"
+}
+],
+"naziv": "Brusni papir 10/1 / 60"
+},
+"26635": {
+"category_id": 2650,
+"attributes": [
+{
+"id": 7005,
+"value": "Ostalo"
+}
+],
+"naziv": "Brusni papir 10/1 / 80"
+},
+"45109": {
+"category_id": 881,
+"attributes": [
+{
+"id": 6974,
+"value": "Vanjska ograda"
+}
+],
+"naziv": "Mreža žičana 100cm / 5.0x5.0x0.38 x 1M"
+},
+"14821": {
+"category_id": 731,
+"attributes": [
+{
+"id": 7495,
+"value": "Ostalo"
+},
+{
+"id": 7496,
+"value": "Za kuhanje"
+}
+],
+"naziv": "Sito / #10"
+},
+"14822": {
+"category_id": 731,
+"attributes": [
+{
+"id": 7495,
+"value": "Ostalo"
+},
+{
+"id": 7496,
+"value": "Za kuhanje"
+}
+],
+"naziv": "Sito / #12"
+},
+"10555": {
+"category_id": 767,
+"attributes": [],
+"naziv": "LED sijalica duga / 7W"
+},
+"10279": {
+"category_id": 802,
+"attributes": [],
+"naziv": "Prskalica za vodu ubodna"
+},
+"2501": {
+"category_id": 1104,
+"attributes": [],
+"naziv": "Ručka za vrata električnog pastira"
+},
+"1542": {
+"category_id": 813,
+"attributes": [],
+"naziv": "Katanac metalni / 38 mm"
+},
+"1522": {
+"category_id": 1126,
+"attributes": [
+{
+"id": 7553,
+"value": "Ostali alati"
+}
+],
+"naziv": "Četka za farbanje / 2.5"
+},
+"1272": {
+"category_id": 731,
+"attributes": [
+{
+"id": 7495,
+"value": "Ručni pribor"
+},
+{
+"id": 7496,
+"value": "Za kuhanje"
+}
+],
+"naziv": "Makaze kuhinjske"
+},
+"1123": {
+"category_id": 2650,
+"attributes": [
+{
+"id": 7005,
+"value": "Za metal"
+}
+],
+"naziv": "List testere za metal"
+},
+"415": {
+"category_id": 746,
+"attributes": [
+{
+"id": 7709,
+"value": "Saksija"
+}
+],
+"naziv": "Saksija Venezia sa podmetačom / 30"
+},
+"52": {
+"category_id": 2492,
+"attributes": [
+{
+"id": 6784,
+"value": "Za trimere"
+},
+{
+"id": 7683,
+"value": "Ostalo"
+}
+],
+"naziv": "Razvodnik zraka trimera"
+},
+"45853": {
+"category_id": 2090,
+"attributes": [
+{
+"id": 5106,
+"value": "Traka/Rolna"
+}
+],
+"naziv": "Metar Industrial Tolsen / 3M"
+},
+"45222": {
+"category_id": 2011,
+"attributes": [
+{
+"id": 4498,
+"value": "Analogni"
+}
+],
+"naziv": "Plastični termometar Kerbl"
+},
+"14906": {
+"category_id": 1841,
+"attributes": [
+{
+"id": 2481,
+"value": "Ostali"
+}
+],
+"naziv": "Utikač 7-polni metalni NM"
+},
+"14854": {
+"category_id": 769,
+"attributes": [],
+"naziv": "Led sijalica sa senzorom 5W"
+},
+"1387": {
+"category_id": 2650,
+"attributes": [
+{
+"id": 7005,
+"value": "Za kamen"
+}
+],
+"naziv": "Ploča rezna za kamen"
+},
+"656": {
+"category_id": 1837,
+"attributes": [
+{
+"id": 7655,
+"value": "Ključevi"
+}
+],
+"naziv": "Ključ kombinovani Tolsen / 17mm"
+},
+"10544": {
+"category_id": 767,
+"attributes": [],
+"naziv": "LED sijalica / 15W"
+},
+"46364": {
+"category_id": 809,
+"attributes": [],
+"naziv": "T spojnica UPVC 2 inch 63mm"
+},
+"46345": {
+"category_id": 769,
+"attributes": [],
+"naziv": "LED traka COB / 296 led/m 3000 K"
+},
+"46346": {
+"category_id": 769,
+"attributes": [],
+"naziv": "LED traka COB / 296 led/m 4000K"
+},
+"46347": {
+"category_id": 769,
+"attributes": [],
+"naziv": "LED traka COB / 296 led/m 6000K"
+},
+"46348": {
+"category_id": 769,
+"attributes": [],
+"naziv": "LED traka COB / 480 led/m 4000K"
+},
+"45600": {
+"category_id": 370,
+"attributes": [],
+"naziv": "Točak fiksni Tolsen / 75mm 80kg"
+},
+"26775": {
+"category_id": 2137,
+"attributes": [
+{
+"id": 7421,
+"value": "Ostalo"
+}
+],
+"naziv": "Set brusnih nastavaka za bušilicu 5/1"
+},
+"26636": {
+"category_id": 2650,
+"attributes": [
+{
+"id": 7005,
+"value": "Ostalo"
+}
+],
+"naziv": "Brusni papir 10/1 / 120"
+},
+"26637": {
+"category_id": 2650,
+"attributes": [
+{
+"id": 7005,
+"value": "Ostalo"
+}
+],
+"naziv": "Brusni papir 10/1 / 220"
+},
+"26638": {
+"category_id": 2650,
+"attributes": [
+{
+"id": 7005,
+"value": "Ostalo"
+}
+],
+"naziv": "Brusni papir 10/1 / 240"
+},
+"17200": {
+"category_id": 2652,
+"attributes": [
+{
+"id": 7008,
+"value": "PVC"
+}
+],
+"naziv": "Plastične vezice crne / 3.6x200mm"
+},
+"14820": {
+"category_id": 731,
+"attributes": [
+{
+"id": 7495,
+"value": "Ostalo"
+},
+{
+"id": 7496,
+"value": "Za kuhanje"
+}
+],
+"naziv": "Sito / #8"
+},
+"12052": {
+"category_id": 2632,
+"attributes": [],
+"naziv": "Traka obostrano ljepljiva / 50mmx10m extra"
+},
+"11553": {
+"category_id": 700,
+"attributes": [],
+"naziv": "Pojilica za kuniće De Luxe / 150ml"
+},
+"10759": {
+"category_id": 2561,
+"attributes": [],
+"naziv": "Skalper aluminijum"
+},
+"10608": {
+"category_id": 838,
+"attributes": [],
+"naziv": "Oštrač noževa"
+},
+"10554": {
+"category_id": 767,
+"attributes": [],
+"naziv": "LED sijalica duga / 5W"
+},
+"10549": {
+"category_id": 767,
+"attributes": [],
+"naziv": "Retro sijalica / 4W"
+},
+"1550": {
+"category_id": 2650,
+"attributes": [
+{
+"id": 7005,
+"value": "Za metal"
+}
+],
+"naziv": "Ploča rezna za metal / 230 mm"
+},
+"1508": {
+"category_id": 2652,
+"attributes": [
+{
+"id": 7008,
+"value": "PVC"
+}
+],
+"naziv": "Plastične vezice / 3.6×200 mm"
+},
+"1537": {
+"category_id": 2632,
+"attributes": [],
+"naziv": "Selotejp traka / 100m"
+},
+"626": {
+"category_id": 773,
+"attributes": [],
+"naziv": "Vrtna lampa solarna Diamant"
+},
+"407": {
+"category_id": 746,
+"attributes": [
+{
+"id": 7709,
+"value": "Saksija"
+}
+],
+"naziv": "Saksija Opera Cloe zelena / 15"
+},
+"402": {
+"category_id": 746,
+"attributes": [
+{
+"id": 7709,
+"value": "Saksija"
+}
+],
+"naziv": "Saksija Opera Cloe braon / 15"
+},
+"397": {
+"category_id": 746,
+"attributes": [
+{
+"id": 7709,
+"value": "Saksija"
+}
+],
+"naziv": "Saksija Opera Cloe bijela / 15"
+},
+"10543": {
+"category_id": 769,
+"attributes": [],
+"naziv": "LED sijalica / 12W"
+},
+"46868": {
+"category_id": 809,
+"attributes": [],
+"naziv": "T spojnica UPVC 50mm"
+},
+"37466": {
+"category_id": 1120,
+"attributes": [],
+"naziv": "Distancer za pločice 100/1"
+},
+"25567": {
+"category_id": 1188,
+"attributes": [],
+"naziv": "Kleme 2/1"
+},
+"23160": {
+"category_id": 679,
+"attributes": [],
+"naziv": "Ogrlica za mačke Curly zelena"
+},
+"23157": {
+"category_id": 679,
+"attributes": [],
+"naziv": "Ogrlica za mačke Curly roza"
+},
+"11691": {
+"category_id": 1543,
+"attributes": [],
+"naziv": "Lijevak / 25cm"
+},
+"11538": {
+"category_id": 679,
+"attributes": [],
+"naziv": "Ogrlica za mačku"
+},
+"2804": {
+"category_id": 370,
+"attributes": [],
+"naziv": "Ljepilo za retrovizore"
+},
+"2799": {
+"category_id": 370,
+"attributes": [],
+"naziv": "Aditiv za hladnjake"
+},
+"26552": {
+"category_id": 813,
+"attributes": [],
+"naziv": "Katanac metalni / 32 mm"
+},
+"1121": {
+"category_id": 731,
+"attributes": [
+{
+"id": 7495,
+"value": "Ručni pribor"
+},
+{
+"id": 7496,
+"value": "Za kuhanje"
+}
+],
+"naziv": "Makaze za domaćinstvo"
+},
+"1094": {
+"category_id": 679,
+"attributes": [],
+"naziv": "Ogrlica za mačku plava"
+},
+"1093": {
+"category_id": 679,
+"attributes": [],
+"naziv": "Ogrlica za mačku crvena"
+},
+"655": {
+"category_id": 1837,
+"attributes": [
+{
+"id": 7655,
+"value": "Ključevi"
+}
+],
+"naziv": "Ključ kombinovani Tolsen / 16mm"
+},
+"522": {
+"category_id": 2091,
+"attributes": [],
+"naziv": "Kliješta kombinovana mini"
+},
+"46014": {
+"category_id": 2632,
+"attributes": [],
+"naziv": "Traka od staklenih vlakana 48mmx45m"
+},
+"1407": {
+"category_id": 1837,
+"attributes": [
+{
+"id": 7655,
+"value": "Ostalo"
+}
+],
+"naziv": "Držač bitova sa magnetom"
+},
+"1521": {
+"category_id": 1126,
+"attributes": [
+{
+"id": 7553,
+"value": "Ostali alati"
+}
+],
+"naziv": "Četka za farbanje / 2"
+},
+"730": {
+"category_id": 2533,
+"attributes": [],
+"naziv": "Odvijač Tolsen / 8.0x150 mm"
+},
+"654": {
+"category_id": 1837,
+"attributes": [
+{
+"id": 7655,
+"value": "Ključevi"
+}
+],
+"naziv": "Ključ kombinovani Tolsen / 15mm"
+},
+"15131": {
+"category_id": 1953,
+"attributes": [
+{
+"id": 4675,
+"value": "Za željezo"
+},
+{
+"id": 4676,
+"value": "117"
+},
+{
+"id": 4677,
+"value": "8.0"
+}
+],
+"naziv": "Borer za metal HSS / 8.0x117 mm"
+},
+"10542": {
+"category_id": 767,
+"attributes": [],
+"naziv": "LED sijalica / 9W"
+},
+"1503": {
+"category_id": 2650,
+"attributes": [
+{
+"id": 7005,
+"value": "Za metal"
+}
+],
+"naziv": "Ploča rezna za metal i čelik / 230 mm"
+},
+"35715": {
+"category_id": 802,
+"attributes": [],
+"naziv": "Razdjelnik Y za vrtno crijevo Tolsen"
+},
+"27966": {
+"category_id": 794,
+"attributes": [],
+"naziv": "Čistač cipela"
+},
+"11552": {
+"category_id": 700,
+"attributes": [],
+"naziv": "Pojilica za kuniće De Luxe / 75ml"
+},
+"1180": {
+"category_id": 1126,
+"attributes": [
+{
+"id": 7553,
+"value": "Ostali alati"
+}
+],
+"naziv": "Stolarska olovka Set 1/12"
+},
+"1163": {
+"category_id": 2137,
+"attributes": [
+{
+"id": 7421,
+"value": "Ostalo"
+}
+],
+"naziv": "Uložak valja žuto bijeli"
+},
+"1116": {
+"category_id": 2561,
+"attributes": [],
+"naziv": "Skalpel aluminijski"
+},
+"414": {
+"category_id": 746,
+"attributes": [
+{
+"id": 7709,
+"value": "Saksija"
+}
+],
+"naziv": "Saksija Venezia sa podmetačom / 26"
+},
+"15130": {
+"category_id": 1953,
+"attributes": [
+{
+"id": 4675,
+"value": "Za željezo"
+},
+{
+"id": 4676,
+"value": "109"
+},
+{
+"id": 4677,
+"value": "7.5"
+}
+],
+"naziv": "Borer za metal HSS / 7.5x109 mm"
+},
+"652": {
+"category_id": 1837,
+"attributes": [
+{
+"id": 7655,
+"value": "Ključevi"
+}
+],
+"naziv": "Ključ kombinovani Tolsen / 13mm"
+},
+"10761": {
+"category_id": 2561,
+"attributes": [],
+"naziv": "Skalper ABS kućište"
+},
+"10541": {
+"category_id": 767,
+"attributes": [],
+"naziv": "LED sijalica / 7W"
+},
+"1541": {
+"category_id": 2632,
+"attributes": [],
+"naziv": "Traka krep / 48mm x 30m"
+},
+"729": {
+"category_id": 2533,
+"attributes": [],
+"naziv": "Odvijač Tolsen / 6.5x150 mm"
+},
+"653": {
+"category_id": 1837,
+"attributes": [
+{
+"id": 7655,
+"value": "Ključevi"
+}
+],
+"naziv": "Ključ kombinovani Tolsen / 14mm"
+},
+"71": {
+"category_id": 2492,
+"attributes": [
+{
+"id": 6784,
+"value": "Za trimere"
+},
+{
+"id": 7683,
+"value": "Najlonske strune"
+}
+],
+"naziv": "Silk za trimer simplex okrugli 15m / 3.0 mm"
+},
+"651": {
+"category_id": 1837,
+"attributes": [
+{
+"id": 7655,
+"value": "Ključevi"
+}
+],
+"naziv": "Ključ kombinovani Tolsen / 12mm"
+},
+"46448": {
+"category_id": 769,
+"attributes": [],
+"naziv": "LED profil aluminijski nadgradni XT-594"
+},
+"46446": {
+"category_id": 769,
+"attributes": [],
+"naziv": "LED profil aluminijski nadgradni XT-407"
+},
+"46374": {
+"category_id": 809,
+"attributes": [],
+"naziv": "Redukcija UPVC 1/2 inch 75mm – 2 inch 63mm"
+},
+"46372": {
+"category_id": 809,
+"attributes": [],
+"naziv": "Čep završni UPVC 2 inch 63mm"
+},
+"46370": {
+"category_id": 809,
+"attributes": [],
+"naziv": "Spojnica ženska UPVC 2inch 63mm"
+},
+"46368": {
+"category_id": 809,
+"attributes": [],
+"naziv": "Spojnica muška UPVC 2 inch 63mm"
+},
+"46366": {
+"category_id": 809,
+"attributes": [],
+"naziv": "Spojnica ravna UPVC 2 inch 63mm"
+},
+"46362": {
+"category_id": 809,
+"attributes": [],
+"naziv": "Koljeno 90° UPVC 2 inch 63 mm"
+},
+"46016": {
+"category_id": 1188,
+"attributes": [],
+"naziv": "Set lijevaka 4u1"
+},
+"31029": {
+"category_id": 1188,
+"attributes": [],
+"naziv": "Lijevak sa produžetkom za kanister"
+},
+"26692": {
+"category_id": 1126,
+"attributes": [
+{
+"id": 7553,
+"value": "Ostali alati"
+}
+],
+"naziv": "Kreda u prahu za obilježavanje"
+},
+"12112": {
+"category_id": 679,
+"attributes": [],
+"naziv": "Ogrlica za mačku srebrena"
+},
+"1369": {
+"category_id": 1188,
+"attributes": [],
+"naziv": "Lijevak s fleksibilnim nastavkom"
+},
+"1367": {
+"category_id": 1543,
+"attributes": [],
+"naziv": "Elastična traka za teret"
+},
+"1520": {
+"category_id": 1126,
+"attributes": [
+{
+"id": 7553,
+"value": "Ostali alati"
+}
+],
+"naziv": "Četka za farbanje / 1.5"
+},
+"1164": {
+"category_id": 1126,
+"attributes": [
+{
+"id": 7553,
+"value": "Ostali alati"
+}
+],
+"naziv": "Posuda za valjak"
+},
+"1095": {
+"category_id": 679,
+"attributes": [],
+"naziv": "Ogrlica za mačku zlatna"
+},
+"649": {
+"category_id": 1837,
+"attributes": [
+{
+"id": 7655,
+"value": "Ključevi"
+}
+],
+"naziv": "Ključ kombinovani Tolsen / 10mm"
+},
+"413": {
+"category_id": 746,
+"attributes": [
+{
+"id": 7709,
+"value": "Saksija"
+}
+],
+"naziv": "Saksija Venezia sa podmetačom / 22"
+},
+"161": {
+"category_id": 1103,
+"attributes": [],
+"naziv": "Vrtne grabljice"
+},
+"160": {
+"category_id": 803,
+"attributes": [],
+"naziv": "Vrtne grablje 3 roga"
+},
+"159": {
+"category_id": 1103,
+"attributes": [],
+"naziv": "Vrtna motičica sa grabljicama"
+},
+"58": {
+"category_id": 2492,
+"attributes": [
+{
+"id": 6784,
+"value": "Za trimere"
+},
+{
+"id": 7683,
+"value": "Najlonske strune"
+}
+],
+"naziv": "Silk za trimer simplex okrugli 15m / 2.7 mm"
+},
+"15129": {
+"category_id": 1953,
+"attributes": [
+{
+"id": 4675,
+"value": "Za željezo"
+},
+{
+"id": 4676,
+"value": "109"
+},
+{
+"id": 4677,
+"value": "7.0"
+}
+],
+"naziv": "Borer za metal HSS / 7.0 x 109 mm"
+},
+"46360": {
+"category_id": 809,
+"attributes": [],
+"naziv": "Koljeno 45° UPVC 2inch 63mm"
+},
+"10619": {
+"category_id": 2011,
+"attributes": [
+{
+"id": 4498,
+"value": "Analogni"
+}
+],
+"naziv": "Termometar drveni"
+},
+"10548": {
+"category_id": 767,
+"attributes": [],
+"naziv": "Retro sijalica / 2W"
+},
+"650": {
+"category_id": 1837,
+"attributes": [
+{
+"id": 7655,
+"value": "Ključevi"
+}
+],
+"naziv": "Ključ kombinovani Tolsen / 11mm"
+},
+"46867": {
+"category_id": 809,
+"attributes": [],
+"naziv": "Koljeno 90° UPVC Ø50 mm za bazene"
+},
+"57": {
+"category_id": 2492,
+"attributes": [
+{
+"id": 6784,
+"value": "Za trimere"
+},
+{
+"id": 7683,
+"value": "Najlonske strune"
+}
+],
+"naziv": "Silk za trimer simplex okrugli 15m / 2.4 mm"
+},
+"10540": {
+"category_id": 767,
+"attributes": [],
+"naziv": "LED sijalica / 5W"
+},
+"1540": {
+"category_id": 2632,
+"attributes": [],
+"naziv": "Traka krep / 36mm x 30m"
+},
+"1305": {
+"category_id": 1126,
+"attributes": [
+{
+"id": 7553,
+"value": "Špatule"
+}
+],
+"naziv": "Špahtla japan set 4 dijelni"
+},
+"46872": {
+"category_id": 809,
+"attributes": [],
+"naziv": "Čep završni UPVC 50mm"
+},
+"46871": {
+"category_id": 809,
+"attributes": [],
+"naziv": "Spojnica ženska UPVC 50mm za bazene"
+},
+"46870": {
+"category_id": 809,
+"attributes": [],
+"naziv": "Spojnica muška UPVC 50mm za bazene"
+},
+"46869": {
+"category_id": 809,
+"attributes": [],
+"naziv": "Spojnica ravna UPVC 50mm"
+},
+"46866": {
+"category_id": 809,
+"attributes": [],
+"naziv": "Koljeno 45° UPVC 50mm"
+},
+"15128": {
+"category_id": 1953,
+"attributes": [
+{
+"id": 4675,
+"value": "Za željezo"
+},
+{
+"id": 4676,
+"value": "101"
+},
+{
+"id": 4677,
+"value": "6.5"
+}
+],
+"naziv": "Borer za metal HSS / 6.5 x 101 mm"
+},
+"12051": {
+"category_id": 2632,
+"attributes": [],
+"naziv": "Traka obostrano ljepljiva / 50mmx10m"
+},
+"1368": {
+"category_id": 2137,
+"attributes": [
+{
+"id": 7421,
+"value": "Ostalo"
+}
+],
+"naziv": "Crijevo za mazalicu"
+},
+"1230": {
+"category_id": 2137,
+"attributes": [
+{
+"id": 7421,
+"value": "Ostalo"
+}
+],
+"naziv": "Patrone za pištolj za vruće lijepljenje"
+},
+"1228": {
+"category_id": 2650,
+"attributes": [
+{
+"id": 7005,
+"value": "Ostalo"
+}
+],
+"naziv": "Lamelirana brusna ploča"
+},
+"1495": {
+"category_id": 2632,
+"attributes": [],
+"naziv": "Selotejp traka / 50m"
+},
+"1469": {
+"category_id": 1126,
+"attributes": [
+{
+"id": 7553,
+"value": "Ostali alati"
+}
+],
+"naziv": "Valjak komplet bijeli / 4"
+},
+"1471": {
+"category_id": 1126,
+"attributes": [
+{
+"id": 7553,
+"value": "Ostali alati"
+}
+],
+"naziv": "Valjak komplet žuto bijeli / 4"
+},
+"728": {
+"category_id": 2533,
+"attributes": [],
+"naziv": "Odvijač Tolsen / 5.5x100 mm"
+},
+"101": {
+"category_id": 1837,
+"attributes": [
+{
+"id": 7655,
+"value": "Ključevi"
+}
+],
+"naziv": "Ključ za svjećice"
+},
+"28": {
+"category_id": 2492,
+"attributes": [
+{
+"id": 6784,
+"value": "Za trimere"
+},
+{
+"id": 7683,
+"value": "Svjećice"
+}
+],
+"naziv": "Svjećica Simplex"
+},
+"56": {
+"category_id": 2492,
+"attributes": [
+{
+"id": 6784,
+"value": "Za trimere"
+},
+{
+"id": 7683,
+"value": "Najlonske strune"
+}
+],
+"naziv": "Silk za trimer simplex okrugli 15m / 2.2 mm"
+},
+"1539": {
+"category_id": 2632,
+"attributes": [],
+"naziv": "Traka krep / 24mm x 30m"
+},
+"1538": {
+"category_id": 2632,
+"attributes": [],
+"naziv": "Traka krep / 18mm x 30m"
+},
+"646": {
+"category_id": 1837,
+"attributes": [
+{
+"id": 7655,
+"value": "Ključevi"
+}
+],
+"naziv": "Ključ kombinovani Tolsen / 6mm"
+},
+"647": {
+"category_id": 1837,
+"attributes": [
+{
+"id": 7655,
+"value": "Ključevi"
+}
+],
+"naziv": "Ključ kombinovani Tolsen / 7mm"
+},
+"648": {
+"category_id": 1837,
+"attributes": [
+{
+"id": 7655,
+"value": "Ključevi"
+}
+],
+"naziv": "Ključ kombinovani Tolsen / 8mm"
+},
+"55": {
+"category_id": 2492,
+"attributes": [
+{
+"id": 6784,
+"value": "Za trimere"
+},
+{
+"id": 7683,
+"value": "Najlonske strune"
+}
+],
+"naziv": "Silk za trimer simplex okrugli 15m / 2.0 mm"
+},
+"1519": {
+"category_id": 1126,
+"attributes": [
+{
+"id": 7553,
+"value": "Ostali alati"
+}
+],
+"naziv": "Četka za farbanje / 1"
+},
+"1162": {
+"category_id": 1126,
+"attributes": [
+{
+"id": 7553,
+"value": "Ostali alati"
+}
+],
+"naziv": "Ručka valjka"
+},
+"46350": {
+"category_id": 769,
+"attributes": [],
+"naziv": "LED traka COB / Utikač 220V za led traku"
+},
+"27945": {
+"category_id": 1120,
+"attributes": [],
+"naziv": "Ljepilo za brtvljenje 12g"
+},
+"11936": {
+"category_id": 802,
+"attributes": [],
+"naziv": "Prskalica za crijevo ½ NMG"
+},
+"11929": {
+"category_id": 802,
+"attributes": [],
+"naziv": "Spojnica brza ¾ TPR NMG"
+},
+"11926": {
+"category_id": 802,
+"attributes": [],
+"naziv": "Spojnica brza ½ TPR NMG"
+},
+"11690": {
+"category_id": 1543,
+"attributes": [],
+"naziv": "Lijevak / 18cm"
+},
+"10767": {
+"category_id": 2561,
+"attributes": [],
+"naziv": "Set nožića za skalpel trapezni"
+},
+"10277": {
+"category_id": 802,
+"attributes": [],
+"naziv": "Šmrk za vodu K57102"
+},
+"1269": {
+"category_id": 2561,
+"attributes": [],
+"naziv": "Skalpel sa metalnim vođicama"
+},
+"1468": {
+"category_id": 1126,
+"attributes": [
+{
+"id": 7553,
+"value": "Špatule"
+}
+],
+"naziv": "Špahtla Tolsen / 100 mm"
+},
+"1118": {
+"category_id": 2561,
+"attributes": [],
+"naziv": "Nožići za skalpel trapezni 10 komada"
+},
+"412": {
+"category_id": 746,
+"attributes": [
+{
+"id": 7709,
+"value": "Saksija"
+}
+],
+"naziv": "Saksija Venezia sa podmetačom / 18"
+},
+"15127": {
+"category_id": 1953,
+"attributes": [
+{
+"id": 4675,
+"value": "Za željezo"
+},
+{
+"id": 4676,
+"value": "93"
+},
+{
+"id": 4677,
+"value": "5.5"
+}
+],
+"naziv": "Borer za metal HSS / 5.5x93 mm"
+},
+"1494": {
+"category_id": 2632,
+"attributes": [],
+"naziv": "Selotejp traka / 30m"
+},
+"12050": {
+"category_id": 2632,
+"attributes": [],
+"naziv": "Traka obostrano ljepljiva / 38mmx10m"
+},
+"1456": {
+"category_id": 1126,
+"attributes": [
+{
+"id": 7553,
+"value": "Špatule"
+}
+],
+"naziv": "Špahtla Tolsen / 80 mm"
+},
+"1302": {
+"category_id": 2027,
+"attributes": [
+{
+"id": 4729,
+"value": "Ostalo"
+}
+],
+"naziv": "Ispitivač napona"
+},
+"15126": {
+"category_id": 1953,
+"attributes": [
+{
+"id": 4675,
+"value": "Za željezo"
+},
+{
+"id": 4676,
+"value": "85"
+},
+{
+"id": 4677,
+"value": "5.0"
+}
+],
+"naziv": "Borer za metal HSS / 5.0x85 mm"
+},
+"727": {
+"category_id": 2533,
+"attributes": [],
+"naziv": "Odvijač Tolsen / 3.0x75 mm"
+},
+"46794": {
+"category_id": 1166,
+"attributes": [],
+"naziv": "Kuka inox za meso / 5x120mm"
+},
+"37494": {
+"category_id": 2561,
+"attributes": [],
+"naziv": "Skalpel Tolsen Expert"
+},
+"35679": {
+"category_id": 1543,
+"attributes": [],
+"naziv": "Strugač Tolsen tools 175mm"
+},
+"12049": {
+"category_id": 2632,
+"attributes": [],
+"naziv": "Traka obostrano ljepljiva / 50mmx5m"
+},
+"1549": {
+"category_id": 2650,
+"attributes": [
+{
+"id": 7005,
+"value": "Za metal"
+}
+],
+"naziv": "Ploča rezna za metal / 115 mm"
+},
+"1455": {
+"category_id": 1126,
+"attributes": [
+{
+"id": 7553,
+"value": "Špatule"
+}
+],
+"naziv": "Špahtla Tolsen / 50 mm"
+},
+"54": {
+"category_id": 2492,
+"attributes": [
+{
+"id": 6784,
+"value": "Za trimere"
+},
+{
+"id": 7683,
+"value": "Najlonske strune"
+}
+],
+"naziv": "Silk za trimer simplex okrugli 15m / 1.6 mm"
+},
+"11923": {
+"category_id": 802,
+"attributes": [],
+"naziv": "Spojnica brza ½ NMG"
+},
+"10763": {
+"category_id": 2561,
+"attributes": [],
+"naziv": "Skalper plastični"
+},
+"15125": {
+"category_id": 1953,
+"attributes": [
+{
+"id": 4675,
+"value": "Za željezo"
+},
+{
+"id": 4676,
+"value": "80"
+},
+{
+"id": 4677,
+"value": "4.5"
+}
+],
+"naziv": "Borer za metal HSS / 4.5x 80 mm"
+},
+"10768": {
+"category_id": 2561,
+"attributes": [],
+"naziv": "Set nožića za skalpel"
+},
+"1244": {
+"category_id": 2561,
+"attributes": [],
+"naziv": "Set nožića za skalpel 10 komada"
+},
+"1454": {
+"category_id": 1126,
+"attributes": [
+{
+"id": 7553,
+"value": "Špatule"
+}
+],
+"naziv": "Špahtla Tolsen / 30 mm"
+},
+"46793": {
+"category_id": 1166,
+"attributes": [],
+"naziv": "Kuka inox za meso / 4x100mm"
+},
+"31547": {
+"category_id": 868,
+"attributes": [],
+"naziv": "Zaštitna folija 4x5m NMGarden"
+},
+"17199": {
+"category_id": 2652,
+"attributes": [
+{
+"id": 7008,
+"value": "PVC"
+}
+],
+"naziv": "Plastične vezice crne / 2.5x100 mm"
+},
+"12048": {
+"category_id": 2632,
+"attributes": [],
+"naziv": "Traka obostrano ljepljiva / 38mmx5m"
+},
+"11933": {
+"category_id": 802,
+"attributes": [],
+"naziv": "Spojnica za slavinu ½ – ¾ NMG"
+},
+"1506": {
+"category_id": 2652,
+"attributes": [
+{
+"id": 7008,
+"value": "PVC"
+}
+],
+"naziv": "Plastične vezice / 2.5x100 mm"
+},
+"1502": {
+"category_id": 2650,
+"attributes": [
+{
+"id": 7005,
+"value": "Za metal"
+}
+],
+"naziv": "Ploča rezna za metal i čelik / 115 mm"
+},
+"1158": {
+"category_id": 2632,
+"attributes": [],
+"naziv": "Traka izolir"
+},
+"15124": {
+"category_id": 1953,
+"attributes": [
+{
+"id": 4675,
+"value": "Za željezo"
+},
+{
+"id": 4676,
+"value": "75"
+},
+{
+"id": 4677,
+"value": "4.0"
+}
+],
+"naziv": "Borer za metal HSS / 4.0 x 75 mm"
+},
+"46792": {
+"category_id": 1166,
+"attributes": [],
+"naziv": "Kuka inox za meso / 3x60 mm"
+},
+"35786": {
+"category_id": 1543,
+"attributes": [],
+"naziv": "Marker trajni Tolsen"
+},
+"15123": {
+"category_id": 1953,
+"attributes": [
+{
+"id": 4675,
+"value": "Za željezo"
+},
+{
+"id": 4676,
+"value": "70"
+},
+{
+"id": 4677,
+"value": "3.5"
+}
+],
+"naziv": "Borer za metal HSS / 3.5x70 mm"
+},
+"1143": {
+"category_id": 1717,
+"attributes": [],
+"naziv": "Teflon traka"
+},
+"35498": {
+"category_id": 656,
+"attributes": [],
+"naziv": "Bočica za sjeme 100ml"
+},
+"15122": {
+"category_id": 1953,
+"attributes": [
+{
+"id": 4675,
+"value": "Za željezo"
+},
+{
+"id": 4676,
+"value": "49"
+},
+{
+"id": 4677,
+"value": "2.00"
+}
+],
+"naziv": "Borer za metal HSS / 2.00x49 mm"
+}
+}
+}
