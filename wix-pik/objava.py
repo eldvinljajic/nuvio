@@ -57,7 +57,7 @@ def objavi(plan,review,CFG,MAX,CR0,only=None,minuta=None):
             f.write('\n## %s UTC: objavljeno i provjereno %d, izlazni kod %d\n\n'%(time.strftime('%H:%M',time.gmtime()),n,rc))
             for woo,lid,t,pr in published: f.write('- %s - %s KM - https://olx.ba/artikal/%s (woo %s)\n'%(t,pr,lid,woo))
     if review:
-        with open(D+('/za-pregled.csv' if not only else '/plan-pregled.csv'),'w',newline='',encoding='utf-8-sig') as f:
+        with open(D+'/odbijeno.csv','w',newline='',encoding='utf-8-sig') as f:
             w=csv.DictWriter(f,['woo','naziv','cijena','razlog','link'],delimiter=';'); w.writeheader(); w.writerows(sorted(review,key=lambda r:-r['cijena']))
     print('KRAJ: objavljeno',n,'rc',rc,'krediti',credits(me() or {})); return rc
 
