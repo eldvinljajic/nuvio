@@ -1961,3 +1961,5 @@
 {"t": "2026-12-24T17:22:58", "woo": 45367, "event": "image_ok", "listing": 82412368, "url": "https://wixshop.ba/wp-content/uploads/2022/11/172513.jpg"}
 {"t": "2026-12-24T17:22:59", "woo": 45367, "event": "publish_response", "listing": 82412368, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
 {"t": "2026-12-24T17:23:00", "woo": 45367, "event": "published_verified", "listing": 82412368}
+{"t": "2026-12-25T08:07:31", "woo": 28786, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 673, "city_id": 8, "country_id": 49, "title": "Deka za psa Stella", "description": "(386 znakova)", "price": 14.0, "sku_number": "WX-28786"}}
+{"t": "2026-12-25T08:07:32", "woo": 28786, "event": "create_rejected", "http": 400, "response": {"limit": "Prekoračili ste limit objave oglasa od 350 po danu!"}}

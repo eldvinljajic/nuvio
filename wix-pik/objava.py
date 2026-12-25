@@ -25,7 +25,7 @@ def objavi(plan,review,CFG,MAX,CR0,only=None,minuta=None):
         woo=job['woo']; ev=[h['event'] for h in H.get(woo,[])]
         if 'create_ok' in ev or 'hold' in ev: continue
         if ev.count('create_sent')>ev.count('create_rejected'): print(woo,'NEPOZNAT ishod kreiranja - ne ponavljam'); continue
-        if 'create_rejected' in ev and any(h['event']=='create_rejected' and h['t'][:10]==TODAY for h in H[woo]): continue
+        if 'create_rejected' in ev and any(h['event']=='create_rejected' and h['t'][:10]==TODAY and 'limit' not in (h.get('response') or {}) for h in H[woo]): continue
         if n>=MAX: break
         if greske>=5: rc=6; break
         if minuta and time.time()-T0>minuta*60: rc=7; break

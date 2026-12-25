@@ -9,3 +9,4 @@ Samo smjer sajt -> PIK (Eldvin, 24.12.2026.); sajt se ne mijenja. Okruženje **W
 - `probna.json`: probna grupa; prvo ide na pregled, pa `--live --only <id...>`.
 - `za-pregled.csv`: nema jednoznačne kategorije ili traži obavezna polja. Ne izmišljati vrijednosti.
 - Još ne radi: usklađivanje cijena i dostupnosti postojećih oglasa.
+- PIK limit je 350 oglasa u **zadnja 24 sata**, ne po kalendarskom danu (25.12. u 9:07 odbijeno nakon 350 objavljenih 24.12. do 18:21). Narednu grupu pokrenuti tek 24 h nakon kraja prethodne.
