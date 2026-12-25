@@ -1,0 +1,160 @@
+[
+ {
+  "woo": 900049,
+  "title": "ATV Quad BestMoto 49 ccm",
+  "price": 1050,
+  "category_id": 2457,
+  "attributes": [
+   {
+    "id": 6719,
+    "value": "2026"
+   },
+   {
+    "id": 6722,
+    "value": "0"
+   },
+   {
+    "id": 6723,
+    "value": "49"
+   },
+   {
+    "id": 6720,
+    "value": "Automatik"
+   }
+  ],
+  "woo_kategorije": [
+   "ATV"
+  ],
+  "parent": 900049,
+  "description": "ATV Quad BestMoto 49 ccm, NOVO, godište 2026.\n\nMali benzinski ATV quad s električnim pokretanjem, LED prednjim svjetlima i disk kočnicama. Boja sa slika: crno-zelena.\n\nTehničke karakteristike:\n\n- Zapremina motora: 49 ccm\n- Pokretanje: električno i ručno (potezno)\n- Akumulator: 12 V / 4 Ah\n- Kočnice: mehaničke disk kočnice naprijed i nazad\n- Amortizeri: opružni\n- Felge: željezne, 6 inča\n- Prijenos: lančani (T8F)\n- Prekidač za hitno gašenje motora\n- Sirena\n- Daljinski upravljač\n- Dimenzije pakovanja: 104 × 57 × 46 cm",
+  "images": [
+   "https://raw.githubusercontent.com/eldvinljajic/nuvio/cc5abaebdd7a6f537b9253fc8560d4308e7ff0f0/keno-pik/viber/slike/49cc-1.jpg",
+   "https://raw.githubusercontent.com/eldvinljajic/nuvio/cc5abaebdd7a6f537b9253fc8560d4308e7ff0f0/keno-pik/viber/slike/49cc-2.jpg",
+   "https://raw.githubusercontent.com/eldvinljajic/nuvio/cc5abaebdd7a6f537b9253fc8560d4308e7ff0f0/keno-pik/viber/slike/49cc-3.jpg",
+   "https://raw.githubusercontent.com/eldvinljajic/nuvio/cc5abaebdd7a6f537b9253fc8560d4308e7ff0f0/keno-pik/viber/slike/49cc-4.jpg",
+   "https://raw.githubusercontent.com/eldvinljajic/nuvio/cc5abaebdd7a6f537b9253fc8560d4308e7ff0f0/keno-pik/viber/slike/49cc-5.jpg",
+   "https://raw.githubusercontent.com/eldvinljajic/nuvio/cc5abaebdd7a6f537b9253fc8560d4308e7ff0f0/keno-pik/viber/slike/49cc-6.jpg"
+  ]
+ },
+ {
+  "woo": 900203,
+  "title": "ATV Quad BestMoto 200 ccm GA203",
+  "price": 4000,
+  "category_id": 2457,
+  "attributes": [
+   {
+    "id": 6719,
+    "value": "2026"
+   },
+   {
+    "id": 6722,
+    "value": "0"
+   },
+   {
+    "id": 6723,
+    "value": "200"
+   },
+   {
+    "id": 6720,
+    "value": "Automatik"
+   },
+   {
+    "id": 6721,
+    "value": "Ostalo"
+   }
+  ],
+  "woo_kategorije": [
+   "ATV"
+  ],
+  "parent": 900203,
+  "description": "ATV Quad BestMoto 200 ccm – model GA203, NOVO, godište 2026.\n\nBenzinski ATV quad s uljno hlađenim GY6 motorom i mjenjačem 1+1 (naprijed i nazad). Boja sa slika: crno-narandžasta.\n\nTehničke karakteristike:\n\n- Model: GA203\n- Motor: GY6, 200 ccm, s balansnom osovinom\n- Hlađenje: uljno\n- Mjenjač: 1+1 (naprijed i nazad)\n- Potezno pokretanje motora\n- Kočnice: disk kočnice naprijed i nazad\n- Amortizeri: sa zračnim jastukom\n- Felge: aluminijske, 10 inča\n- Auspuh: jednostruki, aluminijski\n- Prednje vitlo\n- Naslon za suvozača\n- Daljinski upravljač",
+  "images": [
+   "https://raw.githubusercontent.com/eldvinljajic/nuvio/cc5abaebdd7a6f537b9253fc8560d4308e7ff0f0/keno-pik/viber/slike/ga203-1.jpg",
+   "https://raw.githubusercontent.com/eldvinljajic/nuvio/cc5abaebdd7a6f537b9253fc8560d4308e7ff0f0/keno-pik/viber/slike/ga203-2.jpg",
+   "https://raw.githubusercontent.com/eldvinljajic/nuvio/cc5abaebdd7a6f537b9253fc8560d4308e7ff0f0/keno-pik/viber/slike/ga203-3.jpg",
+   "https://raw.githubusercontent.com/eldvinljajic/nuvio/cc5abaebdd7a6f537b9253fc8560d4308e7ff0f0/keno-pik/viber/slike/ga203-4.jpg",
+   "https://raw.githubusercontent.com/eldvinljajic/nuvio/cc5abaebdd7a6f537b9253fc8560d4308e7ff0f0/keno-pik/viber/slike/ga203-5.jpg",
+   "https://raw.githubusercontent.com/eldvinljajic/nuvio/cc5abaebdd7a6f537b9253fc8560d4308e7ff0f0/keno-pik/viber/slike/ga203-6.jpg"
+  ]
+ },
+ {
+  "woo": 900208,
+  "title": "ATV Quad BestMoto 250 ccm GA208",
+  "price": 5000,
+  "category_id": 2457,
+  "attributes": [
+   {
+    "id": 6719,
+    "value": "2026"
+   },
+   {
+    "id": 6722,
+    "value": "0"
+   },
+   {
+    "id": 6723,
+    "value": "250"
+   },
+   {
+    "id": 6720,
+    "value": "Automatik"
+   }
+  ],
+  "woo_kategorije": [
+   "ATV"
+  ],
+  "parent": 900208,
+  "description": "ATV Quad BestMoto 250 ccm – model GA208, NOVO, godište 2026.\n\nBenzinski ATV quad za dvije osobe, s vitlom na daljinsko upravljanje, LED svjetlima i naslonom. Boja sa slika: crno-žuta.\n\nTehničke karakteristike:\n\n- Model: GA208\n- Motor: Juneng 250 ccm, 1 cilindar\n- Snaga: 11 kW pri 7500 o/min\n- Maksimalni obrtni moment: 16 Nm pri 5500 o/min\n- Omjer kompresije: 9,3:1\n- Dovod goriva: karburator\n- Pokretanje: električno\n- Akumulator: 12 V / 12 Ah\n- Prijenos: lančani\n- Kočnice: hidraulične disk kočnice naprijed i nazad\n- Parkirna kočnica: mehanička, ručna\n- Prednji i zadnji ovjes: hidraulični\n- Prednji točkovi: 25×8-12, aluminijske felge\n- Zadnji točkovi: 25×10-12, aluminijske felge\n- Rezervoar: 5,6 l\n- Broj osoba: 2\n- Savladavanje uspona: ≥ 30°\n- Međuosovinsko rastojanje: 1260 mm\n- Udaljenost od tla: 170 mm\n- Visina sjedišta: 850 mm\n- Maksimalna brzina: 70 km/h\n- Bruto težina: 280 kg\n- Maksimalna nosivost: 180 kg\n- Dimenzije: 1970 × 1100 × 1500 mm\n- Dimenzije pakovanja: 1940 × 1100 × 865 mm\n- Vitlo s daljinskim upravljačem\n- Zadnja kugla za prikolicu\n- LED svjetlosna traka\n- Naslon\n- USB priključak",
+  "images": [
+   "https://raw.githubusercontent.com/eldvinljajic/nuvio/cc5abaebdd7a6f537b9253fc8560d4308e7ff0f0/keno-pik/viber/slike/ga208-1.jpg",
+   "https://raw.githubusercontent.com/eldvinljajic/nuvio/cc5abaebdd7a6f537b9253fc8560d4308e7ff0f0/keno-pik/viber/slike/ga208-2.jpg",
+   "https://raw.githubusercontent.com/eldvinljajic/nuvio/cc5abaebdd7a6f537b9253fc8560d4308e7ff0f0/keno-pik/viber/slike/ga208-3.jpg",
+   "https://raw.githubusercontent.com/eldvinljajic/nuvio/cc5abaebdd7a6f537b9253fc8560d4308e7ff0f0/keno-pik/viber/slike/ga208-4.jpg",
+   "https://raw.githubusercontent.com/eldvinljajic/nuvio/cc5abaebdd7a6f537b9253fc8560d4308e7ff0f0/keno-pik/viber/slike/ga208-5.jpg",
+   "https://raw.githubusercontent.com/eldvinljajic/nuvio/cc5abaebdd7a6f537b9253fc8560d4308e7ff0f0/keno-pik/viber/slike/ga208-6.jpg",
+   "https://raw.githubusercontent.com/eldvinljajic/nuvio/cc5abaebdd7a6f537b9253fc8560d4308e7ff0f0/keno-pik/viber/slike/ga208-7.jpg",
+   "https://raw.githubusercontent.com/eldvinljajic/nuvio/cc5abaebdd7a6f537b9253fc8560d4308e7ff0f0/keno-pik/viber/slike/ga208-8.jpg"
+  ]
+ },
+ {
+  "woo": 900204,
+  "title": "ATV Quad BestMoto 230 ccm GA204",
+  "price": 4500,
+  "category_id": 2457,
+  "attributes": [
+   {
+    "id": 6719,
+    "value": "2026"
+   },
+   {
+    "id": 6722,
+    "value": "0"
+   },
+   {
+    "id": 6723,
+    "value": "230"
+   },
+   {
+    "id": 6720,
+    "value": "Manuelni"
+   },
+   {
+    "id": 6721,
+    "value": "Ostalo"
+   }
+  ],
+  "woo_kategorije": [
+   "ATV"
+  ],
+  "parent": 900204,
+  "description": "ATV Quad BestMoto 230 ccm – model GA204, NOVO, godište 2026.\n\nBenzinski ATV quad s uljno hlađenim motorom, LED svjetlima, vitlom i kuglom za prikolicu. Boja sa slika: crno-zelena.\n\nTehničke karakteristike:\n\n- Model: GA204\n- Motor: JN 230 ccm, s balansnom osovinom\n- Hlađenje: uljno\n- Felge: aluminijske, 12 inča\n- LCD instrument tabla\n- Kočnice: disk kočnice naprijed i nazad\n- Ručna kočnica\n- Auspuh: jednostruki, aluminijski\n- Filter ulja\n- Zadnji naslon\n- Nasloni za ruke\n- Retrovizori\n- Žmigavci\n- LED prednja svjetla\n- Kugla za prikolicu\n- Prednje vitlo\n- Dva daljinska upravljača",
+  "images": [
+   "https://raw.githubusercontent.com/eldvinljajic/nuvio/cc5abaebdd7a6f537b9253fc8560d4308e7ff0f0/keno-pik/viber/slike/ga204-1.jpg",
+   "https://raw.githubusercontent.com/eldvinljajic/nuvio/cc5abaebdd7a6f537b9253fc8560d4308e7ff0f0/keno-pik/viber/slike/ga204-2.jpg",
+   "https://raw.githubusercontent.com/eldvinljajic/nuvio/cc5abaebdd7a6f537b9253fc8560d4308e7ff0f0/keno-pik/viber/slike/ga204-3.jpg",
+   "https://raw.githubusercontent.com/eldvinljajic/nuvio/cc5abaebdd7a6f537b9253fc8560d4308e7ff0f0/keno-pik/viber/slike/ga204-4.jpg",
+   "https://raw.githubusercontent.com/eldvinljajic/nuvio/cc5abaebdd7a6f537b9253fc8560d4308e7ff0f0/keno-pik/viber/slike/ga204-5.jpg",
+   "https://raw.githubusercontent.com/eldvinljajic/nuvio/cc5abaebdd7a6f537b9253fc8560d4308e7ff0f0/keno-pik/viber/slike/ga204-6.jpg"
+  ]
+ }
+]

@@ -82,11 +82,12 @@ for lid,x in sorted(live.items(),reverse=True):
     r=veza[lid]; w=r['woo']; nap=[]
     if r.get('napomena'): nap.append(r['napomena'])
     if w and len(po_woo[w])>1: nap.append('isti proizvod ima %d oglasa'%len(po_woo[w]))
-    if w and w not in P: nap.append('proizvoda vise nema na eurogarden.ba')
+    if w and w>=900000: nap.append('interna oznaka, proizvod nije na eurogarden.ba')
+    elif w and w not in P: nap.append('proizvoda vise nema na eurogarden.ba')
     elif w:
         if not u_kategoriji(w): nap.append('van dozvoljenih kategorija naloga')
         if not P[w]['is_in_stock']: nap.append('nije na stanju')
-    rows.append([r['objavljen'] or '',x['title'].strip(),x['price'],'https://olx.ba/artikal/%d'%lid,w or '',P[w]['permalink'] if w in P else '','; '.join(nap)])
+    rows.append([r.get('objavljen') or r['t'][:10],x['title'].strip(),x['price'],'https://olx.ba/artikal/%d'%lid,w or '',P[w]['permalink'] if w in P else '','; '.join(nap)])
 with open(D+'/objavljeno.csv','w',newline='',encoding='utf-8-sig') as f:
     c=csv.writer(f,delimiter=';'); c.writerow(['objavljeno','naslov','cijena_KM','oglas','proizvod_id','proizvod','napomena']); c.writerows(rows)
 fali=[x for x in src if x['is_in_stock'] and u_kategoriji(x['id']) and x['id'] not in po_woo]

@@ -4,6 +4,11 @@
   "pik_id": 4373802,
   "izvor": "https://eurogarden.ba/wp-json/wc/store/v1/products",
   "sku_prefix": "EG",
+  "expect_user": 4373802,
+  "expect_username": "ATVShopBiH",
+  "expect_type": "shop",
+  "city_id": 8,
+  "country_id": 49,
   "woo_kategorije": ["atv"],
   "rucne_veze": {
     "81771717": {"woo": 62294},
