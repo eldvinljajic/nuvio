@@ -31,7 +31,8 @@ if os.path.exists(LEDGER):
         if r['event']=='refresh_ok':
             recent.add(int(r['listing'])); done_today+=r['t'].startswith(TODAY)
         elif r['event']=='refresh_failed' and '7 dana' in json.dumps(r.get('response'),ensure_ascii=False): recent.add(int(r['listing']))
-rows=pages('/users/%s/listings'%CFG['expect_username']) or []
+rows=active_listings(CFG['expect_username'])
+if rows is None: log('stop',razlog='aktivni oglasi nisu potpuno procitani'); sys.exit(5)
 def price(x):
     try: return float(x.get('price') or 0)
     except Exception: return 0

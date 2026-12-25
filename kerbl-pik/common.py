@@ -30,7 +30,7 @@ def pages(path):
         st,j=call('GET','%s%spage=%d&per_page=100'%(path,'&' if '?' in path else '?',p))
         if st!=200: return None if p==1 else out
         out+=j.get('data') or []
-        if p>=int((j.get('meta') or {}).get('last_page') or 1): return out
+        if p>=min(50,int((j.get('meta') or {}).get('last_page') or 1)): return out   # PIK ne daje vise od 50 strana
         p+=1
 
 def me():
@@ -45,3 +45,20 @@ def check_account(cfg):
 def credits(m):
     try: return float(m.get('credits'))
     except Exception: return None
+
+def active_listings(username):
+    # Svi aktivni oglasi. PIK lista vraca najvise 50 strana (5000 oglasa), pa se kod veceg naloga ostatak
+    # cita po glavnim kategorijama (category_id). None ako lista nije potpuna (inace bi nastali dupli oglasi).
+    path='/users/%s/listings'%username
+    def total():
+        st,j=call('GET',path+'?page=1&per_page=1'); return int(j['meta']['total']) if st==200 else None
+    rows=pages(path); n=total()
+    if rows is None or n is None: return None
+    out={int(x['id']):x for x in rows if x.get('id')}
+    if len(out)<n:
+        for top in sorted({int(x['top_category_id']) for x in rows if x.get('top_category_id')}):
+            for x in pages(path+'?category_id=%s'%top) or []:
+                if x.get('id'): out[int(x['id'])]=x
+        n=total()
+    if n is None or len(out)<n: print('GRESKA: procitano',len(out),'od',n,'aktivnih oglasa'); return None
+    return list(out.values())

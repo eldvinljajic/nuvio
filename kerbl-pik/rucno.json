@@ -2905,6 +2905,216 @@
    ],
    "naziv": "Četka žičana / 3 reda",
    "dokaz": "kategorija: PIK prijedlog/slicni oglasi/stari plugin; polja iz naziva i opisa na eurogarden.ba"
+  },
+  "61617": {
+   "category_id": 1920,
+   "attributes": [
+    {
+     "id": 7487,
+     "value": "43"
+    },
+    {
+     "id": 7488,
+     "value": "Čizme"
+    }
+   ],
+   "naziv_varijanti": "Dostupne veličine",
+   "naziv": "Čizma Dunlop Purofort S5 TerraPro",
+   "dokaz": "kategorija kao postojece cizme (Work IT, Purofort Plus); velicina = najmanja na stanju na eurogarden.ba 24.12.2026, sve velicine su u opisu"
+  },
+  "61602": {
+   "category_id": 1920,
+   "attributes": [
+    {
+     "id": 7487,
+     "value": "42"
+    },
+    {
+     "id": 7488,
+     "value": "Čizme"
+    }
+   ],
+   "naziv_varijanti": "Dostupne veličine",
+   "naziv": "Čizma termalna Noramax S5",
+   "dokaz": "kategorija kao postojece cizme (Work IT, Purofort Plus); velicina = najmanja na stanju na eurogarden.ba 24.12.2026, sve velicine su u opisu"
+  },
+  "61592": {
+   "category_id": 1920,
+   "attributes": [
+    {
+     "id": 7487,
+     "value": "43"
+    },
+    {
+     "id": 7488,
+     "value": "Čizme"
+    }
+   ],
+   "naziv_varijanti": "Dostupne veličine",
+   "naziv": "Čizma termalna Bekina S5 StepliteX",
+   "dokaz": "kategorija kao postojece cizme (Work IT, Purofort Plus); velicina = najmanja na stanju na eurogarden.ba 24.12.2026, sve velicine su u opisu"
+  },
+  "26255": {
+   "category_id": 1920,
+   "attributes": [
+    {
+     "id": 7487,
+     "value": "43"
+    },
+    {
+     "id": 7488,
+     "value": "Čizme"
+    }
+   ],
+   "naziv_varijanti": "Dostupne veličine",
+   "naziv": "Čizma termalna Dunlop S5 FieldPRO",
+   "dokaz": "kategorija kao postojece cizme (Work IT, Purofort Plus); velicina = najmanja na stanju na eurogarden.ba 24.12.2026, sve velicine su u opisu",
+   "ponovi_isteklo": true
+  },
+  "61796": {
+   "category_id": 1920,
+   "attributes": [
+    {
+     "id": 7487,
+     "value": "38"
+    },
+    {
+     "id": 7488,
+     "value": "Čizme"
+    }
+   ],
+   "naziv_varijanti": "Dostupne veličine",
+   "naziv": "Čizma duga – Dunlop Pricemastor",
+   "dokaz": "kategorija kao postojece cizme (Work IT, Purofort Plus); velicina = najmanja na stanju na eurogarden.ba 24.12.2026, sve velicine su u opisu"
+  },
+  "61743": {
+   "category_id": 1920,
+   "attributes": [
+    {
+     "id": 7487,
+     "value": "42"
+    },
+    {
+     "id": 7488,
+     "value": "Čizme"
+    }
+   ],
+   "naziv_varijanti": "Dostupne veličine",
+   "naziv": "Čizma Simplex duga filcana",
+   "dokaz": "kategorija kao postojece cizme (Work IT, Purofort Plus); velicina = najmanja na stanju na eurogarden.ba 24.12.2026, sve velicine su u opisu",
+   "ponovi_isteklo": true
+  },
+  "426": {
+   "category_id": 1920,
+   "attributes": [
+    {
+     "id": 7487,
+     "value": "38"
+    },
+    {
+     "id": 7488,
+     "value": "Čizme"
+    }
+   ],
+   "naziv_varijanti": "Dostupne veličine",
+   "naziv": "Čizma kratka filcana Simplex",
+   "dokaz": "kategorija kao postojece cizme (Work IT, Purofort Plus); velicina = najmanja na stanju na eurogarden.ba 24.12.2026, sve velicine su u opisu"
+  },
+  "424": {
+   "category_id": 1920,
+   "attributes": [
+    {
+     "id": 7487,
+     "value": "42"
+    },
+    {
+     "id": 7488,
+     "value": "Čizme"
+    }
+   ],
+   "naziv_varijanti": "Dostupne veličine",
+   "naziv": "Čizma duga Simplex",
+   "dokaz": "kategorija kao postojece cizme (Work IT, Purofort Plus); velicina = najmanja na stanju na eurogarden.ba 24.12.2026, sve velicine su u opisu"
+  },
+  "422": {
+   "category_id": 1920,
+   "attributes": [
+    {
+     "id": 7487,
+     "value": "39"
+    },
+    {
+     "id": 7488,
+     "value": "Čizme"
+    }
+   ],
+   "naziv_varijanti": "Dostupne veličine",
+   "naziv": "Čizma kratka Simplex",
+   "dokaz": "kategorija kao postojece cizme (Work IT, Purofort Plus); velicina = najmanja na stanju na eurogarden.ba 24.12.2026, sve velicine su u opisu"
+  },
+  "62544": {
+   "category_id": 370,
+   "attributes": [],
+   "naziv": "Univerzalna ATV ralica za snijeg 150 cm",
+   "dokaz": "Eldvin 25.12.2026 izricito trazio na Kerblshop; kategorija 370 kao isti proizvodi na Platinum nalogu KPonlineshop (aktivni)"
+  },
+  "62540": {
+   "category_id": 370,
+   "attributes": [],
+   "naziv": "Prikolica za ATV 49 ccm",
+   "dokaz": "Eldvin 25.12.2026 izricito trazio na Kerblshop; kategorija 370 kao isti proizvodi na Platinum nalogu KPonlineshop (aktivni)"
+  },
+  "62533": {
+   "category_id": 370,
+   "attributes": [],
+   "naziv": "Zadnji kofer s naslonom za ATV 110, 125 i 150 ccm",
+   "dokaz": "Eldvin 25.12.2026 izricito trazio na Kerblshop; kategorija 370 kao isti proizvodi na Platinum nalogu KPonlineshop (aktivni)"
+  },
+  "62526": {
+   "category_id": 370,
+   "attributes": [],
+   "naziv": "Univerzalni zadnji ATV kofer 63 L s naslonom",
+   "dokaz": "Eldvin 25.12.2026 izricito trazio na Kerblshop; kategorija 370 kao isti proizvodi na Platinum nalogu KPonlineshop (aktivni)"
+  },
+  "62524": {
+   "category_id": 370,
+   "attributes": [],
+   "naziv": "Univerzalni zadnji ATV kofer TZR-50 s kanisterom",
+   "dokaz": "Eldvin 25.12.2026 izricito trazio na Kerblshop; kategorija 370 kao isti proizvodi na Platinum nalogu KPonlineshop (aktivni)"
+  },
+  "62518": {
+   "category_id": 370,
+   "attributes": [],
+   "naziv": "Univerzalni zadnji ATV kofer 96 cm s naslonom i reflektorima",
+   "dokaz": "Eldvin 25.12.2026 izricito trazio na Kerblshop; kategorija 370 kao isti proizvodi na Platinum nalogu KPonlineshop (aktivni)"
+  },
+  "1204": {
+   "category_id": 1918,
+   "attributes": [],
+   "naslov": "Kabanica Tolsen",
+   "naziv": "Kabanica",
+   "dokaz": "kategorija iz automatske mape; naslov odobrio Eldvin 25.12.2026 (PIK trazi najmanje 2 rijeci)"
+  },
+  "11709": {
+   "category_id": 656,
+   "attributes": [],
+   "naslov": "VetGel Kerbl 1000 ml",
+   "naziv": "VetGel",
+   "dokaz": "kategorija iz automatske mape; naslov odobrio Eldvin 25.12.2026 (PIK trazi najmanje 2 rijeci)"
+  },
+  "2439": {
+   "category_id": 1104,
+   "attributes": [],
+   "naslov": "Kleme za električni čuvar",
+   "naziv": "Kleme",
+   "dokaz": "kategorija iz automatske mape; naslov odobrio Eldvin 25.12.2026 (PIK trazi najmanje 2 rijeci)"
+  },
+  "1605": {
+   "category_id": 2074,
+   "attributes": [],
+   "naslov": "O-prsten za muzilicu",
+   "naziv": "O-prsten",
+   "dokaz": "kategorija iz automatske mape; naslov odobrio Eldvin 25.12.2026 (PIK trazi najmanje 2 rijeci)"
   }
  }
 }
