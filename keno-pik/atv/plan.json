@@ -442,5 +442,46 @@
 "https://kenopromet.ba/wp-content/uploads/2026/12/atv-kofer-110-125-150-06.webp"
 ],
 "permalink": "https://kenopromet.ba/proizvod/zadnji-kofer-s-naslonom-za-atv-110-125-i-150-ccm/"
+},
+{
+"woo": 900203,
+"title": "ATV Quad BestMoto 200 ccm GA203",
+"price": 4000,
+"category_id": 2457,
+"attributes": [
+{
+"id": 6719,
+"value": "2026"
+},
+{
+"id": 6722,
+"value": "0"
+},
+{
+"id": 6723,
+"value": "200"
+},
+{
+"id": 6720,
+"value": "Automatik"
+},
+{
+"id": 6721,
+"value": "Ostalo"
+}
+],
+"woo_kategorije": [
+"ATV"
+],
+"parent": 900203,
+"description": "ATV Quad BestMoto 200 ccm – model GA203\n\nNovo. Benzinski ATV quad s uljno hlađenim GY6 motorom i mjenjačem 1+1 (naprijed i nazad). Boja sa slika: crno-narandžasta.\n\nKarakteristike\n\n- Model: GA203\n\n- Motor: GY6, 200 ccm, s balansnom osovinom\n\n- Hlađenje: uljno\n\n- Mjenjač: 1+1 (naprijed i nazad)\n\n- Potezno pokretanje motora\n\n- Kočnice: disk kočnice naprijed i nazad\n\n- Amortizeri: sa zračnim jastukom\n\n- Felge: aluminijske, 10 inča\n\n- Auspuh: jednostruki, aluminijski\n\n- Prednje vitlo\n\n- Naslon za suvozača\n\n- Daljinski upravljač",
+"images": [
+"https://raw.githubusercontent.com/eldvinljajic/nuvio/claude/project-thread-ypylsa/keno-pik/viber/slike/ga203-1.jpg",
+"https://raw.githubusercontent.com/eldvinljajic/nuvio/claude/project-thread-ypylsa/keno-pik/viber/slike/ga203-2.jpg",
+"https://raw.githubusercontent.com/eldvinljajic/nuvio/claude/project-thread-ypylsa/keno-pik/viber/slike/ga203-3.jpg",
+"https://raw.githubusercontent.com/eldvinljajic/nuvio/claude/project-thread-ypylsa/keno-pik/viber/slike/ga203-4.jpg",
+"https://raw.githubusercontent.com/eldvinljajic/nuvio/claude/project-thread-ypylsa/keno-pik/viber/slike/ga203-5.jpg",
+"https://raw.githubusercontent.com/eldvinljajic/nuvio/claude/project-thread-ypylsa/keno-pik/viber/slike/ga203-6.jpg"
+]
 }
 ]

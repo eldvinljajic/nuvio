@@ -13,5 +13,5 @@ for k in json.load(open(V+'/kvadovi.json')):
         if k['hlad']: atr.append({'id':6721,'value':k['hlad']})
     plan.append(dict(woo=k['woo'],title=k['title'],price=k['price'],category_id=kat,attributes=atr,woo_kategorije=['ATV'],parent=k['woo'],description=k['description'],images=k['images']))
     print(k['title'],'- dodano')
-if live: json.dump(plan,open(P,'w'),ensure_ascii=False,indent=1)
+if live: json.dump(plan,open(P,'w'),ensure_ascii=False,indent=0)
 else: print('PROBA, plan nije mijenjan')

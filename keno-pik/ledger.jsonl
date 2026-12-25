@@ -1515,3 +1515,5 @@
 {"t": "2026-12-25T07:56:52", "woo": 61898, "event": "image_ok", "listing": 82423340, "url": "https://kenopromet.ba/wp-content/uploads/2026/12/atv-ralica-150-cm-rub.webp"}
 {"t": "2026-12-25T07:56:52", "woo": 61898, "event": "publish_response", "listing": 82423340, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
 {"t": "2026-12-25T07:56:53", "woo": 61898, "event": "published_verified", "listing": 82423340}
+{"t": "2026-12-25T15:24:04", "woo": 900203, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2457, "city_id": 8, "country_id": 49, "attributes": [{"id": 6719, "value": "2026"}, {"id": 6722, "value": "0"}, {"id": 6723, "value": "200"}, {"id": 6720, "value": "Automatik"}, {"id": 6721, "value": "Ostalo"}], "title": "ATV Quad BestMoto 200 ccm GA203", "description": "(529 znakova)", "price": 4000, "sku_number": "KP-900203"}}
+{"t": "2026-12-25T15:24:05", "woo": 900203, "event": "create_rejected", "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Nije moguće objaviti oglas u ovoj kategoriji."}}}
