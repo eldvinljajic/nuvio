@@ -1508,3 +1508,10 @@
 {"t": "2026-12-24T16:53:12", "woo": 61314, "event": "image_ok", "listing": 82411091, "url": "https://kenopromet.ba/wp-content/uploads/2026/12/atv-tzr-50-195.webp"}
 {"t": "2026-12-24T16:53:12", "woo": 61314, "event": "publish_response", "listing": 82411091, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
 {"t": "2026-12-24T16:53:13", "woo": 61314, "event": "published_verified", "listing": 82411091}
+{"t": "2026-12-25T07:56:46", "woo": 61898, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 960, "city_id": 8, "country_id": 49, "title": "Univerzalna ATV ralica za snijeg 150 cm", "description": "(676 znakova)", "price": 730.0, "sku_number": "KP-61898"}}
+{"t": "2026-12-25T07:56:47", "woo": 61898, "event": "create_ok", "listing": 82423340}
+{"t": "2026-12-25T07:56:49", "woo": 61898, "event": "image_ok", "listing": 82423340, "url": "https://kenopromet.ba/wp-content/uploads/2026/12/atv-ralica-150-cm.webp"}
+{"t": "2026-12-25T07:56:50", "woo": 61898, "event": "image_ok", "listing": 82423340, "url": "https://kenopromet.ba/wp-content/uploads/2026/12/atv-ralica-150-cm-nosac.webp"}
+{"t": "2026-12-25T07:56:52", "woo": 61898, "event": "image_ok", "listing": 82423340, "url": "https://kenopromet.ba/wp-content/uploads/2026/12/atv-ralica-150-cm-rub.webp"}
+{"t": "2026-12-25T07:56:52", "woo": 61898, "event": "publish_response", "listing": 82423340, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-25T07:56:53", "woo": 61898, "event": "published_verified", "listing": 82423340}
