@@ -5319,3 +5319,67 @@
 {"t": "2026-12-25T06:25:34", "woo": 11709, "event": "create_rejected", "http": 422, "response": {"error": {"type": "validation_failed", "status": 422, "message": "Podaci koje ste poslali nisu potpuni ili su u neispravnom formatu.", "errors": {"title": "Polje naslov treba da ima minimalno 2 rijeci."}}}}
 {"t": "2026-12-25T06:25:34", "woo": 1605, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2074, "city_id": 8, "country_id": 49, "title": "O-prsten", "description": "(18 znakova)", "price": 1.0, "sku_number": "EG-1605"}}
 {"t": "2026-12-25T06:25:35", "woo": 1605, "event": "create_rejected", "http": 422, "response": {"error": {"type": "validation_failed", "status": 422, "message": "Podaci koje ste poslali nisu potpuni ili su u neispravnom formatu.", "errors": {"title": "Polje naslov treba da ima minimalno 2 rijeci."}}}}
+{"t": "2026-12-25T08:09:16", "woo": 62544, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 370, "city_id": 8, "country_id": 49, "title": "Univerzalna ATV ralica za snijeg 150 cm", "description": "(574 znakova)", "price": 730.0, "sku_number": "EG-62544"}}
+{"t": "2026-12-25T08:09:17", "woo": 62544, "event": "create_ok", "listing": 82423564}
+{"t": "2026-12-25T08:09:20", "woo": 62544, "event": "image_ok", "listing": 82423564, "url": "https://eurogarden.ba/wp-content/uploads/2026/12/atv-ralica-150-cm.webp"}
+{"t": "2026-12-25T08:09:22", "woo": 62544, "event": "image_ok", "listing": 82423564, "url": "https://eurogarden.ba/wp-content/uploads/2026/12/atv-ralica-150-cm-nosac.webp"}
+{"t": "2026-12-25T08:09:23", "woo": 62544, "event": "image_ok", "listing": 82423564, "url": "https://eurogarden.ba/wp-content/uploads/2026/12/atv-ralica-150-cm-rub.webp"}
+{"t": "2026-12-25T08:09:23", "woo": 62544, "event": "publish_response", "listing": 82423564, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-25T08:09:24", "woo": 62544, "event": "published_verified", "listing": 82423564}
+{"t": "2026-12-25T08:09:26", "woo": 62524, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 370, "city_id": 8, "country_id": 49, "title": "Univerzalni zadnji ATV kofer TZR-50 s kanisterom", "description": "(319 znakova)", "price": 400.0, "sku_number": "EG-62524"}}
+{"t": "2026-12-25T08:09:27", "woo": 62524, "event": "create_ok", "listing": 82423567}
+{"t": "2026-12-25T08:09:29", "woo": 62524, "event": "image_ok", "listing": 82423567, "url": "https://eurogarden.ba/wp-content/uploads/2026/12/atv-tzr-50-194.webp"}
+{"t": "2026-12-25T08:09:31", "woo": 62524, "event": "image_ok", "listing": 82423567, "url": "https://eurogarden.ba/wp-content/uploads/2026/12/atv-tzr-50-193.webp"}
+{"t": "2026-12-25T08:09:33", "woo": 62524, "event": "image_ok", "listing": 82423567, "url": "https://eurogarden.ba/wp-content/uploads/2026/12/atv-tzr-50-196.webp"}
+{"t": "2026-12-25T08:09:34", "woo": 62524, "event": "image_ok", "listing": 82423567, "url": "https://eurogarden.ba/wp-content/uploads/2026/12/atv-tzr-50-192.webp"}
+{"t": "2026-12-25T08:09:36", "woo": 62524, "event": "image_ok", "listing": 82423567, "url": "https://eurogarden.ba/wp-content/uploads/2026/12/atv-tzr-50-195.webp"}
+{"t": "2026-12-25T08:09:36", "woo": 62524, "event": "publish_response", "listing": 82423567, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-25T08:09:37", "woo": 62524, "event": "published_verified", "listing": 82423567}
+{"t": "2026-12-25T08:09:38", "woo": 62518, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 370, "city_id": 8, "country_id": 49, "title": "Univerzalni zadnji ATV kofer 96 cm s naslonom i reflektorima", "description": "(382 znakova)", "price": 290.0, "sku_number": "EG-62518"}}
+{"t": "2026-12-25T08:09:39", "woo": 62518, "event": "create_ok", "listing": 82423570}
+{"t": "2026-12-25T08:09:42", "woo": 62518, "event": "image_ok", "listing": 82423570, "url": "https://eurogarden.ba/wp-content/uploads/2026/12/atv-kofer-96-202.webp"}
+{"t": "2026-12-25T08:09:43", "woo": 62518, "event": "image_ok", "listing": 82423570, "url": "https://eurogarden.ba/wp-content/uploads/2026/12/atv-kofer-96-199.webp"}
+{"t": "2026-12-25T08:09:45", "woo": 62518, "event": "image_ok", "listing": 82423570, "url": "https://eurogarden.ba/wp-content/uploads/2026/12/atv-kofer-96-201.webp"}
+{"t": "2026-12-25T08:09:47", "woo": 62518, "event": "image_ok", "listing": 82423570, "url": "https://eurogarden.ba/wp-content/uploads/2026/12/atv-kofer-96-naslon.png"}
+{"t": "2026-12-25T08:09:47", "woo": 62518, "event": "publish_response", "listing": 82423570, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-25T08:09:48", "woo": 62518, "event": "published_verified", "listing": 82423570}
+{"t": "2026-12-25T08:09:49", "woo": 62533, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 370, "city_id": 8, "country_id": 49, "title": "Zadnji kofer s naslonom za ATV 110, 125 i 150 ccm", "description": "(518 znakova)", "price": 270.0, "sku_number": "EG-62533"}}
+{"t": "2026-12-25T08:09:51", "woo": 62533, "event": "create_ok", "listing": 82423572}
+{"t": "2026-12-25T08:09:53", "woo": 62533, "event": "image_ok", "listing": 82423572, "url": "https://eurogarden.ba/wp-content/uploads/2026/12/atv-kofer-110-125-150-01.webp"}
+{"t": "2026-12-25T08:09:55", "woo": 62533, "event": "image_ok", "listing": 82423572, "url": "https://eurogarden.ba/wp-content/uploads/2026/12/atv-kofer-110-125-150-02.webp"}
+{"t": "2026-12-25T08:09:56", "woo": 62533, "event": "image_ok", "listing": 82423572, "url": "https://eurogarden.ba/wp-content/uploads/2026/12/atv-kofer-110-125-150-03.webp"}
+{"t": "2026-12-25T08:09:58", "woo": 62533, "event": "image_ok", "listing": 82423572, "url": "https://eurogarden.ba/wp-content/uploads/2026/12/atv-kofer-110-125-150-04.webp"}
+{"t": "2026-12-25T08:09:59", "woo": 62533, "event": "image_ok", "listing": 82423572, "url": "https://eurogarden.ba/wp-content/uploads/2026/12/atv-kofer-110-125-150-05-768x1024-1.webp"}
+{"t": "2026-12-25T08:10:01", "woo": 62533, "event": "image_ok", "listing": 82423572, "url": "https://eurogarden.ba/wp-content/uploads/2026/12/atv-kofer-110-125-150-06.webp"}
+{"t": "2026-12-25T08:10:02", "woo": 62533, "event": "publish_response", "listing": 82423572, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-25T08:10:03", "woo": 62533, "event": "published_verified", "listing": 82423572}
+{"t": "2026-12-25T08:10:04", "woo": 62540, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 370, "city_id": 8, "country_id": 49, "title": "Prikolica za ATV 49 ccm", "description": "(503 znakova)", "price": 220.0, "sku_number": "EG-62540"}}
+{"t": "2026-12-25T08:10:05", "woo": 62540, "event": "create_ok", "listing": 82423574}
+{"t": "2026-12-25T08:10:07", "woo": 62540, "event": "image_ok", "listing": 82423574, "url": "https://eurogarden.ba/wp-content/uploads/2026/12/atv-prikolica-49-01.webp"}
+{"t": "2026-12-25T08:10:09", "woo": 62540, "event": "image_ok", "listing": 82423574, "url": "https://eurogarden.ba/wp-content/uploads/2026/12/atv-prikolica-49-02.webp"}
+{"t": "2026-12-25T08:10:11", "woo": 62540, "event": "image_ok", "listing": 82423574, "url": "https://eurogarden.ba/wp-content/uploads/2026/12/atv-prikolica-49-03.webp"}
+{"t": "2026-12-25T08:10:12", "woo": 62540, "event": "image_ok", "listing": 82423574, "url": "https://eurogarden.ba/wp-content/uploads/2026/12/atv-prikolica-49-04.webp"}
+{"t": "2026-12-25T08:10:14", "woo": 62540, "event": "image_ok", "listing": 82423574, "url": "https://eurogarden.ba/wp-content/uploads/2026/12/atv-prikolica-49-05.webp"}
+{"t": "2026-12-25T08:10:16", "woo": 62540, "event": "image_ok", "listing": 82423574, "url": "https://eurogarden.ba/wp-content/uploads/2026/12/atv-prikolica-49-06.webp"}
+{"t": "2026-12-25T08:10:17", "woo": 62540, "event": "publish_response", "listing": 82423574, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-25T08:10:18", "woo": 62540, "event": "published_verified", "listing": 82423574}
+{"t": "2026-12-25T08:10:19", "woo": 62526, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 370, "city_id": 8, "country_id": 49, "title": "Univerzalni zadnji ATV kofer 63 L s naslonom", "description": "(316 znakova)", "price": 210.0, "sku_number": "EG-62526"}}
+{"t": "2026-12-25T08:10:20", "woo": 62526, "event": "create_ok", "listing": 82423581}
+{"t": "2026-12-25T08:10:22", "woo": 62526, "event": "image_ok", "listing": 82423581, "url": "https://eurogarden.ba/wp-content/uploads/2026/12/atv-kofer-63l.png"}
+{"t": "2026-12-25T08:10:23", "woo": 62526, "event": "publish_response", "listing": 82423581, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-25T08:10:24", "woo": 62526, "event": "published_verified", "listing": 82423581}
+{"t": "2026-12-25T08:10:25", "woo": 2439, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1104, "city_id": 8, "country_id": 49, "title": "Kleme za električni čuvar", "description": "(25 znakova)", "price": 11.0, "sku_number": "EG-2439"}}
+{"t": "2026-12-25T08:10:26", "woo": 2439, "event": "create_ok", "listing": 82423586}
+{"t": "2026-12-25T08:10:28", "woo": 2439, "event": "image_ok", "listing": 82423586, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/kleme.png"}
+{"t": "2026-12-25T08:10:28", "woo": 2439, "event": "publish_response", "listing": 82423586, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-25T08:10:29", "woo": 2439, "event": "published_verified", "listing": 82423586}
+{"t": "2026-12-25T08:10:30", "woo": 11709, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 656, "city_id": 8, "country_id": 49, "attributes": [{"id": 7158, "value": "Prodaja"}], "title": "VetGel Kerbl 1000 ml", "description": "(150 znakova)", "price": 9.5, "sku_number": "EG-11709"}}
+{"t": "2026-12-25T08:10:32", "woo": 11709, "event": "create_ok", "listing": 82423588}
+{"t": "2026-12-25T08:10:33", "woo": 11709, "event": "image_ok", "listing": 82423588, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/vetgel.png"}
+{"t": "2026-12-25T08:10:34", "woo": 11709, "event": "publish_response", "listing": 82423588, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-25T08:10:35", "woo": 11709, "event": "published_verified", "listing": 82423588}
+{"t": "2026-12-25T08:10:36", "woo": 1605, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2074, "city_id": 8, "country_id": 49, "title": "O-prsten za muzilicu", "description": "(20 znakova)", "price": 1.0, "sku_number": "EG-1605"}}
+{"t": "2026-12-25T08:10:37", "woo": 1605, "event": "create_ok", "listing": 82423590}
+{"t": "2026-12-25T08:10:39", "woo": 1605, "event": "image_ok", "listing": 82423590, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/o-prsten-1.jpg"}
+{"t": "2026-12-25T08:10:39", "woo": 1605, "event": "publish_response", "listing": 82423590, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-25T08:10:40", "woo": 1605, "event": "published_verified", "listing": 82423590}

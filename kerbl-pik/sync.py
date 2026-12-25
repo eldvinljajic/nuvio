@@ -126,7 +126,7 @@ EXCL_HARD=set(CFG['iskljuci_woo_kategorije']); names=Counter(norm(x['name']) for
 jobs=[]
 for p in src:
     if not p.get('is_in_stock') or (A.only and p['id'] not in A.only): continue
-    if {c['slug'] for c in p['categories']}&EXCL_HARD: continue   # ATV ide na ATVShopBiH, auto oprema na AutoshopX
+    if {c['slug'] for c in p['categories']}&EXCL_HARD and not (A.only and str(p['id']) in RUCNO): continue   # (izuzetak: izricito trazeni preko --only i rucno.json) ATV ide na ATVShopBiH, auto oprema na AutoshopX
     if p['type']=='variable':
         vs=[]
         if any(a.get('value') is None for v in p.get('variations') or [] for a in v.get('attributes') or []):
@@ -154,6 +154,7 @@ for p,parent,variant,err in jobs:
     else: title=clean_title(parent['name'])
     names_try=[parent['name'],title] if not variant or single_variant else [title,old_title,html.unescape(parent['name'])+' - '+variant]
     R=RUCNO.get(str(p['id'])) or (RUCNO.get(str(parent['id'])) if not variant or single_variant else None)
+    if R and R.get('naslov'): title=clean_title(R['naslov']); names_try.append(title)   # naslov koji je Eldvin odobrio
     ex=exists(p['id'],names_try,bool(R and R.get('ponovi_isteklo')))
     if ex: skipped[ex.split(' #')[0]]+=1; continue
     price=int(p['prices']['price'])/10**int(p['prices'].get('currency_minor_unit',2))
