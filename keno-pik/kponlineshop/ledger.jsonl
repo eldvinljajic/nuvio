@@ -163,3 +163,45 @@
 {"t": "2026-12-25T07:50:57", "woo": 61898, "event": "image_ok", "listing": 82423267, "url": "https://kenopromet.ba/wp-content/uploads/2026/12/atv-ralica-150-cm-rub.webp"}
 {"t": "2026-12-25T07:50:57", "woo": 61898, "event": "publish_response", "listing": 82423267, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
 {"t": "2026-12-25T07:50:58", "woo": 61898, "event": "published_verified", "listing": 82423267}
+{"t": "2026-12-25T15:26:48", "woo": 900049, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 370, "city_id": 8, "country_id": 49, "title": "ATV Quad BestMoto 49 ccm", "description": "(505 znakova)", "price": 1050, "sku_number": "KP-900049"}}
+{"t": "2026-12-25T15:26:49", "woo": 900049, "event": "create_ok", "listing": 82439991}
+{"t": "2026-12-25T15:26:51", "woo": 900049, "event": "image_ok", "listing": 82439991, "url": "https://raw.githubusercontent.com/eldvinljajic/nuvio/claude/project-thread-ypylsa/keno-pik/viber/slike/49cc-1.jpg"}
+{"t": "2026-12-25T15:26:52", "woo": 900049, "event": "image_ok", "listing": 82439991, "url": "https://raw.githubusercontent.com/eldvinljajic/nuvio/claude/project-thread-ypylsa/keno-pik/viber/slike/49cc-2.jpg"}
+{"t": "2026-12-25T15:26:53", "woo": 900049, "event": "image_ok", "listing": 82439991, "url": "https://raw.githubusercontent.com/eldvinljajic/nuvio/claude/project-thread-ypylsa/keno-pik/viber/slike/49cc-3.jpg"}
+{"t": "2026-12-25T15:26:54", "woo": 900049, "event": "image_ok", "listing": 82439991, "url": "https://raw.githubusercontent.com/eldvinljajic/nuvio/claude/project-thread-ypylsa/keno-pik/viber/slike/49cc-4.jpg"}
+{"t": "2026-12-25T15:26:55", "woo": 900049, "event": "image_ok", "listing": 82439991, "url": "https://raw.githubusercontent.com/eldvinljajic/nuvio/claude/project-thread-ypylsa/keno-pik/viber/slike/49cc-5.jpg"}
+{"t": "2026-12-25T15:26:56", "woo": 900049, "event": "image_ok", "listing": 82439991, "url": "https://raw.githubusercontent.com/eldvinljajic/nuvio/claude/project-thread-ypylsa/keno-pik/viber/slike/49cc-6.jpg"}
+{"t": "2026-12-25T15:26:57", "woo": 900049, "event": "publish_response", "listing": 82439991, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-25T15:26:58", "woo": 900049, "event": "published_verified", "listing": 82439991}
+{"t": "2026-12-25T15:26:59", "woo": 900203, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 370, "city_id": 8, "country_id": 49, "title": "ATV Quad BestMoto 200 ccm GA203", "description": "(529 znakova)", "price": 4000, "sku_number": "KP-900203"}}
+{"t": "2026-12-25T15:27:00", "woo": 900203, "event": "create_ok", "listing": 82439994}
+{"t": "2026-12-25T15:27:02", "woo": 900203, "event": "image_ok", "listing": 82439994, "url": "https://raw.githubusercontent.com/eldvinljajic/nuvio/claude/project-thread-ypylsa/keno-pik/viber/slike/ga203-1.jpg"}
+{"t": "2026-12-25T15:27:03", "woo": 900203, "event": "image_ok", "listing": 82439994, "url": "https://raw.githubusercontent.com/eldvinljajic/nuvio/claude/project-thread-ypylsa/keno-pik/viber/slike/ga203-2.jpg"}
+{"t": "2026-12-25T15:27:04", "woo": 900203, "event": "image_ok", "listing": 82439994, "url": "https://raw.githubusercontent.com/eldvinljajic/nuvio/claude/project-thread-ypylsa/keno-pik/viber/slike/ga203-3.jpg"}
+{"t": "2026-12-25T15:27:05", "woo": 900203, "event": "image_ok", "listing": 82439994, "url": "https://raw.githubusercontent.com/eldvinljajic/nuvio/claude/project-thread-ypylsa/keno-pik/viber/slike/ga203-4.jpg"}
+{"t": "2026-12-25T15:27:06", "woo": 900203, "event": "image_ok", "listing": 82439994, "url": "https://raw.githubusercontent.com/eldvinljajic/nuvio/claude/project-thread-ypylsa/keno-pik/viber/slike/ga203-5.jpg"}
+{"t": "2026-12-25T15:27:07", "woo": 900203, "event": "image_ok", "listing": 82439994, "url": "https://raw.githubusercontent.com/eldvinljajic/nuvio/claude/project-thread-ypylsa/keno-pik/viber/slike/ga203-6.jpg"}
+{"t": "2026-12-25T15:27:08", "woo": 900203, "event": "publish_response", "listing": 82439994, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-25T15:27:09", "woo": 900203, "event": "published_verified", "listing": 82439994}
+{"t": "2026-12-25T15:27:11", "woo": 900204, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 370, "city_id": 8, "country_id": 49, "title": "ATV Quad BestMoto 230 ccm GA204", "description": "(597 znakova)", "price": 4500, "sku_number": "KP-900204"}}
+{"t": "2026-12-25T15:27:12", "woo": 900204, "event": "create_ok", "listing": 82440000}
+{"t": "2026-12-25T15:27:13", "woo": 900204, "event": "image_ok", "listing": 82440000, "url": "https://raw.githubusercontent.com/eldvinljajic/nuvio/claude/project-thread-ypylsa/keno-pik/viber/slike/ga204-1.jpg"}
+{"t": "2026-12-25T15:27:14", "woo": 900204, "event": "image_ok", "listing": 82440000, "url": "https://raw.githubusercontent.com/eldvinljajic/nuvio/claude/project-thread-ypylsa/keno-pik/viber/slike/ga204-2.jpg"}
+{"t": "2026-12-25T15:27:16", "woo": 900204, "event": "image_ok", "listing": 82440000, "url": "https://raw.githubusercontent.com/eldvinljajic/nuvio/claude/project-thread-ypylsa/keno-pik/viber/slike/ga204-3.jpg"}
+{"t": "2026-12-25T15:27:17", "woo": 900204, "event": "image_ok", "listing": 82440000, "url": "https://raw.githubusercontent.com/eldvinljajic/nuvio/claude/project-thread-ypylsa/keno-pik/viber/slike/ga204-4.jpg"}
+{"t": "2026-12-25T15:27:18", "woo": 900204, "event": "image_ok", "listing": 82440000, "url": "https://raw.githubusercontent.com/eldvinljajic/nuvio/claude/project-thread-ypylsa/keno-pik/viber/slike/ga204-5.jpg"}
+{"t": "2026-12-25T15:27:19", "woo": 900204, "event": "image_ok", "listing": 82440000, "url": "https://raw.githubusercontent.com/eldvinljajic/nuvio/claude/project-thread-ypylsa/keno-pik/viber/slike/ga204-6.jpg"}
+{"t": "2026-12-25T15:27:20", "woo": 900204, "event": "publish_response", "listing": 82440000, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-25T15:27:21", "woo": 900204, "event": "published_verified", "listing": 82440000}
+{"t": "2026-12-25T15:27:22", "woo": 900208, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 370, "city_id": 8, "country_id": 49, "title": "ATV Quad BestMoto 250 ccm GA208", "description": "(1114 znakova)", "price": 5000, "sku_number": "KP-900208"}}
+{"t": "2026-12-25T15:27:23", "woo": 900208, "event": "create_ok", "listing": 82440005}
+{"t": "2026-12-25T15:27:25", "woo": 900208, "event": "image_ok", "listing": 82440005, "url": "https://raw.githubusercontent.com/eldvinljajic/nuvio/claude/project-thread-ypylsa/keno-pik/viber/slike/ga208-1.jpg"}
+{"t": "2026-12-25T15:27:26", "woo": 900208, "event": "image_ok", "listing": 82440005, "url": "https://raw.githubusercontent.com/eldvinljajic/nuvio/claude/project-thread-ypylsa/keno-pik/viber/slike/ga208-2.jpg"}
+{"t": "2026-12-25T15:27:27", "woo": 900208, "event": "image_ok", "listing": 82440005, "url": "https://raw.githubusercontent.com/eldvinljajic/nuvio/claude/project-thread-ypylsa/keno-pik/viber/slike/ga208-3.jpg"}
+{"t": "2026-12-25T15:27:28", "woo": 900208, "event": "image_ok", "listing": 82440005, "url": "https://raw.githubusercontent.com/eldvinljajic/nuvio/claude/project-thread-ypylsa/keno-pik/viber/slike/ga208-4.jpg"}
+{"t": "2026-12-25T15:27:29", "woo": 900208, "event": "image_ok", "listing": 82440005, "url": "https://raw.githubusercontent.com/eldvinljajic/nuvio/claude/project-thread-ypylsa/keno-pik/viber/slike/ga208-5.jpg"}
+{"t": "2026-12-25T15:27:30", "woo": 900208, "event": "image_ok", "listing": 82440005, "url": "https://raw.githubusercontent.com/eldvinljajic/nuvio/claude/project-thread-ypylsa/keno-pik/viber/slike/ga208-6.jpg"}
+{"t": "2026-12-25T15:27:31", "woo": 900208, "event": "image_ok", "listing": 82440005, "url": "https://raw.githubusercontent.com/eldvinljajic/nuvio/claude/project-thread-ypylsa/keno-pik/viber/slike/ga208-7.jpg"}
+{"t": "2026-12-25T15:27:32", "woo": 900208, "event": "image_ok", "listing": 82440005, "url": "https://raw.githubusercontent.com/eldvinljajic/nuvio/claude/project-thread-ypylsa/keno-pik/viber/slike/ga208-8.jpg"}
+{"t": "2026-12-25T15:27:33", "woo": 900208, "event": "publish_response", "listing": 82440005, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-25T15:27:34", "woo": 900208, "event": "published_verified", "listing": 82440005}
