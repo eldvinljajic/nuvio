@@ -62,7 +62,9 @@ def objavi(plan,review,CFG,MAX,CR0,only=None,minuta=None):
     print('KRAJ: objavljeno',n,'rc',rc,'krediti',credits(me() or {})); return rc
 
 if __name__=='__main__':
-    ap=argparse.ArgumentParser(); ap.add_argument('--minuta',type=float,default=9); ap.add_argument('--max',type=int,default=10**6); A=ap.parse_args()
+    ap=argparse.ArgumentParser(); ap.add_argument('--minuta',type=float,default=9); ap.add_argument('--max',type=int,default=10**6); ap.add_argument('--samo-rucno',action='store_true',help='samo odobrene stavke iz rucno.json'); A=ap.parse_args()
     CFG=json.load(open(D+'/config.json')); M=check_account(CFG)
     if time.time()-os.path.getmtime(D+'/plan.json')>8*3600: print('Plan je stariji od 8 sati - prvo pokreni sync.py'); sys.exit(5)
-    sys.exit(objavi(json.load(open(D+'/plan.json')),[],CFG,A.max,credits(M),None,A.minuta))
+    PL=json.load(open(D+'/plan.json'))
+    if A.samo_rucno: OK=set(json.load(open(D+'/rucno.json'))['proizvodi']); PL=[j for j in PL if str(j['woo']) in OK]
+    print('U planu:',len(PL)); sys.exit(objavi(PL,[],CFG,A.max,credits(M),None,A.minuta))
