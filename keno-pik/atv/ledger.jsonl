@@ -162,3 +162,7 @@
 {"t": "2026-12-25T15:26:56", "woo": 900204, "event": "image_ok", "listing": 82439990, "url": "https://raw.githubusercontent.com/eldvinljajic/nuvio/claude/project-thread-ypylsa/keno-pik/viber/slike/ga204-6.jpg"}
 {"t": "2026-12-25T15:26:56", "woo": 900204, "event": "publish_response", "listing": 82439990, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "inactive"}}
 {"t": "2026-12-25T15:26:57", "woo": 900204, "event": "verify_pending", "listing": 82439990, "http": 200, "status": "inactive"}
+{"t": "2026-12-26T12:36:41", "woo": 900203, "event": "published_verified", "listing": 82439921, "napomena": "aktiviran na olx.ba, 1 mjesec, 149 kredita (49 + 100 preko limita)"}
+{"t": "2026-12-26T12:36:41", "woo": 900049, "event": "published_verified", "listing": 82439971, "napomena": "aktiviran na olx.ba, 1 mjesec, 149 kredita (49 + 100 preko limita)"}
+{"t": "2026-12-26T12:36:42", "woo": 900208, "event": "published_verified", "listing": 82439978, "napomena": "aktiviran na olx.ba, 1 mjesec, 149 kredita (49 + 100 preko limita)"}
+{"t": "2026-12-26T12:36:42", "woo": 900204, "event": "published_verified", "listing": 82439990, "napomena": "aktiviran na olx.ba, 1 mjesec, 149 kredita (49 + 100 preko limita)"}
