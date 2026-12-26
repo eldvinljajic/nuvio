@@ -176,3 +176,4 @@
 {"t": "2026-12-26T12:41:12", "woo": 900110, "event": "image_ok", "listing": 82465291, "url": "https://raw.githubusercontent.com/eldvinljajic/nuvio/claude/project-thread-ypylsa/keno-pik/viber/slike/ga110-crvena-6.jpg"}
 {"t": "2026-12-26T12:41:12", "woo": 900110, "event": "publish_response", "listing": 82465291, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "inactive"}}
 {"t": "2026-12-26T12:41:13", "woo": 900110, "event": "verify_pending", "listing": 82465291, "http": 200, "status": "inactive"}
+{"t": "2026-12-26T12:41:42", "woo": 900110, "event": "published_verified", "listing": 82465291, "napomena": "aktiviran na olx.ba, 1 mjesec, 149 kredita (49 + 100 preko limita)"}
