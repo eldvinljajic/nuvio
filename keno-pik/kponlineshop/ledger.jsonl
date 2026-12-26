@@ -205,3 +205,13 @@
 {"t": "2026-12-25T15:27:32", "woo": 900208, "event": "image_ok", "listing": 82440005, "url": "https://raw.githubusercontent.com/eldvinljajic/nuvio/claude/project-thread-ypylsa/keno-pik/viber/slike/ga208-8.jpg"}
 {"t": "2026-12-25T15:27:33", "woo": 900208, "event": "publish_response", "listing": 82440005, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
 {"t": "2026-12-25T15:27:34", "woo": 900208, "event": "published_verified", "listing": 82440005}
+{"t": "2026-12-26T12:41:08", "woo": 900110, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 370, "city_id": 8, "country_id": 49, "title": "ATV Quad Best Kids GA110 125 ccm - Crno-crveni", "description": "(2560 znakova)", "price": 2380, "sku_number": "KP-900110"}}
+{"t": "2026-12-26T12:41:09", "woo": 900110, "event": "create_ok", "listing": 82465296}
+{"t": "2026-12-26T12:41:11", "woo": 900110, "event": "image_ok", "listing": 82465296, "url": "https://raw.githubusercontent.com/eldvinljajic/nuvio/claude/project-thread-ypylsa/keno-pik/viber/slike/ga110-crvena-1.jpg"}
+{"t": "2026-12-26T12:41:12", "woo": 900110, "event": "image_ok", "listing": 82465296, "url": "https://raw.githubusercontent.com/eldvinljajic/nuvio/claude/project-thread-ypylsa/keno-pik/viber/slike/ga110-crvena-2.jpg"}
+{"t": "2026-12-26T12:41:13", "woo": 900110, "event": "image_ok", "listing": 82465296, "url": "https://raw.githubusercontent.com/eldvinljajic/nuvio/claude/project-thread-ypylsa/keno-pik/viber/slike/ga110-crvena-3.jpg"}
+{"t": "2026-12-26T12:41:14", "woo": 900110, "event": "image_ok", "listing": 82465296, "url": "https://raw.githubusercontent.com/eldvinljajic/nuvio/claude/project-thread-ypylsa/keno-pik/viber/slike/ga110-crvena-4.jpg"}
+{"t": "2026-12-26T12:41:15", "woo": 900110, "event": "image_ok", "listing": 82465296, "url": "https://raw.githubusercontent.com/eldvinljajic/nuvio/claude/project-thread-ypylsa/keno-pik/viber/slike/ga110-crvena-5.jpg"}
+{"t": "2026-12-26T12:41:16", "woo": 900110, "event": "image_ok", "listing": 82465296, "url": "https://raw.githubusercontent.com/eldvinljajic/nuvio/claude/project-thread-ypylsa/keno-pik/viber/slike/ga110-crvena-6.jpg"}
+{"t": "2026-12-26T12:41:17", "woo": 900110, "event": "publish_response", "listing": 82465296, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-26T12:41:18", "woo": 900110, "event": "published_verified", "listing": 82465296}
