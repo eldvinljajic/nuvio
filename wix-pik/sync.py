@@ -169,6 +169,7 @@ for p,parent,variant,err in jobs:
     else: title=clean_title(parent['name'])
     names_try=[parent['name'],title] if not variant or single_variant else [title,old_title,html.unescape(parent['name'])+' - '+variant]
     R=RUCNO.get(str(p['id'])) or (RUCNO.get(str(parent['id'])) if not variant or single_variant else None)
+    if R and R.get('naslov'): title=clean_title(R['naslov']); names_try.append(title)   # PIK trazi bar 2 rijeci u naslovu
     ex=exists(p['id'],names_try,bool(R and R.get('ponovi_isteklo')),parent['id'])
     if not ex and not (R and R.get('ponovi_isteklo')): ex=slican([title,parent['name']])   # i naziv bez velicine
     if ex: skipped[ex.split(' #')[0]]+=1; PRESKOCENO.append((p['id'],title,ex)); continue

@@ -2876,7 +2876,8 @@
 "2438": {
 "category_id": 1104,
 "attributes": [],
-"naziv": "Kleme"
+"naziv": "Kleme",
+"naslov": "Kleme za električni čuvar"
 },
 "2771": {
 "category_id": 767,
@@ -3130,7 +3131,8 @@
 "11709": {
 "category_id": 656,
 "attributes": [],
-"naziv": "VetGel"
+"naziv": "VetGel",
+"naslov": "VetGel Kerbl 1000 ml"
 },
 "10836": {
 "category_id": 1272,
@@ -5612,6 +5614,13 @@
 }
 ],
 "naziv": "Borer za metal HSS / 2.00x49 mm"
+},
+"1605": {
+"category_id": 2074,
+"attributes": [],
+"naziv": "O-prsten",
+"naslov": "O-prsten za muzilicu",
+"napomena": "iz grupe \"Samo potpuno nove\", odbijen 25.12. zbog naslova od jedne rijeci"
 }
 }
 }
