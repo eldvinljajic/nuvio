@@ -7541,3 +7541,302 @@
 {"t": "2026-12-27T20:03:22", "woo": 28, "event": "image_ok", "listing": 82505418, "url": "https://wixshop.ba/wp-content/uploads/2026/12/nm-vrt-28-svjecica-simplex.webp"}
 {"t": "2026-12-27T20:03:23", "woo": 28, "event": "publish_response", "listing": 82505418, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
 {"t": "2026-12-27T20:03:24", "woo": 28, "event": "published_verified", "listing": 82505418}
+{"t": "2026-12-28T20:22:09", "woo": 2438, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1104, "city_id": 8, "country_id": 49, "title": "Kleme za električni čuvar", "description": "(25 znakova)", "price": 11.0, "sku_number": "WX-2438"}}
+{"t": "2026-12-28T20:22:10", "woo": 2438, "event": "create_ok", "listing": 82535854}
+{"t": "2026-12-28T20:22:12", "woo": 2438, "event": "image_ok", "listing": 82535854, "url": "https://wixshop.ba/wp-content/uploads/2026/12/nm-farm-2438-kleme.webp"}
+{"t": "2026-12-28T20:22:12", "woo": 2438, "event": "publish_response", "listing": 82535854, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-28T20:22:13", "woo": 2438, "event": "published_verified", "listing": 82535854}
+{"t": "2026-12-28T20:22:14", "woo": 56, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2492, "city_id": 8, "country_id": 49, "attributes": [{"id": 6784, "value": "Za trimere"}, {"id": 7683, "value": "Najlonske strune"}], "title": "Silk za trimer simplex okrugli 15m - 2.2 mm", "description": "(239 znakova)", "price": 2.4, "sku_number": "WX-56"}}
+{"t": "2026-12-28T20:22:16", "woo": 56, "event": "create_ok", "listing": 82535855}
+{"t": "2026-12-28T20:22:17", "woo": 56, "event": "image_ok", "listing": 82535855, "url": "https://wixshop.ba/wp-content/uploads/2026/12/nm-vrt-53-silk-za-trimer-simplex-okrugli-15m.webp"}
+{"t": "2026-12-28T20:22:18", "woo": 56, "event": "publish_response", "listing": 82535855, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-28T20:22:19", "woo": 56, "event": "published_verified", "listing": 82535855}
+{"t": "2026-12-28T20:22:20", "woo": 1539, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2632, "city_id": 8, "country_id": 49, "title": "Traka krep - 24mm x 30m", "description": "(226 znakova)", "price": 2.3, "sku_number": "WX-1539"}}
+{"t": "2026-12-28T20:22:21", "woo": 1539, "event": "create_ok", "listing": 82535857}
+{"t": "2026-12-28T20:22:22", "woo": 1539, "event": "image_ok", "listing": 82535857, "url": "https://wixshop.ba/wp-content/uploads/2019/12/traka-krep.jpg"}
+{"t": "2026-12-28T20:22:23", "woo": 1539, "event": "publish_response", "listing": 82535857, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-28T20:22:24", "woo": 1539, "event": "published_verified", "listing": 82535857}
+{"t": "2026-12-28T20:22:25", "woo": 1538, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2632, "city_id": 8, "country_id": 49, "title": "Traka krep - 18mm x 30m", "description": "(226 znakova)", "price": 2.2, "sku_number": "WX-1538"}}
+{"t": "2026-12-28T20:22:26", "woo": 1538, "event": "create_ok", "listing": 82535859}
+{"t": "2026-12-28T20:22:28", "woo": 1538, "event": "image_ok", "listing": 82535859, "url": "https://wixshop.ba/wp-content/uploads/2019/12/traka-krep.jpg"}
+{"t": "2026-12-28T20:22:29", "woo": 1538, "event": "publish_response", "listing": 82535859, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-28T20:22:30", "woo": 1538, "event": "published_verified", "listing": 82535859}
+{"t": "2026-12-28T20:22:31", "woo": 646, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1837, "city_id": 8, "country_id": 49, "attributes": [{"id": 7655, "value": "Ključevi"}], "title": "Ključ kombinovani Tolsen - 6mm", "description": "(392 znakova)", "price": 2.2, "sku_number": "WX-646"}}
+{"t": "2026-12-28T20:22:32", "woo": 646, "event": "create_ok", "listing": 82535861}
+{"t": "2026-12-28T20:22:34", "woo": 646, "event": "image_ok", "listing": 82535861, "url": "https://wixshop.ba/wp-content/uploads/2019/12/kljuc-kombinovani.jpg"}
+{"t": "2026-12-28T20:22:34", "woo": 646, "event": "publish_response", "listing": 82535861, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-28T20:22:35", "woo": 646, "event": "published_verified", "listing": 82535861}
+{"t": "2026-12-28T20:22:36", "woo": 647, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1837, "city_id": 8, "country_id": 49, "attributes": [{"id": 7655, "value": "Ključevi"}], "title": "Ključ kombinovani Tolsen - 7mm", "description": "(392 znakova)", "price": 2.2, "sku_number": "WX-647"}}
+{"t": "2026-12-28T20:22:38", "woo": 647, "event": "create_ok", "listing": 82535862}
+{"t": "2026-12-28T20:22:39", "woo": 647, "event": "image_ok", "listing": 82535862, "url": "https://wixshop.ba/wp-content/uploads/2019/12/kljuc-kombinovani.jpg"}
+{"t": "2026-12-28T20:22:40", "woo": 647, "event": "publish_response", "listing": 82535862, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-28T20:22:41", "woo": 647, "event": "published_verified", "listing": 82535862}
+{"t": "2026-12-28T20:22:42", "woo": 648, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1837, "city_id": 8, "country_id": 49, "attributes": [{"id": 7655, "value": "Ključevi"}], "title": "Ključ kombinovani Tolsen - 8mm", "description": "(392 znakova)", "price": 2.2, "sku_number": "WX-648"}}
+{"t": "2026-12-28T20:22:43", "woo": 648, "event": "create_ok", "listing": 82535866}
+{"t": "2026-12-28T20:22:44", "woo": 648, "event": "image_ok", "listing": 82535866, "url": "https://wixshop.ba/wp-content/uploads/2019/12/kljuc-kombinovani.jpg"}
+{"t": "2026-12-28T20:22:45", "woo": 648, "event": "publish_response", "listing": 82535866, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-28T20:22:46", "woo": 648, "event": "published_verified", "listing": 82535866}
+{"t": "2026-12-28T20:22:47", "woo": 55, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2492, "city_id": 8, "country_id": 49, "attributes": [{"id": 6784, "value": "Za trimere"}, {"id": 7683, "value": "Najlonske strune"}], "title": "Silk za trimer simplex okrugli 15m - 2.0 mm", "description": "(239 znakova)", "price": 2.2, "sku_number": "WX-55"}}
+{"t": "2026-12-28T20:22:49", "woo": 55, "event": "create_ok", "listing": 82535870}
+{"t": "2026-12-28T20:22:50", "woo": 55, "event": "image_ok", "listing": 82535870, "url": "https://wixshop.ba/wp-content/uploads/2026/12/nm-vrt-53-silk-za-trimer-simplex-okrugli-15m.webp"}
+{"t": "2026-12-28T20:22:51", "woo": 55, "event": "publish_response", "listing": 82535870, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-28T20:22:52", "woo": 55, "event": "published_verified", "listing": 82535870}
+{"t": "2026-12-28T20:22:53", "woo": 1519, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1126, "city_id": 8, "country_id": 49, "attributes": [{"id": 7553, "value": "Ostali alati"}], "title": "Četka za farbanje - 1", "description": "(213 znakova)", "price": 2.1, "sku_number": "WX-1519"}}
+{"t": "2026-12-28T20:22:54", "woo": 1519, "event": "create_ok", "listing": 82535871}
+{"t": "2026-12-28T20:22:55", "woo": 1519, "event": "image_ok", "listing": 82535871, "url": "https://wixshop.ba/wp-content/uploads/2019/12/cetka-za-farbanje.jpg"}
+{"t": "2026-12-28T20:22:56", "woo": 1519, "event": "publish_response", "listing": 82535871, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-28T20:22:57", "woo": 1519, "event": "published_verified", "listing": 82535871}
+{"t": "2026-12-28T20:22:58", "woo": 1162, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1126, "city_id": 8, "country_id": 49, "attributes": [{"id": 7553, "value": "Ostali alati"}], "title": "Ručka valjka", "description": "(223 znakova)", "price": 2.1, "sku_number": "WX-1162"}}
+{"t": "2026-12-28T20:23:00", "woo": 1162, "event": "create_ok", "listing": 82535872}
+{"t": "2026-12-28T20:23:01", "woo": 1162, "event": "image_ok", "listing": 82535872, "url": "https://wixshop.ba/wp-content/uploads/2026/12/nm-alat-1162-rucka-valjka.webp"}
+{"t": "2026-12-28T20:23:02", "woo": 1162, "event": "publish_response", "listing": 82535872, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-28T20:23:03", "woo": 1162, "event": "published_verified", "listing": 82535872}
+{"t": "2026-12-28T20:23:04", "woo": 46350, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 769, "city_id": 8, "country_id": 49, "attributes": [], "title": "LED traka COB - Utikač 220V za led traku", "description": "(877 znakova)", "price": 2.0, "sku_number": "WX-46350"}}
+{"t": "2026-12-28T20:23:05", "woo": 46350, "event": "create_ok", "listing": 82535877}
+{"t": "2026-12-28T20:23:07", "woo": 46350, "event": "image_ok", "listing": 82535877, "url": "https://wixshop.ba/wp-content/uploads/2026/12/nm-rasvjeta-55971-led-traka-cob.webp"}
+{"t": "2026-12-28T20:23:07", "woo": 46350, "event": "image_ok", "listing": 82535877, "url": "https://wixshop.ba/wp-content/uploads/2026/12/stjzl_512.jpg"}
+{"t": "2026-12-28T20:23:08", "woo": 46350, "event": "publish_response", "listing": 82535877, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-28T20:23:09", "woo": 46350, "event": "published_verified", "listing": 82535877}
+{"t": "2026-12-28T20:23:10", "woo": 27945, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1120, "city_id": 8, "country_id": 49, "attributes": [{"id": 7127, "value": "Prodaja"}], "title": "Ljepilo za brtvljenje 12g", "description": "(962 znakova)", "price": 2.0, "sku_number": "WX-27945"}}
+{"t": "2026-12-28T20:23:12", "woo": 27945, "event": "create_ok", "listing": 82535879}
+{"t": "2026-12-28T20:23:13", "woo": 27945, "event": "image_ok", "listing": 82535879, "url": "https://wixshop.ba/wp-content/uploads/2022/03/1.jpg"}
+{"t": "2026-12-28T20:23:14", "woo": 27945, "event": "image_ok", "listing": 82535879, "url": "https://wixshop.ba/wp-content/uploads/2026/12/ljepilo.webp"}
+{"t": "2026-12-28T20:23:15", "woo": 27945, "event": "publish_response", "listing": 82535879, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-28T20:23:16", "woo": 27945, "event": "published_verified", "listing": 82535879}
+{"t": "2026-12-28T20:23:17", "woo": 11936, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 802, "city_id": 8, "country_id": 49, "title": "Prskalica za crijevo NMG", "description": "(24 znakova)", "price": 2.0, "sku_number": "WX-11936"}}
+{"t": "2026-12-28T20:23:18", "woo": 11936, "event": "create_ok", "listing": 82535883}
+{"t": "2026-12-28T20:23:20", "woo": 11936, "event": "image_ok", "listing": 82535883, "url": "https://wixshop.ba/wp-content/uploads/2026/12/nm-vrt-11936-prskalica-za-crijevo-12-nmg.webp"}
+{"t": "2026-12-28T20:23:21", "woo": 11936, "event": "image_ok", "listing": 82535883, "url": "https://wixshop.ba/wp-content/uploads/2020/08/22.png"}
+{"t": "2026-12-28T20:23:21", "woo": 11936, "event": "publish_response", "listing": 82535883, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-28T20:23:23", "woo": 11936, "event": "published_verified", "listing": 82535883}
+{"t": "2026-12-28T20:23:24", "woo": 11929, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 802, "city_id": 8, "country_id": 49, "title": "Spojnica brza TPR NMG", "description": "(21 znakova)", "price": 2.0, "sku_number": "WX-11929"}}
+{"t": "2026-12-28T20:23:25", "woo": 11929, "event": "create_ok", "listing": 82535885}
+{"t": "2026-12-28T20:23:27", "woo": 11929, "event": "image_ok", "listing": 82535885, "url": "https://wixshop.ba/wp-content/uploads/2026/12/nm-vrt-11929-spojnica-brza-34-tpr-nmg.webp"}
+{"t": "2026-12-28T20:23:28", "woo": 11929, "event": "image_ok", "listing": 82535885, "url": "https://wixshop.ba/wp-content/uploads/2020/08/24.png"}
+{"t": "2026-12-28T20:23:28", "woo": 11929, "event": "publish_response", "listing": 82535885, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-28T20:23:29", "woo": 11929, "event": "published_verified", "listing": 82535885}
+{"t": "2026-12-28T20:23:30", "woo": 11926, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 802, "city_id": 8, "country_id": 49, "title": "Spojnica brza TPR NMG", "description": "(21 znakova)", "price": 2.0, "sku_number": "WX-11926"}}
+{"t": "2026-12-28T20:23:31", "woo": 11926, "event": "create_ok", "listing": 82535887}
+{"t": "2026-12-28T20:23:33", "woo": 11926, "event": "image_ok", "listing": 82535887, "url": "https://wixshop.ba/wp-content/uploads/2026/12/nm-vrt-11926-spojnica-brza-12-tpr-nmg.webp"}
+{"t": "2026-12-28T20:23:34", "woo": 11926, "event": "image_ok", "listing": 82535887, "url": "https://wixshop.ba/wp-content/uploads/2020/08/15.png"}
+{"t": "2026-12-28T20:23:35", "woo": 11926, "event": "publish_response", "listing": 82535887, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-28T20:23:36", "woo": 11926, "event": "published_verified", "listing": 82535887}
+{"t": "2026-12-28T20:23:37", "woo": 11690, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1543, "city_id": 8, "country_id": 49, "attributes": [{"id": 7060, "value": "Prodaja"}], "title": "Lijevak - 18cm", "description": "(35 znakova)", "price": 2.0, "sku_number": "WX-11690"}}
+{"t": "2026-12-28T20:23:38", "woo": 11690, "event": "create_ok", "listing": 82535889}
+{"t": "2026-12-28T20:23:40", "woo": 11690, "event": "image_ok", "listing": 82535889, "url": "https://wixshop.ba/wp-content/uploads/2026/12/nm-auto-11685-lijevak.webp"}
+{"t": "2026-12-28T20:23:41", "woo": 11690, "event": "image_ok", "listing": 82535889, "url": "https://wixshop.ba/wp-content/uploads/2020/06/cafaffa-imbuto-filtro-tagliere.jpg"}
+{"t": "2026-12-28T20:23:41", "woo": 11690, "event": "publish_response", "listing": 82535889, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-28T20:23:42", "woo": 11690, "event": "published_verified", "listing": 82535889}
+{"t": "2026-12-28T20:23:43", "woo": 10767, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2561, "city_id": 8, "country_id": 49, "attributes": [], "title": "Set nožića za skalpel trapezni", "description": "(636 znakova)", "price": 2.0, "sku_number": "WX-10767"}}
+{"t": "2026-12-28T20:23:45", "woo": 10767, "event": "create_ok", "listing": 82535893}
+{"t": "2026-12-28T20:23:46", "woo": 10767, "event": "image_ok", "listing": 82535893, "url": "https://wixshop.ba/wp-content/uploads/2026/12/nm-alat-10767-set-nozica-za-skalpel-trapezni.webp"}
+{"t": "2026-12-28T20:23:47", "woo": 10767, "event": "publish_response", "listing": 82535893, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-28T20:23:48", "woo": 10767, "event": "published_verified", "listing": 82535893}
+{"t": "2026-12-28T20:23:49", "woo": 10277, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 802, "city_id": 8, "country_id": 49, "title": "Šmrk za vodu K57102", "description": "(208 znakova)", "price": 2.0, "sku_number": "WX-10277"}}
+{"t": "2026-12-28T20:23:50", "woo": 10277, "event": "create_ok", "listing": 82535896}
+{"t": "2026-12-28T20:23:52", "woo": 10277, "event": "image_ok", "listing": 82535896, "url": "https://wixshop.ba/wp-content/uploads/2026/12/nm-vrt-10277-smrk-za-vodu-k57102.webp"}
+{"t": "2026-12-28T20:23:52", "woo": 10277, "event": "publish_response", "listing": 82535896, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-28T20:23:53", "woo": 10277, "event": "published_verified", "listing": 82535896}
+{"t": "2026-12-28T20:23:54", "woo": 1269, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2561, "city_id": 8, "country_id": 49, "attributes": [], "title": "Skalpel sa metalnim vođicama", "description": "(308 znakova)", "price": 2.0, "sku_number": "WX-1269"}}
+{"t": "2026-12-28T20:23:56", "woo": 1269, "event": "create_ok", "listing": 82535897}
+{"t": "2026-12-28T20:23:57", "woo": 1269, "event": "image_ok", "listing": 82535897, "url": "https://wixshop.ba/wp-content/uploads/2026/12/nm-alat-1269-skalpel-sa-metalnim-vodjicama.webp"}
+{"t": "2026-12-28T20:23:58", "woo": 1269, "event": "publish_response", "listing": 82535897, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-28T20:23:59", "woo": 1269, "event": "published_verified", "listing": 82535897}
+{"t": "2026-12-28T20:24:00", "woo": 1468, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1126, "city_id": 8, "country_id": 49, "attributes": [{"id": 7553, "value": "Špatule"}], "title": "Špahtla Tolsen - 100 mm", "description": "(248 znakova)", "price": 2.0, "sku_number": "WX-1468"}}
+{"t": "2026-12-28T20:24:02", "woo": 1468, "event": "create_ok", "listing": 82535899}
+{"t": "2026-12-28T20:24:03", "woo": 1468, "event": "image_ok", "listing": 82535899, "url": "https://wixshop.ba/wp-content/uploads/2019/12/spahtla.jpg"}
+{"t": "2026-12-28T20:24:04", "woo": 1468, "event": "publish_response", "listing": 82535899, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-28T20:24:04", "woo": 1468, "event": "published_verified", "listing": 82535899}
+{"t": "2026-12-28T20:24:05", "woo": 1118, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2561, "city_id": 8, "country_id": 49, "attributes": [], "title": "Nožići za skalpel trapezni 10 komada", "description": "(430 znakova)", "price": 2.0, "sku_number": "WX-1118"}}
+{"t": "2026-12-28T20:24:07", "woo": 1118, "event": "create_ok", "listing": 82535901}
+{"t": "2026-12-28T20:24:08", "woo": 1118, "event": "image_ok", "listing": 82535901, "url": "https://wixshop.ba/wp-content/uploads/2019/12/nozici-za-skalpel-trapezni-10-komada.jpg"}
+{"t": "2026-12-28T20:24:09", "woo": 1118, "event": "publish_response", "listing": 82535901, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-28T20:24:10", "woo": 1118, "event": "published_verified", "listing": 82535901}
+{"t": "2026-12-28T20:24:11", "woo": 412, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 746, "city_id": 8, "country_id": 49, "attributes": [{"id": 7709, "value": "Saksija"}], "title": "Saksija Venezia sa podmetačom - 18", "description": "(295 znakova)", "price": 2.0, "sku_number": "WX-412"}}
+{"t": "2026-12-28T20:24:12", "woo": 412, "event": "create_ok", "listing": 82535903}
+{"t": "2026-12-28T20:24:14", "woo": 412, "event": "image_ok", "listing": 82535903, "url": "https://wixshop.ba/wp-content/uploads/2019/12/saksija-venezia-sa-podmetacom.jpg"}
+{"t": "2026-12-28T20:24:14", "woo": 412, "event": "publish_response", "listing": 82535903, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-28T20:24:15", "woo": 412, "event": "published_verified", "listing": 82535903}
+{"t": "2026-12-28T20:24:16", "woo": 15127, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1953, "city_id": 8, "country_id": 49, "attributes": [{"id": 4675, "value": "Za željezo"}, {"id": 4676, "value": "93"}, {"id": 4677, "value": "5.5"}], "title": "Borer za metal HSS - 5.5x93 mm", "description": "(551 znakova)", "price": 1.95, "sku_number": "WX-15127"}}
+{"t": "2026-12-28T20:24:18", "woo": 15127, "event": "create_ok", "listing": 82535904}
+{"t": "2026-12-28T20:24:19", "woo": 15127, "event": "image_ok", "listing": 82535904, "url": "https://wixshop.ba/wp-content/uploads/2020/12/75105-75133.jpg"}
+{"t": "2026-12-28T20:24:20", "woo": 15127, "event": "publish_response", "listing": 82535904, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-28T20:24:21", "woo": 15127, "event": "published_verified", "listing": 82535904}
+{"t": "2026-12-28T20:24:22", "woo": 1494, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2632, "city_id": 8, "country_id": 49, "title": "Selotejp traka - 30m", "description": "(36 znakova)", "price": 1.9, "sku_number": "WX-1494"}}
+{"t": "2026-12-28T20:24:23", "woo": 1494, "event": "create_ok", "listing": 82535906}
+{"t": "2026-12-28T20:24:25", "woo": 1494, "event": "image_ok", "listing": 82535906, "url": "https://wixshop.ba/wp-content/uploads/2026/12/nm-alat-1206-selotejp-traka.webp"}
+{"t": "2026-12-28T20:24:25", "woo": 1494, "event": "publish_response", "listing": 82535906, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-28T20:24:26", "woo": 1494, "event": "published_verified", "listing": 82535906}
+{"t": "2026-12-28T20:24:27", "woo": 12050, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2632, "city_id": 8, "country_id": 49, "title": "Traka obostrano ljepljiva - 38mmx10m", "description": "(662 znakova)", "price": 1.8, "sku_number": "WX-12050"}}
+{"t": "2026-12-28T20:24:29", "woo": 12050, "event": "create_ok", "listing": 82535907}
+{"t": "2026-12-28T20:24:30", "woo": 12050, "event": "image_ok", "listing": 82535907, "url": "https://wixshop.ba/wp-content/uploads/2026/12/nm-alat-12046-traka-obostrano-ljepljiva.webp"}
+{"t": "2026-12-28T20:24:31", "woo": 12050, "event": "publish_response", "listing": 82535907, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-28T20:24:32", "woo": 12050, "event": "published_verified", "listing": 82535907}
+{"t": "2026-12-28T20:24:33", "woo": 1456, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1126, "city_id": 8, "country_id": 49, "attributes": [{"id": 7553, "value": "Špatule"}], "title": "Špahtla Tolsen - 80 mm", "description": "(247 znakova)", "price": 1.8, "sku_number": "WX-1456"}}
+{"t": "2026-12-28T20:24:34", "woo": 1456, "event": "create_ok", "listing": 82535909}
+{"t": "2026-12-28T20:24:36", "woo": 1456, "event": "image_ok", "listing": 82535909, "url": "https://wixshop.ba/wp-content/uploads/2019/12/spahtla.jpg"}
+{"t": "2026-12-28T20:24:36", "woo": 1456, "event": "publish_response", "listing": 82535909, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-28T20:24:37", "woo": 1456, "event": "published_verified", "listing": 82535909}
+{"t": "2026-12-28T20:24:38", "woo": 1302, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2027, "city_id": 8, "country_id": 49, "attributes": [{"id": 7148, "value": "Prodaja"}, {"id": 4729, "value": "Ostalo"}], "title": "Ispitivač napona", "description": "(193 znakova)", "price": 1.7, "sku_number": "WX-1302"}}
+{"t": "2026-12-28T20:24:40", "woo": 1302, "event": "create_ok", "listing": 82535910}
+{"t": "2026-12-28T20:24:41", "woo": 1302, "event": "image_ok", "listing": 82535910, "url": "https://wixshop.ba/wp-content/uploads/2026/12/nm-alat-1302-ispitivac-napona.webp"}
+{"t": "2026-12-28T20:24:42", "woo": 1302, "event": "publish_response", "listing": 82535910, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-28T20:24:43", "woo": 1302, "event": "published_verified", "listing": 82535910}
+{"t": "2026-12-28T20:24:44", "woo": 15126, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1953, "city_id": 8, "country_id": 49, "attributes": [{"id": 4675, "value": "Za željezo"}, {"id": 4676, "value": "85"}, {"id": 4677, "value": "5.0"}], "title": "Borer za metal HSS - 5.0x85 mm", "description": "(551 znakova)", "price": 1.6, "sku_number": "WX-15126"}}
+{"t": "2026-12-28T20:24:45", "woo": 15126, "event": "create_ok", "listing": 82535911}
+{"t": "2026-12-28T20:24:47", "woo": 15126, "event": "image_ok", "listing": 82535911, "url": "https://wixshop.ba/wp-content/uploads/2020/12/75105-75133.jpg"}
+{"t": "2026-12-28T20:24:47", "woo": 15126, "event": "publish_response", "listing": 82535911, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-28T20:24:48", "woo": 15126, "event": "published_verified", "listing": 82535911}
+{"t": "2026-12-28T20:24:49", "woo": 727, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2533, "city_id": 8, "country_id": 49, "attributes": [], "title": "Odvijač Tolsen - 3.0x75 mm", "description": "(372 znakova)", "price": 1.6, "sku_number": "WX-727"}}
+{"t": "2026-12-28T20:24:51", "woo": 727, "event": "create_ok", "listing": 82535912}
+{"t": "2026-12-28T20:24:52", "woo": 727, "event": "image_ok", "listing": 82535912, "url": "https://wixshop.ba/wp-content/uploads/2026/12/nm-alat-723-odvijac-tolsen.webp"}
+{"t": "2026-12-28T20:24:53", "woo": 727, "event": "publish_response", "listing": 82535912, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-28T20:24:54", "woo": 727, "event": "published_verified", "listing": 82535912}
+{"t": "2026-12-28T20:24:55", "woo": 46794, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1166, "city_id": 8, "country_id": 49, "attributes": [], "title": "Kuka inox za meso - 5x120mm", "description": "(47 znakova)", "price": 1.5, "sku_number": "WX-46794"}}
+{"t": "2026-12-28T20:24:56", "woo": 46794, "event": "create_ok", "listing": 82535915}
+{"t": "2026-12-28T20:24:58", "woo": 46794, "event": "image_ok", "listing": 82535915, "url": "https://wixshop.ba/wp-content/uploads/2026/12/nm-nastavak-61673-kuka-inox-za-meso.webp"}
+{"t": "2026-12-28T20:24:58", "woo": 46794, "event": "publish_response", "listing": 82535915, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-28T20:24:59", "woo": 46794, "event": "published_verified", "listing": 82535915}
+{"t": "2026-12-28T20:25:00", "woo": 37494, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2561, "city_id": 8, "country_id": 49, "attributes": [], "title": "Skalpel Tolsen Expert", "description": "(1092 znakova)", "price": 1.5, "sku_number": "WX-37494"}}
+{"t": "2026-12-28T20:25:02", "woo": 37494, "event": "create_ok", "listing": 82535919}
+{"t": "2026-12-28T20:25:03", "woo": 37494, "event": "image_ok", "listing": 82535919, "url": "https://wixshop.ba/wp-content/uploads/2026/12/nm-alat-53208-skalpel-tolsen-expert.webp"}
+{"t": "2026-12-28T20:25:04", "woo": 37494, "event": "publish_response", "listing": 82535919, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-28T20:25:05", "woo": 37494, "event": "published_verified", "listing": 82535919}
+{"t": "2026-12-28T20:25:06", "woo": 35679, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1543, "city_id": 8, "country_id": 49, "attributes": [{"id": 7060, "value": "Prodaja"}], "title": "Strugač Tolsen tools 175mm", "description": "(61 znakova)", "price": 1.5, "sku_number": "WX-35679"}}
+{"t": "2026-12-28T20:25:07", "woo": 35679, "event": "create_ok", "listing": 82535923}
+{"t": "2026-12-28T20:25:09", "woo": 35679, "event": "image_ok", "listing": 82535923, "url": "https://wixshop.ba/wp-content/uploads/2026/12/nm-alat-48916-strugac-tolsen-tools-175mm.webp"}
+{"t": "2026-12-28T20:25:09", "woo": 35679, "event": "publish_response", "listing": 82535923, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-28T20:25:10", "woo": 35679, "event": "published_verified", "listing": 82535923}
+{"t": "2026-12-28T20:25:11", "woo": 12049, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2632, "city_id": 8, "country_id": 49, "title": "Traka obostrano ljepljiva - 50mmx5m", "description": "(661 znakova)", "price": 1.5, "sku_number": "WX-12049"}}
+{"t": "2026-12-28T20:25:13", "woo": 12049, "event": "create_ok", "listing": 82535926}
+{"t": "2026-12-28T20:25:14", "woo": 12049, "event": "image_ok", "listing": 82535926, "url": "https://wixshop.ba/wp-content/uploads/2026/12/nm-alat-12046-traka-obostrano-ljepljiva.webp"}
+{"t": "2026-12-28T20:25:15", "woo": 12049, "event": "publish_response", "listing": 82535926, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-28T20:25:16", "woo": 12049, "event": "published_verified", "listing": 82535926}
+{"t": "2026-12-28T20:25:17", "woo": 1549, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2650, "city_id": 8, "country_id": 49, "attributes": [{"id": 7005, "value": "Za metal"}], "title": "Ploča rezna za metal - 115 mm", "description": "(321 znakova)", "price": 1.5, "sku_number": "WX-1549"}}
+{"t": "2026-12-28T20:25:18", "woo": 1549, "event": "create_ok", "listing": 82535929}
+{"t": "2026-12-28T20:25:20", "woo": 1549, "event": "image_ok", "listing": 82535929, "url": "https://wixshop.ba/wp-content/uploads/2026/12/nm-alat-1386-ploca-rezna-za-metal.webp"}
+{"t": "2026-12-28T20:25:20", "woo": 1549, "event": "publish_response", "listing": 82535929, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-28T20:25:21", "woo": 1549, "event": "published_verified", "listing": 82535929}
+{"t": "2026-12-28T20:25:22", "woo": 1455, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1126, "city_id": 8, "country_id": 49, "attributes": [{"id": 7553, "value": "Špatule"}], "title": "Špahtla Tolsen - 50 mm", "description": "(247 znakova)", "price": 1.5, "sku_number": "WX-1455"}}
+{"t": "2026-12-28T20:25:24", "woo": 1455, "event": "create_ok", "listing": 82535930}
+{"t": "2026-12-28T20:25:25", "woo": 1455, "event": "image_ok", "listing": 82535930, "url": "https://wixshop.ba/wp-content/uploads/2019/12/spahtla.jpg"}
+{"t": "2026-12-28T20:25:26", "woo": 1455, "event": "publish_response", "listing": 82535930, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-28T20:25:27", "woo": 1455, "event": "published_verified", "listing": 82535930}
+{"t": "2026-12-28T20:25:28", "woo": 54, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2492, "city_id": 8, "country_id": 49, "attributes": [{"id": 6784, "value": "Za trimere"}, {"id": 7683, "value": "Najlonske strune"}], "title": "Silk za trimer simplex okrugli 15m - 1.6 mm", "description": "(239 znakova)", "price": 1.5, "sku_number": "WX-54"}}
+{"t": "2026-12-28T20:25:29", "woo": 54, "event": "create_ok", "listing": 82535932}
+{"t": "2026-12-28T20:25:31", "woo": 54, "event": "image_ok", "listing": 82535932, "url": "https://wixshop.ba/wp-content/uploads/2026/12/nm-vrt-53-silk-za-trimer-simplex-okrugli-15m.webp"}
+{"t": "2026-12-28T20:25:31", "woo": 54, "event": "publish_response", "listing": 82535932, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-28T20:25:32", "woo": 54, "event": "published_verified", "listing": 82535932}
+{"t": "2026-12-28T20:25:33", "woo": 11923, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 802, "city_id": 8, "country_id": 49, "title": "Spojnica brza NMG", "description": "(36 znakova)", "price": 1.3, "sku_number": "WX-11923"}}
+{"t": "2026-12-28T20:25:35", "woo": 11923, "event": "create_ok", "listing": 82535935}
+{"t": "2026-12-28T20:25:36", "woo": 11923, "event": "image_ok", "listing": 82535935, "url": "https://wixshop.ba/wp-content/uploads/2026/12/nm-vrt-11923-spojnica-brza-12-nmg.webp"}
+{"t": "2026-12-28T20:25:37", "woo": 11923, "event": "image_ok", "listing": 82535935, "url": "https://wixshop.ba/wp-content/uploads/2020/08/25.png"}
+{"t": "2026-12-28T20:25:38", "woo": 11923, "event": "publish_response", "listing": 82535935, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-28T20:25:39", "woo": 11923, "event": "published_verified", "listing": 82535935}
+{"t": "2026-12-28T20:25:40", "woo": 10763, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2561, "city_id": 8, "country_id": 49, "attributes": [], "title": "Skalper plastični", "description": "(525 znakova)", "price": 1.3, "sku_number": "WX-10763"}}
+{"t": "2026-12-28T20:25:41", "woo": 10763, "event": "create_ok", "listing": 82535939}
+{"t": "2026-12-28T20:25:43", "woo": 10763, "event": "image_ok", "listing": 82535939, "url": "https://wixshop.ba/wp-content/uploads/2019/12/skalper-plasticni.jpg"}
+{"t": "2026-12-28T20:25:43", "woo": 10763, "event": "publish_response", "listing": 82535939, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-28T20:25:44", "woo": 10763, "event": "published_verified", "listing": 82535939}
+{"t": "2026-12-28T20:25:46", "woo": 15125, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1953, "city_id": 8, "country_id": 49, "attributes": [{"id": 4675, "value": "Za željezo"}, {"id": 4676, "value": "80"}, {"id": 4677, "value": "4.5"}], "title": "Borer za metal HSS - 4.5x 80 mm", "description": "(552 znakova)", "price": 1.2, "sku_number": "WX-15125"}}
+{"t": "2026-12-28T20:25:47", "woo": 15125, "event": "create_ok", "listing": 82535942}
+{"t": "2026-12-28T20:25:49", "woo": 15125, "event": "image_ok", "listing": 82535942, "url": "https://wixshop.ba/wp-content/uploads/2020/12/75105-75133.jpg"}
+{"t": "2026-12-28T20:25:49", "woo": 15125, "event": "publish_response", "listing": 82535942, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-28T20:25:50", "woo": 15125, "event": "published_verified", "listing": 82535942}
+{"t": "2026-12-28T20:25:51", "woo": 10768, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2561, "city_id": 8, "country_id": 49, "attributes": [], "title": "Set nožića za skalpel", "description": "(202 znakova)", "price": 1.2, "sku_number": "WX-10768"}}
+{"t": "2026-12-28T20:25:52", "woo": 10768, "event": "create_ok", "listing": 82535944}
+{"t": "2026-12-28T20:25:54", "woo": 10768, "event": "image_ok", "listing": 82535944, "url": "https://wixshop.ba/wp-content/uploads/2019/12/set-nozica-za-skalpel.jpg"}
+{"t": "2026-12-28T20:25:54", "woo": 10768, "event": "publish_response", "listing": 82535944, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-28T20:25:55", "woo": 10768, "event": "published_verified", "listing": 82535944}
+{"t": "2026-12-28T20:25:57", "woo": 1244, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2561, "city_id": 8, "country_id": 49, "attributes": [], "title": "Set nožića za skalpel 10 komada", "description": "(269 znakova)", "price": 1.2, "sku_number": "WX-1244"}}
+{"t": "2026-12-28T20:25:58", "woo": 1244, "event": "create_ok", "listing": 82535948}
+{"t": "2026-12-28T20:25:59", "woo": 1244, "event": "image_ok", "listing": 82535948, "url": "https://wixshop.ba/wp-content/uploads/2026/12/nm-alat-1244-set-nozica-za-skalpel-10-komada.webp"}
+{"t": "2026-12-28T20:26:00", "woo": 1244, "event": "publish_response", "listing": 82535948, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-28T20:26:01", "woo": 1244, "event": "published_verified", "listing": 82535948}
+{"t": "2026-12-28T20:26:02", "woo": 1454, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1126, "city_id": 8, "country_id": 49, "attributes": [{"id": 7553, "value": "Špatule"}], "title": "Špahtla Tolsen - 30 mm", "description": "(247 znakova)", "price": 1.2, "sku_number": "WX-1454"}}
+{"t": "2026-12-28T20:26:03", "woo": 1454, "event": "create_ok", "listing": 82535950}
+{"t": "2026-12-28T20:26:05", "woo": 1454, "event": "image_ok", "listing": 82535950, "url": "https://wixshop.ba/wp-content/uploads/2019/12/spahtla.jpg"}
+{"t": "2026-12-28T20:26:05", "woo": 1454, "event": "publish_response", "listing": 82535950, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-28T20:26:06", "woo": 1454, "event": "published_verified", "listing": 82535950}
+{"t": "2026-12-28T20:26:08", "woo": 46793, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1166, "city_id": 8, "country_id": 49, "attributes": [], "title": "Kuka inox za meso - 4x100mm", "description": "(47 znakova)", "price": 1.0, "sku_number": "WX-46793"}}
+{"t": "2026-12-28T20:26:09", "woo": 46793, "event": "create_ok", "listing": 82535955}
+{"t": "2026-12-28T20:26:10", "woo": 46793, "event": "image_ok", "listing": 82535955, "url": "https://wixshop.ba/wp-content/uploads/2026/12/nm-nastavak-61673-kuka-inox-za-meso.webp"}
+{"t": "2026-12-28T20:26:11", "woo": 46793, "event": "publish_response", "listing": 82535955, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-28T20:26:12", "woo": 46793, "event": "published_verified", "listing": 82535955}
+{"t": "2026-12-28T20:26:13", "woo": 31547, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 868, "city_id": 8, "country_id": 49, "attributes": [{"id": 7219, "value": "Prodaja"}], "title": "Zaštitna folija 4x5m NMGarden", "description": "(347 znakova)", "price": 1.0, "sku_number": "WX-31547"}}
+{"t": "2026-12-28T20:26:14", "woo": 31547, "event": "create_ok", "listing": 82535957}
+{"t": "2026-12-28T20:26:16", "woo": 31547, "event": "image_ok", "listing": 82535957, "url": "https://wixshop.ba/wp-content/uploads/2023/06/Zastitna-folija.jpg"}
+{"t": "2026-12-28T20:26:16", "woo": 31547, "event": "publish_response", "listing": 82535957, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-28T20:26:17", "woo": 31547, "event": "published_verified", "listing": 82535957}
+{"t": "2026-12-28T20:26:19", "woo": 17199, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2652, "city_id": 8, "country_id": 49, "attributes": [{"id": 7008, "value": "PVC"}], "title": "Plastične vezice crne - 2.5x100 mm", "description": "(613 znakova)", "price": 1.0, "sku_number": "WX-17199"}}
+{"t": "2026-12-28T20:26:20", "woo": 17199, "event": "create_ok", "listing": 82535959}
+{"t": "2026-12-28T20:26:21", "woo": 17199, "event": "image_ok", "listing": 82535959, "url": "https://wixshop.ba/wp-content/uploads/2026/12/nm-alat-17198-plasticne-vezice-crne.webp"}
+{"t": "2026-12-28T20:26:22", "woo": 17199, "event": "publish_response", "listing": 82535959, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-28T20:26:23", "woo": 17199, "event": "published_verified", "listing": 82535959}
+{"t": "2026-12-28T20:26:24", "woo": 12048, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2632, "city_id": 8, "country_id": 49, "title": "Traka obostrano ljepljiva - 38mmx5m", "description": "(661 znakova)", "price": 1.0, "sku_number": "WX-12048"}}
+{"t": "2026-12-28T20:26:25", "woo": 12048, "event": "create_ok", "listing": 82535962}
+{"t": "2026-12-28T20:26:27", "woo": 12048, "event": "image_ok", "listing": 82535962, "url": "https://wixshop.ba/wp-content/uploads/2026/12/nm-alat-12046-traka-obostrano-ljepljiva.webp"}
+{"t": "2026-12-28T20:26:27", "woo": 12048, "event": "publish_response", "listing": 82535962, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-28T20:26:28", "woo": 12048, "event": "published_verified", "listing": 82535962}
+{"t": "2026-12-28T20:26:30", "woo": 11933, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 802, "city_id": 8, "country_id": 49, "title": "Spojnica za slavinu - NMG", "description": "(25 znakova)", "price": 1.0, "sku_number": "WX-11933"}}
+{"t": "2026-12-28T20:26:31", "woo": 11933, "event": "create_ok", "listing": 82535966}
+{"t": "2026-12-28T20:26:32", "woo": 11933, "event": "image_ok", "listing": 82535966, "url": "https://wixshop.ba/wp-content/uploads/2026/12/nm-vrt-11933-spojnica-za-slavinu-12-34-nmg.webp"}
+{"t": "2026-12-28T20:26:33", "woo": 11933, "event": "image_ok", "listing": 82535966, "url": "https://wixshop.ba/wp-content/uploads/2020/08/16.png"}
+{"t": "2026-12-28T20:26:34", "woo": 11933, "event": "publish_response", "listing": 82535966, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-28T20:26:35", "woo": 11933, "event": "published_verified", "listing": 82535966}
+{"t": "2026-12-28T20:26:36", "woo": 1605, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2074, "city_id": 8, "country_id": 49, "title": "O-prsten za muzilicu", "description": "(20 znakova)", "price": 1.0, "sku_number": "WX-1605"}}
+{"t": "2026-12-28T20:26:37", "woo": 1605, "event": "create_ok", "listing": 82535968}
+{"t": "2026-12-28T20:26:39", "woo": 1605, "event": "image_ok", "listing": 82535968, "url": "https://wixshop.ba/wp-content/uploads/2026/12/nm-muza-1605-o-prsten.webp"}
+{"t": "2026-12-28T20:26:40", "woo": 1605, "event": "publish_response", "listing": 82535968, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-28T20:26:41", "woo": 1605, "event": "published_verified", "listing": 82535968}
+{"t": "2026-12-28T20:26:42", "woo": 1506, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2652, "city_id": 8, "country_id": 49, "attributes": [{"id": 7008, "value": "PVC"}], "title": "Plastične vezice - 2.5x100 mm", "description": "(163 znakova)", "price": 1.0, "sku_number": "WX-1506"}}
+{"t": "2026-12-28T20:26:43", "woo": 1506, "event": "create_ok", "listing": 82535971}
+{"t": "2026-12-28T20:26:44", "woo": 1506, "event": "image_ok", "listing": 82535971, "url": "https://wixshop.ba/wp-content/uploads/2019/12/plasticne-vezice.jpg"}
+{"t": "2026-12-28T20:26:45", "woo": 1506, "event": "publish_response", "listing": 82535971, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-28T20:26:46", "woo": 1506, "event": "published_verified", "listing": 82535971}
+{"t": "2026-12-28T20:26:47", "woo": 1502, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2650, "city_id": 8, "country_id": 49, "attributes": [{"id": 7005, "value": "Za metal"}], "title": "Ploča rezna za metal i čelik - 115 mm", "description": "(270 znakova)", "price": 1.0, "sku_number": "WX-1502"}}
+{"t": "2026-12-28T20:26:48", "woo": 1502, "event": "create_ok", "listing": 82535974}
+{"t": "2026-12-28T20:26:50", "woo": 1502, "event": "image_ok", "listing": 82535974, "url": "https://wixshop.ba/wp-content/uploads/2026/12/nm-alat-1227-ploca-rezna-za-metal-i-celik.webp"}
+{"t": "2026-12-28T20:26:51", "woo": 1502, "event": "publish_response", "listing": 82535974, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-28T20:26:52", "woo": 1502, "event": "published_verified", "listing": 82535974}
+{"t": "2026-12-28T20:26:53", "woo": 1158, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2632, "city_id": 8, "country_id": 49, "title": "Traka izolir", "description": "(303 znakova)", "price": 1.0, "sku_number": "WX-1158"}}
+{"t": "2026-12-28T20:26:54", "woo": 1158, "event": "create_ok", "listing": 82535976}
+{"t": "2026-12-28T20:26:56", "woo": 1158, "event": "image_ok", "listing": 82535976, "url": "https://wixshop.ba/wp-content/uploads/2026/12/nm-alat-1158-traka-izolir.webp"}
+{"t": "2026-12-28T20:26:56", "woo": 1158, "event": "publish_response", "listing": 82535976, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-28T20:26:57", "woo": 1158, "event": "published_verified", "listing": 82535976}
+{"t": "2026-12-28T20:26:58", "woo": 15124, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1953, "city_id": 8, "country_id": 49, "attributes": [{"id": 4675, "value": "Za željezo"}, {"id": 4676, "value": "75"}, {"id": 4677, "value": "4.0"}], "title": "Borer za metal HSS - 4.0 x 75 mm", "description": "(553 znakova)", "price": 0.9, "sku_number": "WX-15124"}}
+{"t": "2026-12-28T20:26:59", "woo": 15124, "event": "create_ok", "listing": 82535977}
+{"t": "2026-12-28T20:27:01", "woo": 15124, "event": "image_ok", "listing": 82535977, "url": "https://wixshop.ba/wp-content/uploads/2020/12/75105-75133.jpg"}
+{"t": "2026-12-28T20:27:02", "woo": 15124, "event": "publish_response", "listing": 82535977, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-28T20:27:03", "woo": 15124, "event": "published_verified", "listing": 82535977}
+{"t": "2026-12-28T20:27:04", "woo": 46792, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1166, "city_id": 8, "country_id": 49, "attributes": [], "title": "Kuka inox za meso - 3x60 mm", "description": "(47 znakova)", "price": 0.8, "sku_number": "WX-46792"}}
+{"t": "2026-12-28T20:27:05", "woo": 46792, "event": "create_ok", "listing": 82535978}
+{"t": "2026-12-28T20:27:07", "woo": 46792, "event": "image_ok", "listing": 82535978, "url": "https://wixshop.ba/wp-content/uploads/2026/12/nm-nastavak-61673-kuka-inox-za-meso.webp"}
+{"t": "2026-12-28T20:27:07", "woo": 46792, "event": "publish_response", "listing": 82535978, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-28T20:27:08", "woo": 46792, "event": "published_verified", "listing": 82535978}
+{"t": "2026-12-28T20:27:09", "woo": 35786, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1543, "city_id": 8, "country_id": 49, "attributes": [{"id": 7060, "value": "Prodaja"}], "title": "Marker trajni Tolsen", "description": "(54 znakova)", "price": 0.8, "sku_number": "WX-35786"}}
+{"t": "2026-12-28T20:27:10", "woo": 35786, "event": "create_ok", "listing": 82535979}
+{"t": "2026-12-28T20:27:12", "woo": 35786, "event": "image_ok", "listing": 82535979, "url": "https://wixshop.ba/wp-content/uploads/2026/12/nm-alat-48948-marker-trajni-tolsen.webp"}
+{"t": "2026-12-28T20:27:13", "woo": 35786, "event": "image_ok", "listing": 82535979, "url": "https://wixshop.ba/wp-content/uploads/2025/02/PERMANENT-MARKER-1.jpg"}
+{"t": "2026-12-28T20:27:14", "woo": 35786, "event": "publish_response", "listing": 82535979, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-28T20:27:15", "woo": 35786, "event": "published_verified", "listing": 82535979}
+{"t": "2026-12-28T20:27:16", "woo": 15123, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1953, "city_id": 8, "country_id": 49, "attributes": [{"id": 4675, "value": "Za željezo"}, {"id": 4676, "value": "70"}, {"id": 4677, "value": "3.5"}], "title": "Borer za metal HSS - 3.5x70 mm", "description": "(551 znakova)", "price": 0.8, "sku_number": "WX-15123"}}
+{"t": "2026-12-28T20:27:17", "woo": 15123, "event": "create_ok", "listing": 82535982}
+{"t": "2026-12-28T20:27:19", "woo": 15123, "event": "image_ok", "listing": 82535982, "url": "https://wixshop.ba/wp-content/uploads/2020/12/75105-75133.jpg"}
+{"t": "2026-12-28T20:27:19", "woo": 15123, "event": "publish_response", "listing": 82535982, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-28T20:27:20", "woo": 15123, "event": "published_verified", "listing": 82535982}
+{"t": "2026-12-28T20:27:21", "woo": 1143, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1717, "city_id": 8, "country_id": 49, "attributes": [{"id": 7199, "value": "Prodaja"}], "title": "Teflon traka", "description": "(289 znakova)", "price": 0.6, "sku_number": "WX-1143"}}
+{"t": "2026-12-28T20:27:22", "woo": 1143, "event": "create_ok", "listing": 82535983}
+{"t": "2026-12-28T20:27:24", "woo": 1143, "event": "image_ok", "listing": 82535983, "url": "https://wixshop.ba/wp-content/uploads/2019/12/teflon-traka.jpg"}
+{"t": "2026-12-28T20:27:25", "woo": 1143, "event": "publish_response", "listing": 82535983, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-28T20:27:26", "woo": 1143, "event": "published_verified", "listing": 82535983}
+{"t": "2026-12-28T20:27:27", "woo": 35498, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 656, "city_id": 8, "country_id": 49, "attributes": [{"id": 7158, "value": "Prodaja"}], "title": "Bočica za sjeme 100ml", "description": "(21 znakova)", "price": 0.4, "sku_number": "WX-35498"}}
+{"t": "2026-12-28T20:27:28", "woo": 35498, "event": "create_ok", "listing": 82535984}
+{"t": "2026-12-28T20:27:29", "woo": 35498, "event": "image_ok", "listing": 82535984, "url": "https://wixshop.ba/wp-content/uploads/2024/12/bocice-za-sjeme.jpg"}
+{"t": "2026-12-28T20:27:30", "woo": 35498, "event": "publish_response", "listing": 82535984, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-28T20:27:31", "woo": 35498, "event": "published_verified", "listing": 82535984}
+{"t": "2026-12-28T20:27:32", "woo": 15122, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1953, "city_id": 8, "country_id": 49, "attributes": [{"id": 4675, "value": "Za željezo"}, {"id": 4676, "value": "49"}, {"id": 4677, "value": "2.00"}], "title": "Borer za metal HSS - 2.00x49 mm", "description": "(552 znakova)", "price": 0.35, "sku_number": "WX-15122"}}
+{"t": "2026-12-28T20:27:34", "woo": 15122, "event": "create_ok", "listing": 82535986}
+{"t": "2026-12-28T20:27:35", "woo": 15122, "event": "image_ok", "listing": 82535986, "url": "https://wixshop.ba/wp-content/uploads/2020/12/75105-75133.jpg"}
+{"t": "2026-12-28T20:27:36", "woo": 15122, "event": "publish_response", "listing": 82535986, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-28T20:27:37", "woo": 15122, "event": "published_verified", "listing": 82535986}
