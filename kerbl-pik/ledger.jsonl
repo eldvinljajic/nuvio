@@ -5383,3 +5383,18 @@
 {"t": "2026-12-25T08:10:39", "woo": 1605, "event": "image_ok", "listing": 82423590, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/o-prsten-1.jpg"}
 {"t": "2026-12-25T08:10:39", "woo": 1605, "event": "publish_response", "listing": 82423590, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
 {"t": "2026-12-25T08:10:40", "woo": 1605, "event": "published_verified", "listing": 82423590}
+{"t": "2026-12-29T06:25:49", "woo": 65247, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2074, "city_id": 8, "country_id": 49, "title": "Sabirnik mlijeka komplet veći Akcay", "description": "(825 znakova)", "price": 29.0, "sku_number": "EG-65247"}}
+{"t": "2026-12-29T06:25:51", "woo": 65247, "event": "create_ok", "listing": 82541809}
+{"t": "2026-12-29T06:25:52", "woo": 65247, "event": "image_ok", "listing": 82541809, "url": "https://eurogarden.ba/wp-content/uploads/2026/12/sabirnik-mlijeka-akcay-veci.webp"}
+{"t": "2026-12-29T06:25:53", "woo": 65247, "event": "publish_response", "listing": 82541809, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-29T06:25:54", "woo": 65247, "event": "published_verified", "listing": 82541809}
+{"t": "2026-12-29T06:25:55", "woo": 65245, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2074, "city_id": 8, "country_id": 49, "title": "Filter - auspuh suhe muzilice", "description": "(911 znakova)", "price": 23.0, "sku_number": "EG-65245"}}
+{"t": "2026-12-29T06:25:56", "woo": 65245, "event": "create_ok", "listing": 82541811}
+{"t": "2026-12-29T06:25:58", "woo": 65245, "event": "image_ok", "listing": 82541811, "url": "https://eurogarden.ba/wp-content/uploads/2026/12/yp-yd-5169-600.webp"}
+{"t": "2026-12-29T06:25:58", "woo": 65245, "event": "publish_response", "listing": 82541811, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-29T06:25:59", "woo": 65245, "event": "published_verified", "listing": 82541811}
+{"t": "2026-12-29T06:26:00", "woo": 65249, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 656, "city_id": 8, "country_id": 49, "attributes": [{"id": 7158, "value": "Prodaja"}], "title": "Posuda za dezinfekciju sisa uranjanjem Akcay", "description": "(780 znakova)", "price": 8.0, "sku_number": "EG-65249"}}
+{"t": "2026-12-29T06:26:02", "woo": 65249, "event": "create_ok", "listing": 82541812}
+{"t": "2026-12-29T06:26:03", "woo": 65249, "event": "image_ok", "listing": 82541812, "url": "https://eurogarden.ba/wp-content/uploads/2026/12/posuda-za-uranjanje.webp"}
+{"t": "2026-12-29T06:26:04", "woo": 65249, "event": "publish_response", "listing": 82541812, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-29T06:26:05", "woo": 65249, "event": "published_verified", "listing": 82541812}
