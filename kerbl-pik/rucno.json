@@ -3115,6 +3115,34 @@
    "naslov": "O-prsten za muzilicu",
    "naziv": "O-prsten",
    "dokaz": "kategorija iz automatske mape; naslov odobrio Eldvin 25.12.2026 (PIK trazi najmanje 2 rijeci)"
+  },
+  "62575": {
+   "category_id": 370,
+   "attributes": [],
+   "naziv": "ATV Quad BestMoto 250 ccm GA208",
+   "dokaz": "Eldvin 30.12.2026 trazio kvadove na Kerblshop; kategorija 370 kao postojeci kvad 82252211 na istom nalogu i kvadovi na KPonlineshop (aktivni)",
+   "kratki_opis": true
+  },
+  "62566": {
+   "category_id": 370,
+   "attributes": [],
+   "naziv": "ATV Quad BestMoto 230 ccm GA204",
+   "dokaz": "Eldvin 30.12.2026 trazio kvadove na Kerblshop; kategorija 370 kao postojeci kvad 82252211 na istom nalogu i kvadovi na KPonlineshop (aktivni)",
+   "kratki_opis": true
+  },
+  "62559": {
+   "category_id": 370,
+   "attributes": [],
+   "naziv": "ATV Quad BestMoto 200 ccm GA203",
+   "dokaz": "Eldvin 30.12.2026 trazio kvadove na Kerblshop; kategorija 370 kao postojeci kvad 82252211 na istom nalogu i kvadovi na KPonlineshop (aktivni)",
+   "kratki_opis": true
+  },
+  "62552": {
+   "category_id": 370,
+   "attributes": [],
+   "naziv": "ATV Quad BestMoto 49 ccm",
+   "dokaz": "Eldvin 30.12.2026 trazio kvadove na Kerblshop; kategorija 370 kao postojeci kvad 82252211 na istom nalogu i kvadovi na KPonlineshop (aktivni)",
+   "kratki_opis": true
   }
  }
 }

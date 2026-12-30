@@ -176,6 +176,7 @@ for p,parent,variant,err in jobs:
             cat=b[0]; why,extra,has_attrs,_=category_ok(cat)
     if why: review.append({'woo':p['id'],'naziv':html.unescape(parent['name'])+(' / '+variant if variant and not single_variant else ''),'cijena':price,'razlog':why,'link':parent['permalink']}); continue
     desc=text(p.get('description')) or text(parent.get('description')) or text(parent.get('short_description')) or title
+    if R and R.get('kratki_opis') and text(parent.get('short_description')): desc=text(parent['short_description'])+'\n\n'+desc   # uvod s eurogarden.ba ispred specifikacije
     if single_variant and R and R.get('naziv_varijanti'): variant=variant.replace('Dostupne varijante',R['naziv_varijanti'],1)
     if variant: desc=(variant if single_variant else 'Varijanta: '+variant)+'\n\n'+desc
     if len(desc)<20: desc=title+'\n\n'+desc
