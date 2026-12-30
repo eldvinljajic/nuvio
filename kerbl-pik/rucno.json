@@ -3143,6 +3143,38 @@
    "naziv": "ATV Quad BestMoto 49 ccm",
    "dokaz": "Eldvin 30.12.2026 trazio kvadove na Kerblshop; kategorija 370 kao postojeci kvad 82252211 na istom nalogu i kvadovi na KPonlineshop (aktivni)",
    "kratki_opis": true
+  },
+  "62280": {
+   "category_id": 370,
+   "attributes": [],
+   "dokaz": "Eldvin 30.12.2026 odobrio objavu na Kerblshop u kategoriji 370 (isto kao ostali kvadovi)",
+   "naziv": "ATV Quad Best Kids 125 ccm"
+  },
+  "62305": {
+   "category_id": 370,
+   "attributes": [],
+   "dokaz": "Eldvin 30.12.2026 odobrio objavu na Kerblshop u kategoriji 370 (isto kao ostali kvadovi)",
+   "naziv": "ATV Quad Saidecar G9 Explorer 400cc",
+   "naslov": "ATV Quad Saidecar G9 Explorer 400cc - 4x4, T3B + kofer",
+   "kratki_opis": true,
+   "opis_do": "\nSpreman za svaki izazov",
+   "naziv_varijanti": "Dostupne boje"
+  },
+  "62201": {
+   "category_id": 370,
+   "attributes": [],
+   "dokaz": "Eldvin 30.12.2026 odobrio objavu na Kerblshop u kategoriji 370 (isto kao ostali kvadovi)",
+   "naziv": "ATV Quad BRC MUD PRO 1000 cc, 30 inch",
+   "opis_do": "\nZašto odabrati ATV Quad"
+  },
+  "62194": {
+   "category_id": 370,
+   "attributes": [],
+   "dokaz": "Eldvin 30.12.2026 odobrio objavu na Kerblshop u kategoriji 370 (isto kao ostali kvadovi)",
+   "naziv": "ATV Quad BRC MUD PRO 1000 cc, 28 inch",
+   "naslov": "ATV Quad BRC MUD PRO 1000 cc - 92 KS, 4x4, EPS, gume 28 inch",
+   "opis_do": "\nZašto odabrati ATV Quad",
+   "naziv_varijanti": "Dostupne boje"
   }
  }
 }
