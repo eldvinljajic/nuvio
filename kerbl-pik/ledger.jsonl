@@ -5411,3 +5411,56 @@
 {"t": "2026-12-31T06:25:35", "woo": 55529, "event": "image_ok", "listing": 82602034, "url": "https://eurogarden.ba/wp-content/uploads/2026/12/rc-drift-gt3-rs-4wd-1-43.webp"}
 {"t": "2026-12-31T06:25:36", "woo": 55529, "event": "publish_response", "listing": 82602034, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
 {"t": "2026-12-31T06:25:37", "woo": 55529, "event": "published_verified", "listing": 82602034}
+{"t": "2026-12-31T06:31:51", "woo": 65306, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1190, "city_id": 8, "country_id": 49, "attributes": [{"id": 7079, "value": "Prodaja"}], "title": "Motorna freza kopačica Simplex SX1350DE", "description": "(3478 znakova)", "price": 1949.0, "sku_number": "EG-65306"}}
+{"t": "2026-12-31T06:31:52", "woo": 65306, "event": "create_ok", "listing": 82602068}
+{"t": "2026-12-31T06:31:55", "woo": 65306, "event": "image_ok", "listing": 82602068, "url": "https://eurogarden.ba/wp-content/uploads/2026/12/motorna-freza-simplex-sx1350dse-komplet-vrt.webp"}
+{"t": "2026-12-31T06:31:56", "woo": 65306, "event": "image_ok", "listing": 82602068, "url": "https://eurogarden.ba/wp-content/uploads/2026/12/simplex-sx1350dse-komplet.webp"}
+{"t": "2026-12-31T06:31:58", "woo": 65306, "event": "image_ok", "listing": 82602068, "url": "https://eurogarden.ba/wp-content/uploads/2026/12/simplex-sx1350dse-komplet-02.webp"}
+{"t": "2026-12-31T06:31:59", "woo": 65306, "event": "image_ok", "listing": 82602068, "url": "https://eurogarden.ba/wp-content/uploads/2026/12/simplex-sx1350dse-komplet-bocno.webp"}
+{"t": "2026-12-31T06:32:01", "woo": 65306, "event": "image_ok", "listing": 82602068, "url": "https://eurogarden.ba/wp-content/uploads/2026/12/simplex-sx1350dse-komplet-bocno-02.webp"}
+{"t": "2026-12-31T06:32:02", "woo": 65306, "event": "image_ok", "listing": 82602068, "url": "https://eurogarden.ba/wp-content/uploads/2026/12/simplex-sx1350dse-komplet-sprijeda.webp"}
+{"t": "2026-12-31T06:32:03", "woo": 65306, "event": "image_ok", "listing": 82602068, "url": "https://eurogarden.ba/wp-content/uploads/2026/12/simplex-sx1350dse-sa-nozevima.webp"}
+{"t": "2026-12-31T06:32:05", "woo": 65306, "event": "image_ok", "listing": 82602068, "url": "https://eurogarden.ba/wp-content/uploads/2026/12/simplex-sx1350dse-sprijeda.webp"}
+{"t": "2026-12-31T06:32:05", "woo": 65306, "event": "publish_response", "listing": 82602068, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-31T06:32:06", "woo": 65306, "event": "published_verified", "listing": 82602068}
+{"t": "2026-12-31T06:32:07", "woo": 65297, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1190, "city_id": 8, "country_id": 49, "attributes": [{"id": 7079, "value": "Prodaja"}], "title": "Motorna freza - kopačica Simplex SX900C", "description": "(2409 znakova)", "price": 949.0, "sku_number": "EG-65297"}}
+{"t": "2026-12-31T06:32:09", "woo": 65297, "event": "create_ok", "listing": 82602071}
+{"t": "2026-12-31T06:32:11", "woo": 65297, "event": "image_ok", "listing": 82602071, "url": "https://eurogarden.ba/wp-content/uploads/2026/12/motorna-freza-simplex-sx900c-6-ks-vrt.webp"}
+{"t": "2026-12-31T06:32:13", "woo": 65297, "event": "image_ok", "listing": 82602071, "url": "https://eurogarden.ba/wp-content/uploads/2026/12/sx900-CC-MOTORNA-FREZA-KOPACICA-CCC.png"}
+{"t": "2026-12-31T06:32:15", "woo": 65297, "event": "image_ok", "listing": 82602071, "url": "https://eurogarden.ba/wp-content/uploads/2026/12/SX900-cc-motorna-kopacica-freza-simplex.png"}
+{"t": "2026-12-31T06:32:17", "woo": 65297, "event": "image_ok", "listing": 82602071, "url": "https://eurogarden.ba/wp-content/uploads/2026/12/sx900-CC-MOTORNA-KOPACICA-SIMPLEX-10ks.png"}
+{"t": "2026-12-31T06:32:19", "woo": 65297, "event": "image_ok", "listing": 82602071, "url": "https://eurogarden.ba/wp-content/uploads/2026/12/SX900-CC-MOTORNA-KOPACICA-SIMPLEX-S.png"}
+{"t": "2026-12-31T06:32:22", "woo": 65297, "event": "image_ok", "listing": 82602071, "url": "https://eurogarden.ba/wp-content/uploads/2026/12/SX900-ccc-motorna-kopacica-simplex.png"}
+{"t": "2026-12-31T06:32:24", "woo": 65297, "event": "image_ok", "listing": 82602071, "url": "https://eurogarden.ba/wp-content/uploads/2026/12/SX900C-freza-kopacica.png"}
+{"t": "2026-12-31T06:32:26", "woo": 65297, "event": "image_ok", "listing": 82602071, "url": "https://eurogarden.ba/wp-content/uploads/2026/12/SX900c-motorna-freza-kopacica-s.png"}
+{"t": "2026-12-31T06:32:29", "woo": 65297, "event": "image_ok", "listing": 82602071, "url": "https://eurogarden.ba/wp-content/uploads/2026/12/SX900c-simplex-motorna-freza-kopacica.png"}
+{"t": "2026-12-31T06:32:31", "woo": 65297, "event": "image_ok", "listing": 82602071, "url": "https://eurogarden.ba/wp-content/uploads/2026/12/SX900CC-motorna-freza-kopacica.png"}
+{"t": "2026-12-31T06:32:31", "woo": 65297, "event": "publish_response", "listing": 82602071, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-31T06:32:32", "woo": 65297, "event": "published_verified", "listing": 82602071}
+{"t": "2026-12-31T06:32:33", "woo": 65282, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1190, "city_id": 8, "country_id": 49, "attributes": [{"id": 7079, "value": "Prodaja"}], "title": "Motorna freza - kopačica Simplex SX750E", "description": "(2056 znakova)", "price": 749.0, "sku_number": "EG-65282"}}
+{"t": "2026-12-31T06:32:34", "woo": 65282, "event": "create_ok", "listing": 82602073}
+{"t": "2026-12-31T06:32:37", "woo": 65282, "event": "image_ok", "listing": 82602073, "url": "https://eurogarden.ba/wp-content/uploads/2026/12/SX750E-kopacica-simplex.png"}
+{"t": "2026-12-31T06:32:39", "woo": 65282, "event": "image_ok", "listing": 82602073, "url": "https://eurogarden.ba/wp-content/uploads/2026/12/SX750-e-MOTORNA-KOPACICA.png"}
+{"t": "2026-12-31T06:32:41", "woo": 65282, "event": "image_ok", "listing": 82602073, "url": "https://eurogarden.ba/wp-content/uploads/2026/12/SX750-e-MOTORNA-KOPACICA1.png"}
+{"t": "2026-12-31T06:32:43", "woo": 65282, "event": "image_ok", "listing": 82602073, "url": "https://eurogarden.ba/wp-content/uploads/2026/12/SX750E-kopacica-motorna-simplex.png"}
+{"t": "2026-12-31T06:32:45", "woo": 65282, "event": "image_ok", "listing": 82602073, "url": "https://eurogarden.ba/wp-content/uploads/2026/12/SX750E-kopacica-motorna-simplex1.png"}
+{"t": "2026-12-31T06:32:47", "woo": 65282, "event": "image_ok", "listing": 82602073, "url": "https://eurogarden.ba/wp-content/uploads/2026/12/SX750E-motorna-freza-s.png"}
+{"t": "2026-12-31T06:32:49", "woo": 65282, "event": "image_ok", "listing": 82602073, "url": "https://eurogarden.ba/wp-content/uploads/2026/12/SX750E-Motorna-kopacica-d.png"}
+{"t": "2026-12-31T06:32:51", "woo": 65282, "event": "image_ok", "listing": 82602073, "url": "https://eurogarden.ba/wp-content/uploads/2026/12/SX750E-motorna-kopacica-freza.png"}
+{"t": "2026-12-31T06:32:52", "woo": 65282, "event": "publish_response", "listing": 82602073, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-31T06:32:52", "woo": 65282, "event": "published_verified", "listing": 82602073}
+{"t": "2026-12-31T06:32:54", "woo": 65273, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2078, "city_id": 8, "country_id": 49, "title": "Jednostrani plug za motornu frezu Simplex", "description": "(775 znakova)", "price": 49.9, "sku_number": "EG-65273"}}
+{"t": "2026-12-31T06:32:55", "woo": 65273, "event": "create_ok", "listing": 82602076}
+{"t": "2026-12-31T06:32:57", "woo": 65273, "event": "image_ok", "listing": 82602076, "url": "https://eurogarden.ba/wp-content/uploads/2026/12/jednostrani-plug-za-motornu-frezu-simplex.webp"}
+{"t": "2026-12-31T06:32:57", "woo": 65273, "event": "publish_response", "listing": 82602076, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-31T06:32:58", "woo": 65273, "event": "published_verified", "listing": 82602076}
+{"t": "2026-12-31T06:32:59", "woo": 65257, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2078, "city_id": 8, "country_id": 49, "title": "Plug razgrtač za motornu frezu Simplex", "description": "(965 znakova)", "price": 49.9, "sku_number": "EG-65257"}}
+{"t": "2026-12-31T06:33:01", "woo": 65257, "event": "create_ok", "listing": 82602078}
+{"t": "2026-12-31T06:33:03", "woo": 65257, "event": "image_ok", "listing": 82602078, "url": "https://eurogarden.ba/wp-content/uploads/2026/12/plug-razgrtac-za-frezu.webp"}
+{"t": "2026-12-31T06:33:03", "woo": 65257, "event": "publish_response", "listing": 82602078, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-31T06:33:04", "woo": 65257, "event": "published_verified", "listing": 82602078}
+{"t": "2026-12-31T06:33:05", "woo": 65255, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 2078, "city_id": 8, "country_id": 49, "title": "Plug za vađenje krompira za motorne freze Simplex", "description": "(816 znakova)", "price": 49.9, "sku_number": "EG-65255"}}
+{"t": "2026-12-31T06:33:06", "woo": 65255, "event": "create_ok", "listing": 82602080}
+{"t": "2026-12-31T06:33:09", "woo": 65255, "event": "image_ok", "listing": 82602080, "url": "https://eurogarden.ba/wp-content/uploads/2026/12/vadilica-krompira-za-frezu.webp"}
+{"t": "2026-12-31T06:33:09", "woo": 65255, "event": "publish_response", "listing": 82602080, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-31T06:33:10", "woo": 65255, "event": "published_verified", "listing": 82602080}

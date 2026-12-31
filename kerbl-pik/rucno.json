@@ -3115,6 +3115,42 @@
    "naslov": "O-prsten za muzilicu",
    "naziv": "O-prsten",
    "dokaz": "kategorija iz automatske mape; naslov odobrio Eldvin 25.12.2026 (PIK trazi najmanje 2 rijeci)"
+  },
+  "65306": {
+   "category_id": 1190,
+   "attributes": [],
+   "naziv": "Motorna freza kopačica Simplex SX1350DE",
+   "dokaz": "PIK prijedlog kategorije i isti tip oglasa na Kerblshopu (#67954394, kopacica Simplex LPT56-A) su u 1190"
+  },
+  "65297": {
+   "category_id": 1190,
+   "attributes": [],
+   "naziv": "Motorna freza – kopačica Simplex SX900C",
+   "dokaz": "PIK prijedlog kategorije i isti tip oglasa na Kerblshopu (#67954394, kopacica Simplex LPT56-A) su u 1190"
+  },
+  "65282": {
+   "category_id": 1190,
+   "attributes": [],
+   "naziv": "Motorna freza – kopačica Simplex SX750E",
+   "dokaz": "PIK prijedlog kategorije i isti tip oglasa na Kerblshopu (#67954394, kopacica Simplex LPT56-A) su u 1190"
+  },
+  "65273": {
+   "category_id": 2078,
+   "attributes": [],
+   "naziv": "Jednostrani plug za motornu frezu Simplex",
+   "dokaz": "PIK kategorija Dijelovi za traktore i motokultivatore > Plugovi; naziv i opis na eurogarden.ba: plug, prikljucak za motornu frezu"
+  },
+  "65257": {
+   "category_id": 2078,
+   "attributes": [],
+   "naziv": "Plug razgrtač za motornu frezu Simplex",
+   "dokaz": "PIK kategorija Dijelovi za traktore i motokultivatore > Plugovi; naziv i opis na eurogarden.ba: plug, prikljucak za motornu frezu"
+  },
+  "65255": {
+   "category_id": 2078,
+   "attributes": [],
+   "naziv": "Plug za vađenje krompira za motorne freze Simplex",
+   "dokaz": "PIK kategorija Dijelovi za traktore i motokultivatore > Plugovi; naziv i opis na eurogarden.ba: plug, prikljucak za motornu frezu"
   }
  }
 }
