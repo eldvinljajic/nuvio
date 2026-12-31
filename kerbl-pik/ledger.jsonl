@@ -5398,3 +5398,16 @@
 {"t": "2026-12-29T06:26:03", "woo": 65249, "event": "image_ok", "listing": 82541812, "url": "https://eurogarden.ba/wp-content/uploads/2026/12/posuda-za-uranjanje.webp"}
 {"t": "2026-12-29T06:26:04", "woo": 65249, "event": "publish_response", "listing": 82541812, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
 {"t": "2026-12-29T06:26:05", "woo": 65249, "event": "published_verified", "listing": 82541812}
+{"t": "2026-12-31T06:25:22", "woo": 10742, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 1104, "city_id": 8, "country_id": 49, "title": "Električni pastir AKO Power Profi NDi 2500 - 230 V", "description": "(519 znakova)", "price": 359.0, "sku_number": "EG-10742"}}
+{"t": "2026-12-31T06:25:23", "woo": 10742, "event": "create_ok", "listing": 82602033}
+{"t": "2026-12-31T06:25:25", "woo": 10742, "event": "image_ok", "listing": 82602033, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/Elektricni-pastir-AKO-NDI-2500.png"}
+{"t": "2026-12-31T06:25:27", "woo": 10742, "event": "image_ok", "listing": 82602033, "url": "https://eurogarden.ba/wp-content/uploads/2026/11/elektricni-cuvar-9-v-ndi-2500.jpg"}
+{"t": "2026-12-31T06:25:27", "woo": 10742, "event": "publish_response", "listing": 82602033, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-31T06:25:28", "woo": 10742, "event": "published_verified", "listing": 82602033}
+{"t": "2026-12-31T06:25:29", "woo": 55529, "event": "create_sent", "body": {"available": true, "listing_type": "sell", "state": "new", "category_id": 287, "city_id": 8, "country_id": 49, "title": "RC drift Auto GT3 RS 4WD 1:43", "description": "(1061 znakova)", "price": 69.0, "sku_number": "EG-55529"}}
+{"t": "2026-12-31T06:25:30", "woo": 55529, "event": "create_ok", "listing": 82602034}
+{"t": "2026-12-31T06:25:32", "woo": 55529, "event": "image_ok", "listing": 82602034, "url": "https://eurogarden.ba/wp-content/uploads/2026/12/rc-11-drift-gt3-rs-voznja.webp"}
+{"t": "2026-12-31T06:25:34", "woo": 55529, "event": "image_ok", "listing": 82602034, "url": "https://eurogarden.ba/wp-content/uploads/2026/12/nm-nastavak-55529-rc-drift-auto-gt3-rs-4wd-1-20.webp"}
+{"t": "2026-12-31T06:25:35", "woo": 55529, "event": "image_ok", "listing": 82602034, "url": "https://eurogarden.ba/wp-content/uploads/2026/12/rc-drift-gt3-rs-4wd-1-43.webp"}
+{"t": "2026-12-31T06:25:36", "woo": 55529, "event": "publish_response", "listing": 82602034, "http": 200, "response": {"message": "Oglas je uspjesno objavljen", "status": "active"}}
+{"t": "2026-12-31T06:25:37", "woo": 55529, "event": "published_verified", "listing": 82602034}
