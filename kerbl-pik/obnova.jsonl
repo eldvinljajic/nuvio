@@ -255,3 +255,44 @@
 {"t": "2027-01-01T06:30:35", "event": "refresh_ok", "listing": 75805864, "title": "Automatska punilica pakerica za med sa digitalnom vagom", "price": 1299.0, "free_count": 18, "paid_count": 0, "credits": 829.0}
 {"t": "2027-01-01T06:30:39", "event": "refresh_ok", "listing": 65569800, "title": "Agregat Simplex NM9500E", "price": 1299.0, "free_count": 19, "paid_count": 0, "credits": 829.0}
 {"t": "2027-01-01T06:30:43", "event": "refresh_ok", "listing": 73562323, "title": "Vrtni set Premium Nature Lounge", "price": 1299.0, "free_count": 20, "paid_count": 0, "credits": 829.0}
+{"t": "2027-01-02T06:27:41", "event": "refresh_failed", "listing": 81300056, "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Oglas moze biti obnovljen svakih 7 dana"}}}
+{"t": "2027-01-02T06:27:45", "event": "refresh_ok", "listing": 75804009, "title": "Električna vrcaljka vertikalni motor sa auto okretanjem 4 rama", "price": 1249.0, "free_count": 21, "paid_count": 0, "credits": 829.0}
+{"t": "2027-01-02T06:27:50", "event": "refresh_ok", "listing": 64170932, "title": "Agregat 5 kW Tolsen", "price": 1249.0, "free_count": 22, "paid_count": 0, "credits": 829.0}
+{"t": "2027-01-02T06:27:54", "event": "refresh_ok", "listing": 81299765, "title": "Kosa čeona strižna Simplex SM001", "price": 1249.0, "free_count": 23, "paid_count": 0, "credits": 829.0}
+{"t": "2027-01-02T06:27:59", "event": "refresh_ok", "listing": 81377187, "title": "Agregat inverter 1.8 kW", "price": 1249.0, "free_count": 24, "paid_count": 0, "credits": 829.0}
+{"t": "2027-01-02T06:28:01", "event": "refresh_failed", "listing": 82345123, "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Oglas moze biti obnovljen svakih 7 dana"}}}
+{"t": "2027-01-02T06:28:03", "event": "refresh_failed", "listing": 82311693, "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Oglas moze biti obnovljen svakih 7 dana"}}}
+{"t": "2027-01-02T06:28:07", "event": "refresh_ok", "listing": 74189026, "title": "Solarni čuvar pastir Corral S30", "price": 1199.0, "free_count": 25, "paid_count": 0, "credits": 829.0}
+{"t": "2027-01-02T06:28:12", "event": "refresh_ok", "listing": 76229887, "title": "Tepih za silažu  zaštitni filc 500g/m2", "price": 1199.0, "free_count": 26, "paid_count": 0, "credits": 829.0}
+{"t": "2027-01-02T06:28:14", "event": "refresh_failed", "listing": 82345129, "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Oglas moze biti obnovljen svakih 7 dana"}}}
+{"t": "2027-01-02T06:28:18", "event": "refresh_ok", "listing": 67716394, "title": "Muzilica za krave uljna dupla muža inox 40L Simplex", "price": 1179.0, "free_count": 27, "paid_count": 0, "credits": 829.0}
+{"t": "2027-01-02T06:28:21", "event": "refresh_failed", "listing": 64254441, "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Oglas moze biti obnovljen svakih 7 dana"}}}
+{"t": "2027-01-02T06:28:23", "event": "refresh_failed", "listing": 65569779, "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Oglas moze biti obnovljen svakih 7 dana"}}}
+{"t": "2027-01-02T06:28:25", "event": "refresh_failed", "listing": 72098315, "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Oglas moze biti obnovljen svakih 7 dana"}}}
+{"t": "2027-01-02T06:28:27", "event": "refresh_failed", "listing": 82311699, "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Oglas moze biti obnovljen svakih 7 dana"}}}
+{"t": "2027-01-02T06:28:29", "event": "refresh_failed", "listing": 81300059, "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Oglas moze biti obnovljen svakih 7 dana"}}}
+{"t": "2027-01-02T06:28:34", "event": "refresh_ok", "listing": 72097315, "title": "Agregat Simplex NM6500E", "price": 1149.0, "free_count": 28, "paid_count": 0, "credits": 829.0}
+{"t": "2027-01-02T06:28:38", "event": "refresh_ok", "listing": 69207654, "title": "Muzilica fiksna uljna sa inox kantom Akcay", "price": 1149.0, "free_count": 29, "paid_count": 0, "credits": 829.0}
+{"t": "2027-01-02T06:28:43", "event": "refresh_ok", "listing": 64254428, "title": "Muzilica za koze Akcay", "price": 1149.0, "free_count": 30, "paid_count": 0, "credits": 829.0}
+{"t": "2027-01-02T06:28:47", "event": "refresh_ok", "listing": 66284308, "title": "Motorna drobilica za grane", "price": 1100.0, "free_count": 31, "paid_count": 0, "credits": 829.0}
+{"t": "2027-01-02T06:28:49", "event": "refresh_failed", "listing": 69207711, "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Oglas moze biti obnovljen svakih 7 dana"}}}
+{"t": "2027-01-02T06:28:51", "event": "refresh_failed", "listing": 82311704, "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Oglas moze biti obnovljen svakih 7 dana"}}}
+{"t": "2027-01-02T06:28:54", "event": "refresh_failed", "listing": 67755919, "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Oglas moze biti obnovljen svakih 7 dana"}}}
+{"t": "2027-01-02T06:28:56", "event": "refresh_failed", "listing": 72098276, "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Oglas moze biti obnovljen svakih 7 dana"}}}
+{"t": "2027-01-02T06:29:00", "event": "refresh_ok", "listing": 72098343, "title": "Muzilica fiksna suha sa inox kantom Akcay", "price": 1099.0, "free_count": 32, "paid_count": 0, "credits": 829.0}
+{"t": "2027-01-02T06:29:05", "event": "refresh_ok", "listing": 64254457, "title": "Muzilica dupla muža Akcay", "price": 1099.0, "free_count": 33, "paid_count": 0, "credits": 829.0}
+{"t": "2027-01-02T06:29:09", "event": "refresh_ok", "listing": 64254448, "title": "Muzilica fiksna suha sa inox kantom Akcay", "price": 1099.0, "free_count": 34, "paid_count": 0, "credits": 829.0}
+{"t": "2027-01-02T06:29:13", "event": "refresh_ok", "listing": 67716438, "title": "Muzilica za krave uljna inox 30L Simplex", "price": 1095.0, "free_count": 35, "paid_count": 0, "credits": 829.0}
+{"t": "2027-01-02T06:29:18", "event": "refresh_ok", "listing": 67716416, "title": "Muzilica za krave suha dupla muža inox kanta 40L", "price": 1089.0, "free_count": 36, "paid_count": 0, "credits": 829.0}
+{"t": "2027-01-02T06:29:20", "event": "refresh_failed", "listing": 82589938, "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Oglas moze biti obnovljen svakih 7 dana"}}}
+{"t": "2027-01-02T06:29:22", "event": "refresh_failed", "listing": 72098296, "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Oglas moze biti obnovljen svakih 7 dana"}}}
+{"t": "2027-01-02T06:29:27", "event": "refresh_ok", "listing": 64254560, "title": "Muzilica uljna sa inox kantom Akcay", "price": 1049.0, "free_count": 37, "paid_count": 0, "credits": 829.0}
+{"t": "2027-01-02T06:29:31", "event": "refresh_ok", "listing": 64052744, "title": "Muzilica 3 točka uljna sa inox kantom 30L", "price": 1049.0, "free_count": 38, "paid_count": 0, "credits": 829.0}
+{"t": "2027-01-02T06:29:35", "event": "refresh_ok", "listing": 69207684, "title": "Muzilica uljna sa inox kantom Akcay", "price": 1049.0, "free_count": 39, "paid_count": 0, "credits": 829.0}
+{"t": "2027-01-02T06:29:38", "event": "refresh_failed", "listing": 81344536, "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Oglas moze biti obnovljen svakih 7 dana"}}}
+{"t": "2027-01-02T06:29:40", "event": "refresh_failed", "listing": 74189004, "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Oglas moze biti obnovljen svakih 7 dana"}}}
+{"t": "2027-01-02T06:29:42", "event": "refresh_failed", "listing": 72757098, "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Oglas moze biti obnovljen svakih 7 dana"}}}
+{"t": "2027-01-02T06:29:44", "event": "refresh_failed", "listing": 75679080, "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Oglas moze biti obnovljen svakih 7 dana"}}}
+{"t": "2027-01-02T06:29:46", "event": "refresh_failed", "listing": 82345137, "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Oglas moze biti obnovljen svakih 7 dana"}}}
+{"t": "2027-01-02T06:29:49", "event": "refresh_failed", "listing": 82311708, "http": 400, "response": {"error": {"type": "bad_request", "status": 400, "message": "Oglas moze biti obnovljen svakih 7 dana"}}}
+{"t": "2027-01-02T06:29:53", "event": "refresh_ok", "listing": 64254418, "title": "Muzilica suha sa inox kantom Akcay", "price": 999.0, "free_count": 40, "paid_count": 0, "credits": 829.0}
