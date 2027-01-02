@@ -1,0 +1,26 @@
+{
+  "naziv": "eurogarden.ba auto oprema -> PIK AutoshopX",
+  "pravilo": "Na AutoshopX ide samo auto oprema s eurogarden.ba (Eldvin, 23.12.2026). Nista drugo se ne objavljuje.",
+  "nalog": "AutoshopX",
+  "pik_id": 4331582,
+  "izvor": "https://eurogarden.ba/wp-json/wc/store/v1/products",
+  "sku_prefix": "EG",
+  "woo_kategorije": ["auto-oprema", "auto-kamera", "auto-presvlake", "ciscenje-auto-oprema", "dizalice", "grijalice-i-grijaci-sjedista", "hladnjaci-za-auto", "ostalo-auto-oprema", "prekrivaci-za-auto", "pumpe-i-kompresori", "pumpe-za-pretakanje-goriva", "punjaci-i-kablovi", "radio", "sijalice-i-rasvjeta", "sredstva-za-odrzavanje"],
+  "rucne_veze": {
+    "73186747": {"woo": 48021, "napomena": "velicina XL"},
+    "70623336": {"woo": 48021, "napomena": "velicina XL"},
+    "65314100": {"woo": 48021, "napomena": "velicina XL"},
+    "69436864": {"woo": 48021, "napomena": "velicina XL (iz opisa)"},
+    "70191549": {"woo": 48021, "napomena": "velicina L"},
+    "70373687": {"woo": 48021, "napomena": "velicina L"},
+    "66647237": {"woo": 48021, "napomena": "za SUV"},
+    "66221697": {"woo": 29272},
+    "79116188": {"woo": 39763},
+    "66347288": {"woo": 39763},
+    "64333709": {"woo": 31499},
+    "64217464": {"woo": 37612},
+    "64217500": {"woo": 25274},
+    "64063929": {"woo": 25274},
+    "66284148": {"woo": 300}
+  }
+}

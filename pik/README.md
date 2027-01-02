@@ -9,7 +9,7 @@ Ovdje je spisak svih PIK (OLX.ba) naloga, ko ih vodi i kako se na njih objavljuj
 | Kenan | KPonlineshop | 4368441 | Platinum | sve osim vozila i dijelova | obelix.ba (+ kvadovi) | Obelix PIK sync | ✅ |
 | Jasminka | Kerblshop | 2909151 | Platinum | široko | eurogarden.ba (`kerbl-pik/`, dnevno) | Kerblshop PIK sync | ✅ |
 | Jasminka | ATVShopBiH | 4373802 | Bronze | Vozila | eurogarden.ba (ATV) | ATVshop PIK sync | ✅ |
-| Jasminka | AutoshopX | 4331582 | Bronze | Dijelovi za vozila | eurogarden.ba | AutoshopX PIK sync | ✅ |
+| Jasminka | AutoshopX | 4331582 | Bronze | samo auto oprema (Dijelovi za vozila) | eurogarden.ba (auto oprema) | AutoshopX PIK sync | ✅ |
 
 ## Pravila
 - **Jedno okruženje znači jedan nalog.** Proxy ubacuje token tog okruženja u svaki zahtjev na `api.olx.ba`. Za drugi nalog sesija se mora prebaciti na njegovo okruženje.
@@ -18,6 +18,17 @@ Ovdje je spisak svih PIK (OLX.ba) naloga, ko ih vodi i kako se na njih objavljuj
 - Svaka objava ide u **dnevnik** (`ledger.jsonl`) svog naloga. Dnevnik se nikad ne briše, jer sprječava duplikate.
 - **Bez trošenja kredita i bez promocija**, osim kad vlasnik izričito traži.
 - Bronze shop smije samo u svoju krovnu kategoriju. Platinum smije šire, ali ni on ne smije u „Vozila“ i „Dijelove za vozila“.
+
+## Dnevnici Jasminkinih naloga
+| Nalog | Dnevnik | Pregled za čitanje |
+|---|---|---|
+| Kerblshop | `kerbl-pik/ledger.jsonl` | `kerbl-pik/izvjestaji/` |
+| AutoshopX | `autoshopx-pik/ledger.jsonl` | `autoshopx-pik/objavljeno.csv` |
+| ATVShopBiH | `atvshop-pik/ledger.jsonl` | `atvshop-pik/objavljeno.csv` |
+
+- Na **AutoshopX ide samo auto oprema** s eurogarden.ba.
+- Prije i poslije svake objave na AutoshopX ili ATVShopBiH pokreni `python3 -I pik/dnevnik.py autoshopx-pik` (ili `atvshop-pik`). Skripta dopiše nove aktivne oglase i one kojih više nema i osvježi `objavljeno.csv`. Samo čita javne podatke, pa ne traži token tog naloga.
+- Proizvod čiji `woo` u dnevniku ima `published_verified` ne objavljuje se ponovo. `uvezen_za_pregled` je oglas bez sigurno poznatog proizvoda, a `vise_nije_aktivan` oglas koji više nije među aktivnima.
 
 ## Novi token (PowerShell, na računaru vlasnika)
 Zamijeni `NALOG` korisničkim imenom naloga, zalijepi cijeli red u PowerShell i upiši lozinku:

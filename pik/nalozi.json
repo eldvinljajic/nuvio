@@ -69,8 +69,8 @@
       "okruzenje": "ATVshop PIK sync",
       "token": "radi (provjereno 19.12.2026)",
       "kod": "grana claude/beautiful-knuth-xym4h7 (sesija 'Jasminka · Euro Garden ATV')",
-      "dnevnik": "-",
-      "sku": "-",
+      "dnevnik": "atvshop-pik/ledger.jsonl",
+      "sku": "EG-<woo id> (za nove objave; postojecih 5 oglasa nema SKU)",
       "napomena": "5 aktivnih vozila od limita 10"
     },
     {
@@ -79,13 +79,13 @@
       "pik_id": 4331582,
       "tip": "shop",
       "paket": "Bronze",
-      "dozvoljeno": "Dijelovi za vozila",
-      "izvor": "eurogarden.ba",
+      "dozvoljeno": "samo auto oprema s eurogarden.ba (PIK: Dijelovi za vozila)",
+      "izvor": "eurogarden.ba (auto oprema)",
       "okruzenje": "AutoshopX PIK sync",
       "token": "radi (provjereno 19.12.2026)",
       "kod": "lokalna sesija 'Eurogarden auto oprema na PIK.ba'",
-      "dnevnik": "-",
-      "sku": "-",
+      "dnevnik": "autoshopx-pik/ledger.jsonl",
+      "sku": "EG-<woo id> (121 oglas; stariji nemaju SKU)",
       "napomena": "183 aktivna oglasa, limit dijelova 1000"
     }
   ]
